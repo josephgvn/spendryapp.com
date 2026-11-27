@@ -21,16 +21,24 @@
 <main>
   <div class="brand"><span class="dot"></span>Frost</div>
   <h1>Privacy Policy</h1>
-  <p class="muted">Effective October 28, 2026</p>
+  <p class="muted">Effective November 28, 2026</p>
 
   <h2>The short version</h2>
-  <p>Frost does not collect, sell or share personal data. There is no account, no analytics, no advertising and no tracking. Photos, videos and camera frames are processed on your iPhone and never leave it.</p>
+  <p>Frost does not collect, sell or share personal data. There is no account, no analytics, no advertising and no tracking. Photos, videos and camera frames are processed on your iPhone and never leave it. Faces are detected only so they can be covered, and face data never leaves your iPhone (see Face data below).</p>
 
   <h2>Camera and microphone</h2>
   <p>The camera is used to find and cover faces in real time. Frames are processed in memory on your iPhone and are not recorded unless you take a photo or record a video. The microphone is turned on while the camera is in Video mode, so a recording can have sound; audio is written only while you record. Nothing is sent anywhere.</p>
 
   <h2>Photos and videos you choose</h2>
   <p>You pick photos and videos with Apple's photo picker, which gives Frost only the items you select. When you save a result, Frost asks for permission to add to your library; that permission does not let Frost see the rest of your library. Saved files leave out location and camera details from the original.</p>
+
+  <h2 id="face-data">Face data</h2>
+  <p>Frost looks for faces only to cover them. It uses Apple's face detection (the Vision framework), which runs on your iPhone and gives the position and size of each face as a rectangle. These rectangles are the only face data Frost uses. Frost does not use face landmarks, depth or TrueDepth data, does not create face templates or faceprints, and does not recognize or identify anyone. It follows a face from one frame to the next by comparing the positions of the rectangles, and Keep me leaves the largest face uncovered without knowing whose face it is.</p>
+  <p>Collection: Frost does not collect face data. The rectangles are worked out on your iPhone and are never sent to us or to anyone else.</p>
+  <p>Use: the rectangles show Frost where to draw a cover in the camera, in a photo and across a video, and let you tap a face to keep it visible or give it its own cover. They are not used for anything else, such as advertising, analytics, profiling or training any model.</p>
+  <p>Sharing and disclosure: face data is not shared with, sold to or disclosed to anyone. Frost has no servers or accounts and sends face data nowhere.</p>
+  <p>Storage: face data stays on your iPhone. In the camera, the rectangles are kept in memory only while a face is in view. In the photo and video editors, they are kept in memory while you edit. While Keep recent edits is on (it is on unless you turn it off in Settings), the positions of the covers in each recent edit are saved with that edit in Frost's own folder on your iPhone, which is not backed up.</p>
+  <p>Retention and deletion: in the camera, a face's rectangle is discarded within a second after the face leaves the picture, and all of them when the camera closes. Editor rectangles are discarded when you close the editor. Saved recent edits are kept until you delete them: you can delete one from Home or all of them with Clear recent edits in Settings, Frost deletes edits older than the last 12 by itself, and deleting the app deletes everything.</p>
 
   <h2>Data kept on your iPhone</h2>
   <p>Your settings (cover style, strength, sound and haptics) and the number of saves made today.</p>
