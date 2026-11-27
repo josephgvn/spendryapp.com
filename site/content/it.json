@@ -94,6 +94,21 @@
     "key": "themes",
     "title": "Personalizzala come vuoi",
     "text": "Più di cinquanta temi disponibili, in modalità chiara o scura."
+   },
+   {
+    "key": "statement",
+    "title": "Il tuo estratto conto, letto per te",
+    "text": "Scegli il PDF, Excel o CSV della tua banca. I movimenti arrivano ordinati per categoria, letti sul tuo dispositivo."
+   },
+   {
+    "key": "card-statement",
+    "title": "La carta, dal suo estratto conto",
+    "text": "Limite, debito, scadenza e rate arrivano dall'estratto conto della carta."
+   },
+   {
+    "key": "pictures",
+    "title": "Categorie con le tue immagini",
+    "text": "Dai a una categoria un'immagine dalle tue foto. Gli elenchi la mostrano al posto del simbolo."
    }
   ]
  },
@@ -219,6 +234,11 @@
    {
     "q": "Spendry si collega al mio conto bancario?",
     "a": "No. Non richiede mai l'accesso bancario. Inserisci le voci manualmente o importale tramite messaggi bancari e automazioni di Comandi Rapidi."
+   },
+   {
+    "key": "statement",
+    "q": "Posso importare il mio estratto conto?",
+    "a": "Sì. Scegli il file PDF, Excel o CSV scaricato dalla tua banca. Spendry legge i movimenti, li ordina per categoria e aggiorna il saldo. Il file viene letto sul tuo dispositivo e non viene inviato da nessuna parte."
    },
    {
     "q": "Dove vengono salvati i miei dati?",
@@ -1635,6 +1655,81 @@
     {
      "q": "Su quali dispositivi funziona?",
      "a": "iPhone e iPad con iOS 17 o successivo. È disponibile anche una versione per Mac sul Mac App Store."
+    }
+   ]
+  },
+  {
+   "key": "bank-statement-import",
+   "slug": "import-bank-statement",
+   "nav": "Importare l'estratto conto",
+   "screen": "01",
+   "footer": true,
+   "title": "Importa l'estratto conto in un'app per il budget: Spendry",
+   "description": "Scegli l'estratto conto in PDF, Excel o CSV della tua banca. Spendry lo legge sul tuo iPhone, ordina i movimenti per categoria e aggiorna il saldo. Senza password della banca.",
+   "h1": "Importa l'estratto conto e scopri dove è finito il mese",
+   "lead": "Scarica l'estratto conto dalla tua banca in PDF, Excel o CSV e sceglilo in Spendry. L'app legge ogni movimento sul tuo dispositivo, propone una categoria per ciascuno e aggiorna il saldo. La password della banca resta a te.",
+   "points": [
+    {
+     "h": "PDF, Excel o CSV, come te lo dà la banca",
+     "p": "Nessun modello da compilare. Spendry trova da solo date, descrizioni e importi, capisce estratti in 44 lingue e legge anche i PDF scansionati. Puoi scegliere più file insieme."
+    },
+    {
+     "h": "Letto sul dispositivo, inviato da nessuna parte",
+     "p": "Il file viene aperto e letto sul tuo iPhone, iPad o Mac. Non si carica nulla, nessuna banca viene contattata e Spendry non chiede mai la tua password."
+    },
+    {
+     "h": "Una categoria per ogni movimento",
+     "p": "Ogni riga arriva con una categoria proposta. Se ne cambi una, Spendry propone di fare lo stesso per tutte le righe con lo stesso nome e se lo ricorda per il prossimo estratto."
+    },
+    {
+     "h": "Niente viene contato due volte",
+     "p": "I movimenti già registrati vengono segnati, così un mese che si sovrappone aggiunge solo le novità. Il pagamento della carta dal conto è collegato alla carta e non conta come spesa."
+    }
+   ],
+   "steps_title": "Come importare un estratto conto",
+   "steps": [
+    "Scarica l'estratto dall'app o dal sito della tua banca in PDF, Excel o CSV.",
+    "In Spendry apri Home, tocca Aggiungi da un estratto conto e scegli il file.",
+    "Controlla l'elenco. Ogni riga mostra data, importo e una categoria proposta che puoi cambiare.",
+    "Aggiungi i movimenti. Saldo, budget e grafici mostrano ora tutto il mese."
+   ],
+   "why_title": "Perché un file e non un collegamento alla banca",
+   "why": [
+    "La password della banca resta nelle tue mani e nessun servizio si mette tra te e la banca.",
+    "Non devi aspettare che la tua banca sia supportata. Il lettore lavora sul file stesso.",
+    "Tutto il mese arriva in una volta, senza digitare ogni spesa.",
+    "Vedi ogni riga prima di aggiungerla e puoi annullare l'importazione subito dopo."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "debt"
+   ],
+   "guides": [
+    "track-spending-without-bank-login",
+    "make-a-monthly-budget",
+    "track-subscriptions"
+   ],
+   "faq": [
+    {
+     "q": "Quali estratti conto legge Spendry?",
+     "a": "File PDF, Excel (.xlsx e .xls) e CSV scaricati da una banca, in 44 lingue. Anche i PDF scansionati vengono letti sul dispositivo."
+    },
+    {
+     "q": "Il mio estratto viene caricato da qualche parte?",
+     "a": "No. Il file viene letto sul dispositivo e non viene inviato da nessuna parte. Spendry non chiede la password della banca e non ha server che ricevono i tuoi dati."
+    },
+    {
+     "q": "Importare un estratto è gratis?",
+     "a": "Leggere un estratto e controllarne i movimenti è gratis. Aggiungerli alle tue registrazioni fa parte di Premium, che inizia con una settimana gratuita."
+    },
+    {
+     "q": "Importando due volte lo stesso estratto si creano doppioni?",
+     "a": "No. I movimenti che Spendry ha già vengono segnati come registrati e si aggiungono solo quelli nuovi."
+    },
+    {
+     "q": "Posso aggiungere la carta di credito dal suo estratto conto?",
+     "a": "Sì. In Debiti tocca il più e scegli Aggiungi da un estratto conto. Limite, debito, scadenza e rate si compilano da soli."
     }
    ]
   },

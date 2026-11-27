@@ -94,6 +94,21 @@
     "key": "themes",
     "title": "Hazla tuya",
     "text": "Más de cincuenta temas, en modo claro u oscuro."
+   },
+   {
+    "key": "statement",
+    "title": "Tu extracto, leído por ti",
+    "text": "Elige el PDF, Excel o CSV de tu banco. Los movimientos llegan ordenados por categorías, leídos en tu dispositivo."
+   },
+   {
+    "key": "card-statement",
+    "title": "La tarjeta, desde su extracto",
+    "text": "El límite, la deuda, la fecha de pago y las cuotas se rellenan con el extracto de la tarjeta."
+   },
+   {
+    "key": "pictures",
+    "title": "Categorías con tus imágenes",
+    "text": "Dale a una categoría una imagen de tus fotos. Las listas la muestran en lugar del símbolo."
    }
   ]
  },
@@ -219,6 +234,11 @@
    {
     "q": "¿Spendry se conecta a mi banco?",
     "a": "No. Nunca te pedirá tus claves bancarias. Añades las entradas tú o las importas con notificaciones y automatizaciones de Atajos."
+   },
+   {
+    "key": "statement",
+    "q": "¿Puedo importar mi extracto bancario?",
+    "a": "Sí. Elige el PDF, Excel o CSV que descargaste de tu banco. Spendry lee los movimientos, los ordena por categorías y pone tu saldo al día. El archivo se lee en tu dispositivo y no se envía a ninguna parte."
    },
    {
     "q": "¿Dónde se guardan mis datos?",
@@ -1635,6 +1655,81 @@
     {
      "q": "En qué dispositivos funciona?",
      "a": "En iPhone y iPad con iOS 17 o posterior. También hay una versión para Mac disponible en Mac App Store."
+    }
+   ]
+  },
+  {
+   "key": "bank-statement-import",
+   "slug": "import-bank-statement",
+   "nav": "Importar extracto bancario",
+   "screen": "01",
+   "footer": true,
+   "title": "Importa tu extracto bancario en una app de presupuestos: Spendry",
+   "description": "Elige el PDF, Excel o CSV que descargaste de tu banco. Spendry lo lee en tu iPhone, ordena los movimientos por categorías y pone tu saldo al día. Sin contraseña del banco.",
+   "h1": "Importa tu extracto bancario y mira a dónde se fue el mes",
+   "lead": "Descarga el extracto de tu banco en PDF, Excel o CSV y elígelo en Spendry. La app lee cada movimiento en tu dispositivo, propone una categoría para cada uno y pone tu saldo al día. La contraseña del banco se queda contigo.",
+   "points": [
+    {
+     "h": "PDF, Excel o CSV, tal como te lo da tu banco",
+     "p": "No hay plantilla que rellenar. Spendry encuentra las fechas, los conceptos y los importes del archivo, entiende extractos en 44 idiomas y también lee PDF escaneados. Puedes elegir varios archivos a la vez."
+    },
+    {
+     "h": "Se lee en tu dispositivo y no se envía a ninguna parte",
+     "p": "El archivo se abre y se lee en tu iPhone, iPad o Mac. No se sube nada, no se contacta con ningún banco y Spendry nunca te pide la contraseña."
+    },
+    {
+     "h": "Una categoría para cada movimiento",
+     "p": "Cada línea llega con una categoría propuesta. Si cambias una, Spendry te ofrece hacer lo mismo con todas las líneas del mismo nombre y lo recuerda para el próximo extracto."
+    },
+    {
+     "h": "Nada se cuenta dos veces",
+     "p": "Los movimientos que ya tenías se marcan, así que al importar un mes que se solapa solo se añade lo nuevo. El pago de la tarjeta desde tu cuenta se vincula a la tarjeta y no cuenta como gasto."
+    }
+   ],
+   "steps_title": "Cómo importar un extracto bancario",
+   "steps": [
+    "Descarga el extracto desde la app o la web de tu banco en PDF, Excel o CSV.",
+    "En Spendry, abre Inicio, toca Añadir desde un extracto y elige el archivo.",
+    "Revisa la lista. Cada línea muestra su fecha, su importe y una categoría propuesta que puedes cambiar.",
+    "Añade los movimientos. Tu saldo, tus presupuestos y tus gráficos ya muestran el mes completo."
+   ],
+   "why_title": "Por qué un archivo y no una conexión con el banco",
+   "why": [
+    "Tu contraseña del banco no sale de tus manos y nadie se pone entre tú y tu banco.",
+    "No hay que esperar a que tu banco esté en ninguna lista. El lector trabaja con el propio archivo.",
+    "Todo el mes llega de una vez, sin teclear cada gasto.",
+    "Ves cada línea antes de añadirla y puedes deshacer la importación justo después."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "debt"
+   ],
+   "guides": [
+    "track-spending-without-bank-login",
+    "make-a-monthly-budget",
+    "track-subscriptions"
+   ],
+   "faq": [
+    {
+     "q": "¿Qué archivos de extracto lee Spendry?",
+     "a": "Archivos PDF, Excel (.xlsx y .xls) y CSV descargados de un banco, en 44 idiomas. Los PDF escaneados también se leen en el dispositivo."
+    },
+    {
+     "q": "¿Se sube mi extracto a algún sitio?",
+     "a": "No. El archivo se lee en tu dispositivo y no se envía a ninguna parte. Spendry no pide la contraseña del banco ni tiene servidores que reciban tus datos."
+    },
+    {
+     "q": "¿Importar un extracto es gratis?",
+     "a": "Leer un extracto y revisar sus movimientos es gratis. Añadirlos a tus registros forma parte de Premium, que empieza con una semana gratis."
+    },
+    {
+     "q": "¿Se duplican los movimientos si importo el mismo extracto dos veces?",
+     "a": "No. Los movimientos que Spendry ya tiene se marcan como registrados y solo se añaden los nuevos."
+    },
+    {
+     "q": "¿Puedo añadir mi tarjeta de crédito desde su extracto?",
+     "a": "Sí. En Deudas, toca el botón más y elige Añadir desde un extracto. El límite, la deuda, la fecha de pago y las cuotas se rellenan solos."
     }
    ]
   },

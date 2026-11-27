@@ -94,6 +94,21 @@
     "key": "themes",
     "title": "À votre goût",
     "text": "Plus de cinquante thèmes soignés, en mode clair ou sombre."
+   },
+   {
+    "key": "statement",
+    "title": "Votre relevé, lu pour vous",
+    "text": "Choisissez le PDF, Excel ou CSV de votre banque. Les opérations arrivent classées par catégorie, lues sur votre appareil."
+   },
+   {
+    "key": "card-statement",
+    "title": "La carte, depuis son relevé",
+    "text": "La limite, le solde, l'échéance et les mensualités viennent du relevé de la carte."
+   },
+   {
+    "key": "pictures",
+    "title": "Des catégories à vos images",
+    "text": "Donnez à une catégorie une image de vos photos. Les listes l'affichent à la place du symbole."
    }
   ]
  },
@@ -219,6 +234,11 @@
    {
     "q": "Spendry se connecte-t-elle à ma banque ?",
     "a": "Non. L'application ne vous demandera jamais vos identifiants bancaires. Vous ajoutez vos opérations manuellement, ou automatiquement via les notifications et Raccourcis."
+   },
+   {
+    "key": "statement",
+    "q": "Puis-je importer mon relevé bancaire ?",
+    "a": "Oui. Choisissez le fichier PDF, Excel ou CSV téléchargé depuis votre banque. Spendry lit les opérations, les classe par catégorie et met votre solde à jour. Le fichier est lu sur votre appareil et n'est envoyé nulle part."
    },
    {
     "q": "Où sont stockées mes données ?",
@@ -1635,6 +1655,81 @@
     {
      "q": "Sur quels appareils fonctionne-t-elle ?",
      "a": "Sur iPhone et iPad avec iOS 17 ou ultérieur. Une version pour Mac est également disponible sur le Mac App Store."
+    }
+   ]
+  },
+  {
+   "key": "bank-statement-import",
+   "slug": "import-bank-statement",
+   "nav": "Importer un relevé bancaire",
+   "screen": "01",
+   "footer": true,
+   "title": "Importer un relevé bancaire dans une app de budget : Spendry",
+   "description": "Choisissez le relevé PDF, Excel ou CSV de votre banque. Spendry le lit sur votre iPhone, classe les opérations par catégorie et met votre solde à jour. Sans identifiants bancaires.",
+   "h1": "Importez votre relevé bancaire et voyez où est passé le mois",
+   "lead": "Téléchargez votre relevé en PDF, Excel ou CSV depuis votre banque et choisissez-le dans Spendry. L'app lit chaque opération sur votre appareil, propose une catégorie pour chacune et met votre solde à jour. Vos identifiants bancaires restent chez vous.",
+   "points": [
+    {
+     "h": "PDF, Excel ou CSV, tel que votre banque le fournit",
+     "p": "Aucun modèle à remplir. Spendry trouve lui-même les dates, les libellés et les montants, comprend les relevés en 44 langues et lit aussi les PDF numérisés. Vous pouvez choisir plusieurs fichiers à la fois."
+    },
+    {
+     "h": "Lu sur votre appareil, envoyé nulle part",
+     "p": "Le fichier est ouvert et lu sur votre iPhone, iPad ou Mac. Rien n'est envoyé, aucune banque n'est contactée et Spendry ne vous demande jamais votre mot de passe bancaire."
+    },
+    {
+     "h": "Une catégorie pour chaque opération",
+     "p": "Chaque ligne arrive avec une catégorie proposée. Si vous en changez une, Spendry propose d'appliquer le même choix à toutes les lignes du même nom et s'en souvient pour le prochain relevé."
+    },
+    {
+     "h": "Rien n'est compté deux fois",
+     "p": "Les opérations déjà enregistrées sont signalées, un mois qui se chevauche n'ajoute que le nouveau. Le paiement de la carte depuis votre compte est rattaché à la carte au lieu de compter comme une dépense."
+    }
+   ],
+   "steps_title": "Comment importer un relevé bancaire",
+   "steps": [
+    "Téléchargez le relevé depuis l'application ou le site de votre banque en PDF, Excel ou CSV.",
+    "Dans Spendry, ouvrez Accueil, touchez Ajouter depuis un relevé et choisissez le fichier.",
+    "Vérifiez la liste. Chaque ligne montre sa date, son montant et une catégorie proposée que vous pouvez changer.",
+    "Ajoutez les opérations. Votre solde, vos budgets et vos graphiques montrent maintenant tout le mois."
+   ],
+   "why_title": "Pourquoi un fichier plutôt qu'une connexion bancaire",
+   "why": [
+    "Votre mot de passe bancaire reste entre vos mains, sans intermédiaire entre vous et votre banque.",
+    "Inutile d'attendre que votre banque soit prise en charge. Le lecteur travaille à partir du fichier lui-même.",
+    "Tout le mois arrive d'un coup, sans saisir chaque dépense.",
+    "Vous voyez chaque ligne avant de l'ajouter et pouvez annuler l'import juste après."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "debt"
+   ],
+   "guides": [
+    "track-spending-without-bank-login",
+    "make-a-monthly-budget",
+    "track-subscriptions"
+   ],
+   "faq": [
+    {
+     "q": "Quels relevés Spendry sait-il lire ?",
+     "a": "Les fichiers PDF, Excel (.xlsx et .xls) et CSV téléchargés depuis une banque, en 44 langues. Les PDF numérisés sont aussi lus sur l'appareil."
+    },
+    {
+     "q": "Mon relevé est-il envoyé quelque part ?",
+     "a": "Non. Le fichier est lu sur votre appareil et n'est envoyé nulle part. Spendry ne demande pas vos identifiants bancaires et n'a aucun serveur qui reçoit vos données."
+    },
+    {
+     "q": "L'import est-il gratuit ?",
+     "a": "Lire un relevé et vérifier ses opérations est gratuit. Les ajouter à vos enregistrements fait partie de Premium, qui commence par une semaine gratuite."
+    },
+    {
+     "q": "Importer deux fois le même relevé crée-t-il des doublons ?",
+     "a": "Non. Les opérations que Spendry connaît déjà sont marquées comme enregistrées et seules les nouvelles sont ajoutées."
+    },
+    {
+     "q": "Puis-je ajouter ma carte de crédit depuis son relevé ?",
+     "a": "Oui. Dans Dettes, touchez le plus et choisissez Ajouter depuis un relevé. La limite, le solde, la date d'échéance et les mensualités se remplissent seuls."
     }
    ]
   },

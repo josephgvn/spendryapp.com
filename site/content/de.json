@@ -94,6 +94,21 @@
     "key": "themes",
     "title": "Individuelles Design",
     "text": "Über fünfzig Farbschemata für den hellen und dunklen Modus."
+   },
+   {
+    "key": "statement",
+    "title": "Ihr Kontoauszug, für Sie gelesen",
+    "text": "Wählen Sie das PDF, Excel oder CSV Ihrer Bank. Die Umsätze kommen nach Kategorien sortiert, gelesen auf Ihrem Gerät."
+   },
+   {
+    "key": "card-statement",
+    "title": "Karten aus ihrer Abrechnung",
+    "text": "Limit, Saldo, Fälligkeit und Raten kommen direkt aus der Kartenabrechnung."
+   },
+   {
+    "key": "pictures",
+    "title": "Kategorien mit eigenen Bildern",
+    "text": "Geben Sie einer Kategorie ein Bild aus Ihren Fotos. Listen zeigen es anstelle des Symbols."
    }
   ]
  },
@@ -219,6 +234,11 @@
    {
     "q": "Verbindet sich Spendry mit meiner Bank?",
     "a": "Nein. Die App fragt nie nach Zugangsdaten. Sie tragen Ausgaben selbst ein oder nutzen Kurzbefehle und Mitteilungen."
+   },
+   {
+    "key": "statement",
+    "q": "Kann ich meinen Kontoauszug importieren?",
+    "a": "Ja. Wählen Sie die PDF-, Excel- oder CSV-Datei Ihrer Bank. Spendry liest die Umsätze, ordnet sie Kategorien zu und aktualisiert Ihren Kontostand. Die Datei wird auf Ihrem Gerät gelesen und nirgendwohin gesendet."
    },
    {
     "q": "Wo werden meine Daten gespeichert?",
@@ -1635,6 +1655,81 @@
     {
      "q": "Auf welchen Geräten läuft Spendry?",
      "a": "Auf iPhone und iPad mit iOS 17 oder neuer. Eine Mac-Version ist ebenfalls im Mac App Store verfügbar."
+    }
+   ]
+  },
+  {
+   "key": "bank-statement-import",
+   "slug": "import-bank-statement",
+   "nav": "Kontoauszug importieren",
+   "screen": "01",
+   "footer": true,
+   "title": "Kontoauszug in die Budget-App importieren: Spendry",
+   "description": "Wählen Sie den PDF-, Excel- oder CSV-Auszug Ihrer Bank. Spendry liest ihn auf Ihrem iPhone, ordnet die Umsätze Kategorien zu und aktualisiert Ihren Kontostand. Ohne Bank-Login.",
+   "h1": "Kontoauszug importieren und sehen, wohin der Monat gegangen ist",
+   "lead": "Laden Sie Ihren Kontoauszug als PDF, Excel oder CSV bei Ihrer Bank herunter und wählen Sie ihn in Spendry. Die App liest jeden Umsatz auf Ihrem Gerät, schlägt eine Kategorie vor und bringt Ihren Kontostand auf den neuesten Stand. Ihr Bank-Login bleibt bei Ihnen.",
+   "points": [
+    {
+     "h": "PDF, Excel oder CSV, so wie Ihre Bank ihn liefert",
+     "p": "Es gibt keine Vorlage auszufüllen. Spendry findet Datum, Verwendungszweck und Betrag selbst, versteht Auszüge in 44 Sprachen und liest auch eingescannte PDFs. Sie können mehrere Dateien auf einmal wählen."
+    },
+    {
+     "h": "Auf Ihrem Gerät gelesen, nirgendwohin gesendet",
+     "p": "Die Datei wird auf Ihrem iPhone, iPad oder Mac geöffnet und gelesen. Nichts wird hochgeladen, keine Bank wird kontaktiert, und Spendry fragt nie nach Ihrem Bankpasswort."
+    },
+    {
+     "h": "Eine Kategorie für jeden Umsatz",
+     "p": "Jede Zeile kommt mit einer vorgeschlagenen Kategorie. Ändern Sie eine, bietet Spendry an, alle Zeilen mit demselben Namen gleich zu behandeln, und merkt es sich für den nächsten Auszug."
+    },
+    {
+     "h": "Nichts wird doppelt gezählt",
+     "p": "Bereits erfasste Umsätze werden markiert, bei einem überlappenden Monat kommt nur Neues hinzu. Die Zahlung an die Kreditkarte vom Girokonto wird der Karte zugeordnet und nicht als Ausgabe gezählt."
+    }
+   ],
+   "steps_title": "So importieren Sie einen Kontoauszug",
+   "steps": [
+    "Laden Sie den Auszug in der App oder im Online-Banking Ihrer Bank als PDF, Excel oder CSV herunter.",
+    "Öffnen Sie in Spendry Home, tippen Sie auf Aus Kontoauszug hinzufügen und wählen Sie die Datei.",
+    "Prüfen Sie die Liste. Jede Zeile zeigt Datum, Betrag und eine vorgeschlagene Kategorie, die Sie ändern können.",
+    "Fügen Sie die Umsätze hinzu. Kontostand, Budgets und Diagramme zeigen jetzt den ganzen Monat."
+   ],
+   "why_title": "Warum eine Datei statt einer Bankverbindung",
+   "why": [
+    "Ihr Bankpasswort bleibt bei Ihnen, und kein Dienst steht zwischen Ihnen und Ihrer Bank.",
+    "Sie müssen nicht warten, bis Ihre Bank auf einer Liste steht. Der Leser arbeitet mit der Datei selbst.",
+    "Der ganze Monat kommt auf einmal, ohne jede Ausgabe einzutippen.",
+    "Sie sehen jede Zeile, bevor sie hinzugefügt wird, und können den Import gleich danach rückgängig machen."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "debt"
+   ],
+   "guides": [
+    "track-spending-without-bank-login",
+    "make-a-monthly-budget",
+    "track-subscriptions"
+   ],
+   "faq": [
+    {
+     "q": "Welche Kontoauszüge kann Spendry lesen?",
+     "a": "PDF-, Excel- (.xlsx und .xls) und CSV-Dateien von Banken, in 44 Sprachen. Eingescannte PDFs werden ebenfalls auf dem Gerät gelesen."
+    },
+    {
+     "q": "Wird mein Kontoauszug irgendwo hochgeladen?",
+     "a": "Nein. Die Datei wird auf Ihrem Gerät gelesen und nirgendwohin gesendet. Spendry fragt nicht nach Ihrem Bank-Login und hat keinen Server, der Ihre Daten empfängt."
+    },
+    {
+     "q": "Ist der Import kostenlos?",
+     "a": "Einen Auszug lesen und seine Umsätze prüfen ist kostenlos. Die Umsätze zu Ihren Einträgen hinzuzufügen gehört zu Premium, das mit einer kostenlosen Woche beginnt."
+    },
+    {
+     "q": "Entstehen Duplikate, wenn ich denselben Auszug zweimal importiere?",
+     "a": "Nein. Umsätze, die Spendry schon kennt, werden als erfasst markiert, und nur neue werden hinzugefügt."
+    },
+    {
+     "q": "Kann ich meine Kreditkarte aus ihrer Abrechnung anlegen?",
+     "a": "Ja. Tippen Sie unter Schulden auf das Plus und wählen Sie Aus Auszug hinzufügen. Limit, Saldo, Fälligkeit und Raten werden automatisch ausgefüllt."
     }
    ]
   },
