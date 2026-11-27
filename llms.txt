@@ -5,7 +5,12 @@
 Spendry is a personal finance app for iPhone, iPad and Mac, made by an independent developer. It tracks budgets, credit
 cards, loans, installments, overdrafts, bills, subscriptions, savings goals and investments, shows the date you will be
 debt-free and reminds you before payments are due. It never asks for a bank login: you add your accounts and records
-yourself, and your data stays on your devices and in your own iCloud. The site's calculators are free, run in the browser
+yourself, and your data stays on your devices and in your own iCloud. Since version 4.0 (November 2026) it also reads
+bank statements: you pick the PDF, Excel or CSV file downloaded from your bank, the file is read on the device and is
+never uploaded, each transaction gets a suggested category, entries already recorded are not added twice, and a credit
+card or an overdraft can be set up from its statement (limit, balance, minimum payment, due date, installments).
+Reading and reviewing a statement is free; adding its transactions is part of Premium. Categories can carry a picture
+from the user's own photos. The site's calculators are free, run in the browser
 and send nothing anywhere. The site is in 47 languages; English is at https://spendryapp.com/ and Turkish at https://spendryapp.com/tr/.
 
 ## Free calculators
@@ -18,6 +23,7 @@ and send nothing anywhere. The site is in 47 languages; English is at https://sp
 
 ## What the app does
 - [Budget app](https://spendryapp.com/budget-app/): Spendry is a budget app for iPhone and iPad: category budgets that warn you before they run out, every card, loan and bill in one place, and reminders before payments are due.
+- [Import a bank statement](https://spendryapp.com/import-bank-statement/): Pick the PDF, Excel or CSV statement from your bank. Spendry reads it on your iPhone, sorts the transactions into categories and updates your balance. No bank login.
 - [Budget app without bank login](https://spendryapp.com/budget-app-without-bank-login/): A budget app that never asks for your bank login: add expenses yourself, import them from bank messages or log Apple Pay purchases with Shortcuts. Your data stays on your iPhone.
 - [Debt payoff app](https://spendryapp.com/debt-payoff-app/): Spendry puts every card, loan, overdraft and personal debt in one plan, orders them with the snowball or avalanche method and shows the month you'll be debt-free.
 - [Credit card tracker](https://spendryapp.com/credit-card-tracker-app/): Track every credit card in Spendry: when each statement closes, when it is due, the balance and installments, with a reminder before every due date.
@@ -30,6 +36,11 @@ and send nothing anywhere. The site is in 47 languages; English is at https://sp
 - [Shared budget app](https://spendryapp.com/shared-budget-app/): Share budgets and savings goals with your partner or family in Spendry. Everyone uses their own iPhone and Apple Account, and shared items sync through iCloud.
 - [Mint alternative](https://spendryapp.com/mint-alternative/): Mint closed in March 2024. Spendry is an iPhone budget app with budgets, bills, cards, loans and a debt-free date, without a bank login and with no data collected.
 - [Loan tracker](https://spendryapp.com/loan-tracker-app/): Track every loan in Spendry: the remaining balance, the interest and principal in each payment, the payments left and a reminder before each installment.
+- [Credit card statement import](https://spendryapp.com/credit-card-statement-import/): Add your credit card to Spendry from its statement. The limit, the balance, the minimum payment, the due date and the installments fill in by themselves, read on your device.
+- [PDF statement to expenses](https://spendryapp.com/pdf-bank-statement-to-expenses/): Pick a PDF bank statement and Spendry lists every transaction with a category, on your iPhone. Scanned PDFs are read too. Nothing is uploaded.
+- [CSV and Excel import](https://spendryapp.com/budget-app-csv-import/): Import your bank's CSV or Excel export into Spendry. Columns, dates and decimal marks are found for you, every line gets a category, and the file stays on your device.
+- [Automatic expense categories](https://spendryapp.com/automatic-expense-categorization/): Spendry reads your bank statement and suggests a category for every transaction. Fix one and the rest with the same name follow. All on your device.
+- [Custom categories](https://spendryapp.com/budget-app-custom-categories/): Make your own spending categories in Spendry and give each a symbol, a color or a picture from your photos. Budgets, charts and lists follow your categories.
 
 ## Spendry Notes, the companion notes app, and the Spendry & Notes bundle
 Spendry Notes is a free iPhone notes app that understands money: shopping lists add up as you write, the days in your
@@ -96,6 +107,8 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 - [How to track your net worth](https://spendryapp.com/guides/track-net-worth/): Net worth is what you own minus what you owe. Track savings, investments, gold and debts in one place and watch the number grow.
 - [How to share a budget with your partner](https://spendryapp.com/guides/shared-budget-with-partner/): Share a budget or a savings goal with your partner or family through iCloud. Everyone adds expenses and sees the same numbers, with no shared login.
 - [Log Apple Pay purchases automatically](https://spendryapp.com/guides/log-apple-pay-purchases-automatically/): Use a ready-made Shortcuts automation to log every Apple Pay purchase in Spendry, so your budgets stay up to date without typing.
+- [How to download your bank statement as Excel, CSV or PDF](https://spendryapp.com/guides/download-bank-statement-excel-csv-pdf/): Where banks keep the export button, which format to choose and what to do with the file: a short guide to downloading your statement.
+- [How to turn a bank statement into a monthly budget](https://spendryapp.com/guides/bank-statement-to-monthly-budget/): Use last month's statement to see what you really spend, set limits that fit and catch the subscriptions you forgot.
 
 ## Türkçe (Turkish)
 - [Borç kapatma hesaplama](https://spendryapp.com/tr/borc-kapatma-hesaplama/): Borç kapatma hesaplama: kar topu ve çığ yöntemini karşılaştır, borçsuz olacağın ayı ve ödeyeceğin toplam faizi gör. Kredi kartı, kredi ve KMH için ücretsiz.
@@ -105,6 +118,7 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 - [Birikim hesaplama](https://spendryapp.com/tr/birikim-hesaplama/): Ücretsiz birikim hesaplama aracı. Hedefini, birikmiş paranı ve süreni gir; her ay ne kadar biriktirmen gerektiğini getirisiyle birlikte gör.
 - [Abonelik maliyeti hesaplama](https://spendryapp.com/tr/abonelik-maliyeti-hesaplama/): Ücretsiz abonelik hesaplama aracı. Aboneliklerini fiyatı ve ödeme döngüsüyle listele; aylık, yıllık ve beş yıllık toplamını gör.
 - [Bütçe uygulaması](https://spendryapp.com/tr/butce-uygulamasi/): Spendry iPhone ve iPad için bir bütçe uygulaması: kategori bütçeleri dolmadan uyarır, kartlar, krediler ve faturalar tek yerde durur, ödeme gününden önce hatırlatır.
+- [Banka ekstresi aktarma](https://spendryapp.com/tr/banka-ekstresi-aktarma/): Bankandan indirdiğin PDF, Excel ya da CSV ekstreyi seç. Spendry hesap hareketlerini telefonunda okur, kategorilere ayırır ve bakiyeni günceller. Banka şifresi istemez.
 - [Banka şifresi istemeyen bütçe uygulaması](https://spendryapp.com/tr/banka-sifresi-istemeyen-butce-uygulamasi/): Banka şifreni hiç istemeyen bir bütçe uygulaması: harcamaları kendin ekle, banka SMS'lerinden aktar ya da Apple Pay harcamalarını otomatik kaydet. Verilerin iPhone'unda kalır.
 - [Borç takip uygulaması](https://spendryapp.com/tr/borc-takip-uygulamasi/): Spendry kredi kartlarını, kredileri, KMH'yi, taksitleri ve şahıs borçlarını tek planda toplar; kar topu ya da çığ yöntemiyle sıralar ve borçsuz olacağın ayı gösterir.
 - [Kredi kartı takip uygulaması](https://spendryapp.com/tr/kredi-karti-takip-uygulamasi/): Tüm kredi kartlarını Spendry'de takip et: ekstrenin ne zaman kesildiği, son ödeme günü, borç ve taksitler; her son ödeme gününden önce hatırlatma.
@@ -117,6 +131,11 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 - [Ortak bütçe uygulaması](https://spendryapp.com/tr/ortak-butce-uygulamasi/): Spendry'de bütçeleri ve birikim hedeflerini eşinle ya da ailenle paylaş. Herkes kendi iPhone'unu ve Apple Hesabı'nı kullanır, paylaşılanlar iCloud üzerinden eşitlenir.
 - [Gelir gider takip uygulaması](https://spendryapp.com/tr/gelir-gider-takip-uygulamasi/): Gelirini ve giderini Spendry'de takip et: aylık bakiye, kategoriye göre harcamalar, kart ödemeleri, taksitler ve faturalar tek ekranda. Banka şifresi istemez.
 - [Kredi takip uygulaması](https://spendryapp.com/tr/kredi-takip-uygulamasi/): Tüm kredilerini Spendry'de takip et: kalan borç, her taksitteki faiz ve anapara, kalan taksit sayısı ve her taksitten önce hatırlatma.
+- [Kredi kartı ekstresi okuma](https://spendryapp.com/tr/kredi-karti-ekstresi-okuma/): Kredi kartını Spendry'ye ekstresinden ekle. Limit, dönem borcu, asgari ödeme, son ödeme tarihi ve taksitler kendiliğinden dolar, dosya cihazında okunur.
+- [PDF ekstreden harcama dökümü](https://spendryapp.com/tr/pdf-ekstre-harcama-dokumu/): PDF banka ekstreni seç, Spendry her hareketi kategorisiyle listelesin. Taranmış PDF'ler de okunur, hiçbir şey yüklenmez.
+- [Excel ve CSV aktarma](https://spendryapp.com/tr/excel-hesap-hareketleri-aktarma/): Bankandan indirdiğin Excel ya da CSV hesap hareketlerini Spendry'ye aktar. Sütunlar, tarihler ve ondalık işaretleri kendiliğinden bulunur, dosya cihazında kalır.
+- [Otomatik harcama kategorileri](https://spendryapp.com/tr/otomatik-harcama-kategorileri/): Spendry banka ekstreni okur ve her harekete bir kategori önerir. Birini düzelt, aynı adlı diğerleri de düzelsin. Hepsi cihazında.
+- [Özel kategoriler](https://spendryapp.com/tr/ozel-kategorili-butce-uygulamasi/): Spendry'de kendi harcama kategorilerini oluştur, her birine bir simge, bir renk ya da fotoğraflarından bir görsel ver. Bütçeler, grafikler ve listeler senin kategorilerini izler.
 - [Spendry Notes](https://spendryapp.com/tr/spendry-notes/): Spendry Notes, alışveriş listelerini toplayan, notlarındaki günleri plana çeviren ve Spendry ile çalışan ücretsiz bir iPhone not uygulaması.
 - [Market listesi uygulaması](https://spendryapp.com/tr/market-listesi-uygulamasi/): Yazdıkça fiyatları toplayan, alınacakları gösteren ve geçen sefer ödediğin fiyatı hatırlayan ücretsiz iPhone market listesi uygulaması.
 - [Fiyatlı alışveriş listesi](https://spendryapp.com/tr/fiyatli-alisveris-listesi/): Alışveriş listeni fiyatlarıyla yaz; Spendry Notes toplamı anlık tutar, indirimleri hesaplar ve bütçende ne kaldığını gösterir.
@@ -165,6 +184,8 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 - [Net değerini nasıl takip edersin?](https://spendryapp.com/tr/rehberler/net-varlik-takibi/): Net değer, sahip olduklarından borçların çıkınca kalan tutardır. Birikimlerini, yatırımlarını, altınını ve borçlarını tek yerde takip et.
 - [Eşinle ortak bütçe nasıl yapılır?](https://spendryapp.com/tr/rehberler/esinle-ortak-butce/): Bir bütçeyi ya da birikim hedefini iCloud üzerinden eşinle veya ailenle paylaş. Herkes gider ekler, aynı rakamları görür, ortak şifre gerekmez.
 - [Apple Pay harcamalarını otomatik olarak kaydet](https://spendryapp.com/tr/rehberler/apple-pay-harcamalarini-otomatik-kaydetme/): Hazır bir Kestirmeler otomasyonuyla her Apple Pay alışverişini Spendry'ye kaydet; bütçelerin yazı yazmadan güncel kalsın.
+- [Banka ekstresi ve hesap hareketleri Excel ya da PDF olarak nasıl indirilir](https://spendryapp.com/tr/rehberler/hesap-hareketleri-excel-pdf-indirme/): Bankalar indirme düğmesini nereye koyar, hangi biçim seçilmeli ve dosyayla ne yapılır: banka ekstresi indirmek için kısa bir rehber.
+- [Banka ekstresinden aylık bütçe nasıl çıkarılır](https://spendryapp.com/tr/rehberler/ekstreden-aylik-butce/): Geçen ayın ekstresiyle gerçekte ne harcadığını gör, sana uyan sınırlar koy ve unuttuğun abonelikleri yakala.
 
 ## App
 - [Spendry on the App Store](https://apps.apple.com/app/apple-store/id6754893380?pt=128270734&ct=web-en-llms&mt=8)

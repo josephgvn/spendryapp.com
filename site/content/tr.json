@@ -94,6 +94,21 @@
     "key": "themes",
     "title": "Tamamen sana göre",
     "text": "Açık ya da koyu, elliden fazla tema."
+   },
+   {
+    "key": "statement",
+    "title": "Ekstreni senin yerine okur",
+    "text": "Bankandan indirdiğin PDF, Excel ya da CSV'yi seç. Hareketler cihazında okunur, kategorilere ayrılmış gelir."
+   },
+   {
+    "key": "card-statement",
+    "title": "Kart, ekstresinden",
+    "text": "Limit, borç, son ödeme tarihi ve taksitler kartın kendi ekstresinden dolar."
+   },
+   {
+    "key": "pictures",
+    "title": "Kategorilere kendi görselin",
+    "text": "Kategoriye fotoğraflarından bir görsel ver. Listeler onu simgenin yerinde gösterir."
    }
   ]
  },
@@ -175,7 +190,7 @@
   "pillars": [
    {
     "title": "Banka şifresi yok",
-    "text": "Spendry bankana bağlanmaz. Kayıtları sen eklersin ya da banka mesajlarından içeri alırsın."
+    "text": "Spendry bankana bağlanmaz. Kayıtları sen eklersin ya da ekstre dosyandan ve banka mesajlarından içeri alırsın."
    },
    {
     "title": "Veri toplanmaz",
@@ -218,7 +233,12 @@
    },
    {
     "q": "Bankama bağlanıyor mu?",
-    "a": "Hayır. Banka şifresi istemez. Kayıtları kendin eklersin ya da banka SMS'lerinden ve Kestirmeler otomasyonlarından içeri alırsın."
+    "a": "Hayır. Banka şifresi istemez. Kayıtları kendin eklersin ya da ekstre dosyandan, banka SMS'lerinden ve Kestirmeler otomasyonlarından içeri alırsın."
+   },
+   {
+    "key": "statement",
+    "q": "Banka ekstremi aktarabilir miyim?",
+    "a": "Evet. Bankandan indirdiğin PDF, Excel ya da CSV dosyasını seçmen yeterli. Spendry hesap hareketlerini okur, kategorilere ayırır ve bakiyeni günceller. Dosya cihazında okunur, hiçbir yere gönderilmez."
    },
    {
     "q": "Verilerim nerede duruyor?",
@@ -1191,7 +1211,7 @@
     },
     {
      "q": "İşlemleri içe aktarabilir miyim?",
-     "a": "Evet. Banka mesajlarından ya da Kestirmeler otomasyonlarıyla, banka şifresi paylaşmadan aktarabilirsin."
+     "a": "Evet. Ekstre dosyandan (PDF, Excel ya da CSV), banka mesajlarından ya da Kestirmeler otomasyonlarıyla, banka şifresi paylaşmadan aktarabilirsin."
     }
    ],
    "screen": "02",
@@ -1388,6 +1408,76 @@
    ],
    "screen": "02",
    "tool": ""
+  },
+  {
+   "key": "download-bank-statement",
+   "slug": "hesap-hareketleri-excel-pdf-indirme",
+   "screen": "01",
+   "tool": "",
+   "published": "2026-11-28",
+   "title": "Hesap Hareketleri Excel ya da PDF Olarak Nasıl İndirilir",
+   "description": "Bankalar indirme düğmesini nereye koyar, hangi biçim seçilmeli ve dosyayla ne yapılır: banka ekstresi indirmek için kısa bir rehber.",
+   "h1": "Banka ekstresi ve hesap hareketleri Excel ya da PDF olarak nasıl indirilir",
+   "intro": [
+    "Neredeyse her banka hesap hareketlerini dosya olarak indirmene izin verir. Düğme çoğu zaman ilk ekranda değildir ama hemen hemen hep aynı yerdedir.",
+    "Dosya elindeyse bir bütçe uygulaması onu senin yerine okuyabilir, ayı tek tek yazman gerekmez."
+   ],
+   "steps_title": "Nerede bulunur",
+   "steps": [
+    "Bankanın uygulamasını ya da internet şubesini aç, istediğin hesaba ya da karta gir.",
+    "Hesap Hareketleri, İşlemler ya da Ekstre bölümünü, ardından Dışa Aktar, İndir ya da paylaş simgesini ara.",
+    "Tarih aralığını seç. Tam bir takvim ayı ya da kartın ekstre dönemi en kullanışlısıdır.",
+    "Biçimi seç: varsa Excel ya da CSV, yoksa PDF.",
+    "Dosyayı iPhone'unda Dosyalar'a kaydet, sonra Spendry'de Ekstreden Ekle ile seç."
+   ],
+   "example_title": "Hangi biçimi seçmeli",
+   "example": "Excel ve CSV her sütunu ayrı tutar, bu yüzden en sağlam okunan onlardır. PDF de olur: Spendry tablosunu, taranmış sayfaları da okur. Bankan her ay e-postayla ekstre gönderiyorsa kullanacağın dosya o PDF'tir.",
+   "tip": "Ekstreyi her ay aynı gün, kesildikten hemen sonra indir. Aktarma bir dakika sürer, hiçbir şey çakışmaz.",
+   "faq": [
+    {
+     "q": "Bankam yalnızca PDF veriyor. Yeterli mi?",
+     "a": "Evet. Spendry PDF ekstreleri, taranmış olanlar dahil, cihazında okur."
+    },
+    {
+     "q": "Ekstreleri telefonumda tutmak güvenli mi?",
+     "a": "Ekstrede hesap numaran ve harcamaların yazar, bu yüzden onu Dosyalar'da ya da iCloud Drive'da tut, işin bitmiş kopyaları sil. Spendry dosyayı olduğu yerde okur ve hiçbir yere göndermez."
+    }
+   ]
+  },
+  {
+   "key": "bank-statement-to-monthly-budget",
+   "slug": "ekstreden-aylik-butce",
+   "screen": "04",
+   "tool": "budget",
+   "published": "2026-11-28",
+   "title": "Banka Ekstresinden Aylık Bütçe Nasıl Çıkarılır",
+   "description": "Geçen ayın ekstresiyle gerçekte ne harcadığını gör, sana uyan sınırlar koy ve unuttuğun abonelikleri yakala.",
+   "h1": "Banka ekstresinden aylık bütçe nasıl çıkarılır",
+   "intro": [
+    "Tahminle yapılan bütçe çoğu zaman ayın sonunu görmez. Ekstren ne harcadığını zaten biliyor: iş onu ayırmakta.",
+    "Tam bir ayla başla. Her satır bir kategoriye girince sınırlar neredeyse kendiliğinden belli olur."
+   ],
+   "steps_title": "Ekstreden bütçeye",
+   "steps": [
+    "Geçen ayın ekstresini Spendry'ye aktar ve önerilen kategorileri kontrol et.",
+    "İstatistikler'i aç, kategori toplamlarına bak. Gerçek rakamların bunlar.",
+    "Dizginlemek istediğin kategorilere, harcadığının biraz altında bir bütçe koy.",
+    "Her ay tekrarlayan çekimleri bul, abonelik ya da tekrarlayan ödeme olarak ekle ki günü gelmeden görünsünler.",
+    "Gelecek ay yeni ekstreyi aktar ve karşılaştır."
+   ],
+   "example_title": "Bir örnek",
+   "example": "Geçen ayın ekstresi markete 18.400 TL, dışarıda yemeğe 9.200 TL, aboneliklere 2.150 TL gittiğini gösteriyor olsun. Marketi 18.400 TL'de tutup dışarıda yemeğe 7.500 TL sınır koymak ve 350 TL'lik bir aboneliği iptal etmek, başka hiçbir şeyi değiştirmeden ayda 2.050 TL, yılda 24.600 TL boşaltır.",
+   "tip": "Önce tek bir ekstreyle başla. Üç aylık geçmiş güzeldir ama sınır koymak için bir ay yeter.",
+   "faq": [
+    {
+     "q": "Kaç aylık ekstre gerekir?",
+     "a": "Başlamak için tam bir ay yeter. Daha fazla ay, arada bir gelen faturaları dengeler."
+    },
+    {
+     "q": "Nakit harcamalar ne olacak?",
+     "a": "Ekstre yalnızca çekilen parayı gösterir. Nakitle aldıklarını kendin ekle, birkaç saniye sürer."
+    }
+   ]
   }
  ],
  "guides_index": {
@@ -2253,6 +2343,89 @@
     {
      "q": "Hangi cihazlarda çalışır?",
      "a": "iOS 17 ve sonrası iPhone ve iPad'de. Mac App Store'da Mac sürümü de var."
+    },
+    {
+     "q": "Bakiyenin sonraki aya devretmesini kapatabilir miyim?",
+     "a": "Evet. Bütçe Ayarları'nda bakiyeyi sonraki aya devretme seçeneği var, istersen kapatırsın."
+    }
+   ]
+  },
+  {
+   "key": "bank-statement-import",
+   "slug": "banka-ekstresi-aktarma",
+   "nav": "Banka ekstresi aktarma",
+   "screen": "01",
+   "footer": true,
+   "title": "Banka Ekstresini Bütçe Uygulamasına Aktar: Spendry",
+   "description": "Bankandan indirdiğin PDF, Excel ya da CSV ekstreyi seç. Spendry hesap hareketlerini telefonunda okur, kategorilere ayırır ve bakiyeni günceller. Banka şifresi istemez.",
+   "h1": "Banka ekstreni aktar, ayın nereye gittiğini gör",
+   "lead": "Ekstreni bankandan PDF, Excel ya da CSV olarak indir ve Spendry'de seç. Uygulama her hesap hareketini cihazında okur, her birine bir kategori önerir ve bakiyeni günceller. Banka şifren sende kalır.",
+   "points": [
+    {
+     "h": "PDF, Excel ya da CSV, bankan nasıl veriyorsa",
+     "p": "Doldurulacak bir şablon yok. Spendry dosyadaki tarihleri, açıklamaları ve tutarları kendisi bulur, 44 dildeki ekstreleri anlar ve taranmış PDF'leri de okur. Birden fazla dosyayı birlikte seçebilirsin."
+    },
+    {
+     "h": "Cihazında okunur, hiçbir yere gönderilmez",
+     "p": "Dosya iPhone'unda, iPad'inde ya da Mac'inde açılır ve okunur. Hiçbir şey yüklenmez, bankana bağlanılmaz ve Spendry banka şifreni hiç istemez."
+    },
+    {
+     "h": "Her satıra bir kategori",
+     "p": "Her hareket önerilen bir kategoriyle gelir. Birini değiştirdiğinde Spendry aynı adlı bütün satırlara uygulamayı önerir ve seçimini sonraki ekstre için hatırlar."
+    },
+    {
+     "h": "Hiçbir şey iki kez sayılmaz",
+     "p": "Daha önce kaydettiğin hareketler işaretlenir, böylece çakışan bir ayı aktardığında yalnızca yeni olanlar eklenir. Hesabından yaptığın kredi kartı ödemesi harcama sayılmaz, karta bağlanır."
+    }
+   ],
+   "steps_title": "Banka ekstresi nasıl aktarılır",
+   "steps": [
+    "Ekstreni bankanın uygulamasından ya da internet şubesinden PDF, Excel ya da CSV olarak indir.",
+    "Spendry'de Ana Sayfa'yı aç, Ekstreden Ekle'ye dokun ve dosyayı seç.",
+    "Listeye göz at. Her satırda tarih, tutar ve önerilen kategori görünür, kategoriyi istediğin gibi değiştirebilirsin.",
+    "Satırları ekle. Bakiyen, bütçelerin ve grafiklerin artık bütün ayı gösterir."
+   ],
+   "why_title": "Neden banka bağlantısı yerine ekstre dosyası",
+   "why": [
+    "Banka şifren kimseye gitmez, seninle bankan arasına bir aracı girmez.",
+    "Desteklenen bankalar listesini beklemen gerekmez. Okuyucu dosyanın kendisinden çalışır.",
+    "Bütün ay bir seferde gelir, her harcamayı tek tek yazmazsın.",
+    "Her satırı eklenmeden önce görürsün, aktarımı hemen ardından geri alabilirsin."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "debt"
+   ],
+   "guides": [
+    "download-bank-statement",
+    "bank-statement-to-monthly-budget",
+    "track-spending-without-bank-login"
+   ],
+   "faq": [
+    {
+     "q": "Spendry hangi ekstre dosyalarını okur?",
+     "a": "Bankadan indirilen PDF, Excel (.xlsx ve .xls) ve CSV dosyalarını, 44 dilde. Taranmış PDF'ler de cihazda okunur."
+    },
+    {
+     "q": "Ekstrem bir yere yükleniyor mu?",
+     "a": "Hayır. Dosya cihazında okunur ve hiçbir yere gönderilmez. Spendry banka şifreni istemez, kayıtlarını alan bir sunucusu da yoktur."
+    },
+    {
+     "q": "Ekstre aktarmak ücretsiz mi?",
+     "a": "Ekstreyi okutmak ve hareketlerini incelemek ücretsiz. Hareketleri kayıtlarına eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+    },
+    {
+     "q": "Aynı ekstreyi iki kez aktarırsam kayıtlar çiftlenir mi?",
+     "a": "Hayır. Spendry'de zaten duran hareketler kayıtlı olarak işaretlenir, yalnızca yeni olanlar eklenir."
+    },
+    {
+     "q": "Spendry bankamın dosyasını okuyamazsa ne olur?",
+     "a": "Tahmin yürütmez, okuyamadığını söyler. Aynı ekstrenin Excel ya da CSV halini dene, bankalar çoğu zaman PDF'in yanında bunu da verir. Olmazsa support@spendryapp.com adresine yaz."
+    },
+    {
+     "q": "Hangi sürüm gerekiyor?",
+     "a": "iPhone, iPad ve Mac'te Spendry 4.0 ya da sonrası."
     }
    ]
   },
@@ -2323,6 +2496,10 @@
     {
      "q": "Verilerim güvende mi?",
      "a": "Spendry hiçbir veri toplamaz. Kayıtların cihazında durur, kendi iCloud'un üzerinden eşitlenir ve uygulamayı Face ID ile kilitleyebilirsin."
+    },
+    {
+     "q": "Bankamı bağlamadan ekstremi aktarabilir miyim?",
+     "a": "Evet. Ekstreni PDF, Excel ya da CSV olarak indir ve Spendry'de seç. Dosya cihazında okunur, banka şifren hiç işin içine girmez."
     }
    ]
   },
@@ -2462,6 +2639,10 @@
     {
      "q": "Bankama bağlanır mı?",
      "a": "Hayır. Spendry banka şifresi istemez; kartlarını ekler, ödemelerini kendin kaydedersin."
+    },
+    {
+     "q": "Kartı ekstresinden ekleyebilir miyim?",
+     "a": "Evet. Borçlar'da artıya dokun ve Ekstreden Ekle'yi seç. Limit, borç, son ödeme tarihi ve taksitler dosyadan dolar."
     }
    ]
   },
@@ -2531,6 +2712,10 @@
     {
      "q": "Hatırlatmalar için internet gerekir mi?",
      "a": "Hayır. Hatırlatmalar cihazında planlanır."
+    },
+    {
+     "q": "Bir ödeme için birden fazla hatırlatma alabilir miyim?",
+     "a": "Evet. Ayarlar'dan İkinci Hatırlatma'yı aç ve saatini seç. Bir ödemeyi yanlışlıkla ödendi diye işaretlersen Geri Al ile geri alırsın."
     }
    ]
   },
@@ -2666,6 +2851,10 @@
     {
      "q": "Ücretsiz mi?",
      "a": "Evet, temel özellikler ücretsiz. Premium isteğe bağlı; ilk hafta ücretsiz denersin."
+    },
+    {
+     "q": "Harcamalarımı banka ekstremden aktarabilir miyim?",
+     "a": "Evet. Bankandan indirdiğin PDF, Excel ya da CSV ekstreyi seç, Spendry hareketleri kategorileriyle listelesin. Dosya cihazında okunur."
     }
    ]
   },
@@ -3005,6 +3194,10 @@
     {
      "q": "Ücretsiz mi?",
      "a": "Evet, temel özellikler ücretsiz. Premium aylık ya da yıllık abonelik (ilk hafta ücretsiz) veya tek seferlik Ömür Boyu olarak alınabilir."
+    },
+    {
+     "q": "Gelir ve giderlerimi banka ekstremden aktarabilir miyim?",
+     "a": "Evet. Hesap hareketlerini PDF, Excel ya da CSV olarak indir ve Spendry'de seç. Gelirler ve giderler kategorileriyle listelenir, dosya cihazında okunur."
     }
    ]
   },
@@ -3072,6 +3265,364 @@
     {
      "q": "Bankama bağlanır mı?",
      "a": "Hayır. Krediyi bir kez eklersin; ödeme planını Spendry çıkarır."
+    }
+   ]
+  },
+  {
+   "key": "credit-card-statement-import",
+   "slug": "kredi-karti-ekstresi-okuma",
+   "nav": "Kredi kartı ekstresi okuma",
+   "screen": "06",
+   "title": "Kredi Kartı Ekstresi Okuma: Borç, Son Ödeme Günü ve Taksitler",
+   "description": "Kredi kartını Spendry'ye ekstresinden ekle. Limit, dönem borcu, asgari ödeme, son ödeme tarihi ve taksitler kendiliğinden dolar, dosya cihazında okunur.",
+   "h1": "Kredi kartını ekstresinden ekle",
+   "lead": "Bankanın kart için gönderdiği ekstreyi seç. Spendry limiti, dönem borcunu, asgari ödemeyi, son ödeme tarihini ve taksitleri doldurur, kartın harcamalarını da altında listeler.",
+   "points": [
+    {
+     "h": "Kartın bütün bilgileri hazır gelir",
+     "p": "Limit, dönem borcu, asgari ödeme ve son ödeme tarihi doğrudan ekstreden gelir. Sen kontrol edip kaydedersin."
+    },
+    {
+     "h": "Taksitler bitiş ayıyla birlikte",
+     "p": "Taksitle aldıkların bir plana dönüşür: kaç taksit kaldığı, her birinin tutarı ve son taksitin biteceği ay."
+    },
+    {
+     "h": "Harcamalar kartta, ödemeler karta bağlı",
+     "p": "Kartın harcamaları kategorileriyle gelir. Banka hesabından yaptığın ödeme karta bağlanır, ikinci kez harcama sayılmaz."
+    },
+    {
+     "h": "Ek hesap da aynı şekilde",
+     "p": "Ek hesabını (KMH) da ekstresinden ekleyebilirsin, limitiyle ve borcunla birlikte."
+    }
+   ],
+   "steps_title": "Kart ekstresinden nasıl eklenir",
+   "steps": [
+    "Kartın son ekstresini bankandan PDF, Excel ya da CSV olarak indir.",
+    "Spendry'de Borçlar'ı aç, artıya dokun ve Ekstreden Ekle'yi seç.",
+    "Dosyayı seç. Kart formu dolu olarak açılır. Kontrol et ve kaydet.",
+    "Yeni ekstre geldiğinde kartın sayfasından ekle, kart güncellenir."
+   ],
+   "why_title": "Neden ekstreden başlamalı",
+   "why": [
+    "Rakamlar bankanın kendi rakamlarıdır, akıldan yazılmış sayılar değil.",
+    "Spendry hesap kesim gününü gösterir, son ödeme tarihinden önce hatırlatır.",
+    "Bütün taksitler ve bitecekleri ay tek listede durur.",
+    "Kartın borcu, borçsuz olacağın günün hesabına girer."
+   ],
+   "tools": [
+    "cc",
+    "debt",
+    "budget"
+   ],
+   "guides": [
+    "statement-date-vs-due-date",
+    "minimum-payment-trap",
+    "track-installment-payments"
+   ],
+   "faq": [
+    {
+     "q": "Spendry kredi kartı ekstresinden neleri okur?",
+     "a": "Limiti, dönem borcunu, asgari ödemeyi, son ödeme tarihini, taksitleri ve kartın hareketlerini."
+    },
+    {
+     "q": "Eski ekstrelerin hepsini aktarmam gerekir mi?",
+     "a": "Hayır. Kartı kurmak için son ekstre yeter. Eskiler isteğe bağlıdır, yalnızca geçmişi ekler."
+    },
+    {
+     "q": "Kartı ekstresinden eklemek ücretsiz mi?",
+     "a": "Evet. Kartı ekstresinden doldurmak ücretsiz. Ekstredeki hareketleri kayıtlarına eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+    },
+    {
+     "q": "Ekstre bir sunucuya gönderiliyor mu?",
+     "a": "Hayır. Cihazında okunur. Spendry banka ya da kart şifreni hiç istemez."
+    },
+    {
+     "q": "Her bankanın kartıyla çalışır mı?",
+     "a": "Okuyucu ekstre dosyasının kendisinden çalışır ve 44 dildeki ekstreleri anlar. Bir dosya okunamazsa Spendry bunu söyler, kartı elle de girebilirsin."
+    }
+   ]
+  },
+  {
+   "key": "pdf-statement-to-expenses",
+   "slug": "pdf-ekstre-harcama-dokumu",
+   "nav": "PDF ekstreden harcama dökümü",
+   "screen": "03",
+   "title": "PDF Ekstreyi Kategorili Harcama Dökümüne Çevir: Spendry",
+   "description": "PDF banka ekstreni seç, Spendry her hareketi kategorisiyle listelesin. Taranmış PDF'ler de okunur, hiçbir şey yüklenmez.",
+   "h1": "PDF ekstreni kategorili harcama dökümüne çevir",
+   "lead": "PDF ekstre okumak için yapılmıştır, toplamak için değil. Spendry tablosunu cihazında okur ve her satırı tarihi, tutarı ve kategorisi olan bir kayda çevirir.",
+   "points": [
+    {
+     "h": "Metinli PDF de, taranmış PDF de",
+     "p": "Banka PDF'lerinin çoğu metnini taşır ve doğrudan okunur. Taranmış bir sayfada ya da harfleri yalnızca şekil olarak çizilmiş bir PDF'te Spendry yazıyı cihazda tanır."
+    },
+    {
+     "h": "Sayfalara bölünmüş tablolar",
+     "p": "Uzun bir ekstre, sayfalara kesilmiş tek bir tablodur. Spendry onu yeniden birleştirir, sayfa sonunun ortadan böldüğü satırı bile."
+    },
+    {
+     "h": "Bakiye tutmak zorunda",
+     "p": "Ekstrede her satırın yanında bakiye yazıyorsa Spendry onu gelen parayla gideni ayırmak ve okuduğu tutarları denetlemek için kullanır."
+    },
+    {
+     "h": "Gizlilik baştan düşünüldü",
+     "p": "PDF cihazından çıkmaz. Yükleme yok, hesap açmak yok, banka şifresi yok."
+    }
+   ],
+   "steps_title": "PDF ekstre harcamalara nasıl çevrilir",
+   "steps": [
+    "PDF ekstreyi bankanın uygulamasından, internet şubesinden ya da e-postandan Dosyalar'a kaydet.",
+    "Spendry'de Ana Sayfa'yı aç, Ekstreden Ekle'ye dokun ve PDF'i seç.",
+    "Hareket listesini ve önerilen kategorileri kontrol et.",
+    "Ekle, sonra İstatistikler'i açıp ayı kategori kategori gör."
+   ],
+   "why_title": "Neden PDF'i bir tabloya kopyalamamalı",
+   "why": [
+    "PDF'ten kopyalanan tablonun sütunları kayar, satırları eksilir.",
+    "Bir tablo marketin market olduğunu bilmez. Spendry kategoriyi önerir.",
+    "Bütçeler, grafikler ve hatırlatmalar sonucun üzerine hemen kurulur.",
+    "Gelecek ay aynı birkaç dokunuşla biter."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "savings"
+   ],
+   "guides": [
+    "download-bank-statement",
+    "bank-statement-to-monthly-budget",
+    "track-subscriptions"
+   ],
+   "faq": [
+    {
+     "q": "Spendry taranmış PDF ekstreyi okuyabilir mi?",
+     "a": "Evet. Seçilebilir metni olmayan sayfalar cihazda tanınır, sayfa başına yaklaşık yarım saniye sürer."
+    },
+    {
+     "q": "PDF çevrilmek için bir yere yükleniyor mu?",
+     "a": "Hayır. PDF iPhone'unda, iPad'inde ya da Mac'inde okunur ve hiçbir yere gönderilmez."
+    },
+    {
+     "q": "Bankam hem PDF hem Excel veriyor. Hangisini seçmeliyim?",
+     "a": "İkisi de olur. İkisi de varsa Excel ya da CSV en sağlamıdır, çünkü sütunları zaten ayrıdır."
+    },
+    {
+     "q": "Birden fazla PDF'i birlikte aktarabilir miyim?",
+     "a": "Evet. Birkaç ekstreyi birlikte seç, Spendry hepsini tek seferde okur."
+    },
+    {
+     "q": "Ücretsiz mi?",
+     "a": "PDF'i okutmak ve hareketlerini incelemek ücretsiz. Hareketleri kayıtlarına eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+    }
+   ]
+  },
+  {
+   "key": "csv-excel-import",
+   "slug": "excel-hesap-hareketleri-aktarma",
+   "nav": "Excel ve CSV aktarma",
+   "screen": "04",
+   "title": "Excel ve CSV Hesap Hareketlerini Aktaran Bütçe Uygulaması: Spendry",
+   "description": "Bankandan indirdiğin Excel ya da CSV hesap hareketlerini Spendry'ye aktar. Sütunlar, tarihler ve ondalık işaretleri kendiliğinden bulunur, dosya cihazında kalır.",
+   "h1": "Bankanın Excel ve CSV dosyalarını aktaran bütçe uygulaması",
+   "lead": "Hesap hareketlerini bankandan Excel ya da CSV olarak indir ve dosyayı Spendry'de seç. Sütun eşleştirmez, tarih biçimi düzeltmezsin: uygulama düzeni kendisi çözer ve hareketlerini kategorileriyle listeler.",
+   "points": [
+    {
+     "h": "Sütun eşleştirme yok",
+     "p": "Spendry tarih, açıklama, tutar ve bakiye sütunlarını başlıklarından ve içlerindeki değerlerden bulur, 44 dilde."
+    },
+    {
+     "h": ".csv, .xlsx ve .xls",
+     "p": "Virgülle, noktalı virgülle ya da sekmeyle ayrılmış dosyalar, yeni Excel çalışma kitapları ve birçok bankanın hâlâ verdiği eski .xls biçimi."
+    },
+    {
+     "h": "Tarihler ve ondalıklar ülkende yazıldığı gibi",
+     "p": "Önce gün ya da önce ay, ondalık virgül ya da nokta, ayrı borç ve alacak sütunları ya da tek işaretli tutar: okuyucu bunu dosyadan çıkarır."
+    },
+    {
+     "h": "Cihazında kalır",
+     "p": "Dosya cihazda okunur. Hiçbir şey yüklenmez, banka şifresi istenmez."
+    }
+   ],
+   "steps_title": "Excel ya da CSV dosyası nasıl aktarılır",
+   "steps": [
+    "Bankanın uygulamasında ya da internet şubesinde hesap hareketlerini Excel ya da CSV olarak indir.",
+    "Spendry'de Ana Sayfa'yı aç, Ekstreden Ekle'ye dokun ve dosyayı seç.",
+    "Hareketleri ve önerilen kategorileri gözden geçir.",
+    "Ekle. Daha önce kaydettiklerin işaretlenir ve dışarıda bırakılır."
+   ],
+   "why_title": "Neden tablo tutmak yerine aktarmalı",
+   "why": [
+    "Bankanın verdiği dosya, tek formül yazmadan bütçeye, grafiğe ve hatırlatmaya dönüşür.",
+    "Kategoriler senin için önerilir ve hatırlanır.",
+    "Yaklaşan faturalar, kart son ödeme günleri ve taksitler harcamalarının yanında durur.",
+    "İhtiyacın olduğunda telefonundadır, widget'larıyla ana ekranında."
+   ],
+   "tools": [
+    "budget",
+    "savings",
+    "subs"
+   ],
+   "guides": [
+    "download-bank-statement",
+    "make-a-monthly-budget",
+    "budget-widgets-iphone"
+   ],
+   "faq": [
+    {
+     "q": "CSV dosyasının belirli bir biçimde olması gerekir mi?",
+     "a": "Hayır. Spendry dosyayı bankan nasıl verdiyse öyle okur ve sütunları kendisi bulur."
+    },
+    {
+     "q": ".xlsx gibi .xls de okunur mu?",
+     "a": "Evet, ikisi de. Virgülle, noktalı virgülle ya da sekmeyle ayrılmış CSV dosyaları da okunur."
+    },
+    {
+     "q": "Dosya bir yere yükleniyor mu?",
+     "a": "Hayır. Cihazında okunur ve hiçbir yere gönderilmez."
+    },
+    {
+     "q": "CSV aktarmak ücretsiz mi?",
+     "a": "Dosyayı okutmak ve hareketlerini incelemek ücretsiz. Hareketleri kayıtlarına eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+    }
+   ]
+  },
+  {
+   "key": "automatic-expense-categories",
+   "slug": "otomatik-harcama-kategorileri",
+   "nav": "Otomatik harcama kategorileri",
+   "screen": "03",
+   "title": "Banka Ekstresinden Otomatik Harcama Kategorileri: Spendry",
+   "description": "Spendry banka ekstreni okur ve her harekete bir kategori önerir. Birini düzelt, aynı adlı diğerleri de düzelsin. Hepsi cihazında.",
+   "h1": "Banka ekstren, senin için kategorilere ayrılmış",
+   "lead": "Bir ayın hareketlerini elle ayırmak, herkesin yarıda bıraktığı iştir. Spendry ekstrendeki her satıra bir kategori önerir ve yaptığın her değişiklikten öğrenir.",
+   "points": [
+    {
+     "h": "Her satıra bir öneri",
+     "p": "Market, akaryakıt, restoran, fatura, abonelik, havale ve banka masrafları ekstredeki sözcüklerden tanınır."
+    },
+    {
+     "h": "Birini düzelt, hepsi düzelsin",
+     "p": "Bir satırın kategorisini değiştir, Spendry aynı adlı bütün satırlara uygulamayı önersin. Seçimin sonraki ekstre için saklanır."
+    },
+    {
+     "h": "Kendi kategorilerin",
+     "p": "Kafandaki kategorileri oluştur, her birine bir simge, bir renk ya da fotoğraflarından bir görsel ver."
+    },
+    {
+     "h": "Harcama olmayan para",
+     "p": "Kart ödemeleri, havaleler, nakit çekimler ve banka masrafları ne iseler öyle tanınır, böylece kart ödemesi ikinci kez harcama sayılmaz."
+    }
+   ],
+   "steps_title": "Nasıl çalışır",
+   "steps": [
+    "Ekstreni Spendry'de seç: PDF, Excel ya da CSV.",
+    "Her hareket önerilen bir kategoriyle listelenir.",
+    "Farklı gördüklerini değiştir. Aynı adlı satırlar da peşinden gelebilir.",
+    "Ekle ve İstatistikler'de ayı kategori kategori gör."
+   ],
+   "why_title": "Neden önemli",
+   "why": [
+    "Bütçe ancak her harcamanın bir kategorisi olduğunda işe yarar.",
+    "Öneriler cihazında yapılır. Hareketlerin ayrılmak için bir sunucuya gönderilmez.",
+    "Bir kez düzelttiğin şey düzeltilmiş kalır.",
+    "Tanınan markalar kendi görselleriyle görünür, uzun liste bir bakışta okunur."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "savings"
+   ],
+   "guides": [
+    "bank-statement-to-monthly-budget",
+    "make-a-monthly-budget",
+    "track-subscriptions"
+   ],
+   "faq": [
+    {
+     "q": "Spendry kategoriye nasıl karar veriyor?",
+     "a": "Hareketin açıklamasındaki sözcüklerden, örneğin mağazanın adından, cihazında çalışan kurallarla."
+    },
+    {
+     "q": "Hareketlerim kategorilere ayrılmak için bir yere gönderiliyor mu?",
+     "a": "Hayır. Cihazından hiçbir şey çıkmaz. Öneriler uygulamanın içindeki kurallardan ve senin yaptığın seçimlerden gelir."
+    },
+    {
+     "q": "Aktardıktan sonra kategoriyi değiştirebilir miyim?",
+     "a": "Evet. Kaydı açıp değiştir ya da İşlemler'de birkaç kaydı seçip hepsini birlikte değiştir."
+    },
+    {
+     "q": "Kendi kategorilerimi kullanabilir miyim?",
+     "a": "Evet. İstediğin kadar oluştur, her birinin kendi simgesi, rengi ya da görseli olsun."
+    }
+   ]
+  },
+  {
+   "key": "custom-categories",
+   "slug": "ozel-kategorili-butce-uygulamasi",
+   "nav": "Özel kategoriler",
+   "screen": "02",
+   "title": "Özel Kategorili Bütçe Uygulaması, Kendi Görsellerinle: Spendry",
+   "description": "Spendry'de kendi harcama kategorilerini oluştur, her birine bir simge, bir renk ya da fotoğraflarından bir görsel ver. Bütçeler, grafikler ve listeler senin kategorilerini izler.",
+   "h1": "Kategorileri gerçekten senin olan bütçe uygulaması",
+   "lead": "Hazır kategori listeleri hiçbir zaman tam oturmaz. Spendry'de kendi kategorini oluşturur, geniş bir kütüphaneden simge ve renk seçer ya da kategoriye fotoğraflarından bir görsel verirsin.",
+   "points": [
+    {
+     "h": "Senin kategorilerin, senin adların",
+     "p": "Kategori seçtiğin her yerde yenisini ekleyebilirsin: harcama eklerken, bütçe kurarken ya da ekstreni incelerken."
+    },
+    {
+     "h": "Fotoğraflarından bir görsel",
+     "p": "Kategoriye kendi görselini ver, listeler onu simgenin yerinde göstersin. Fotoğraf sistemin kendi seçicisinden seçilir, uygulama arşivine erişim istemez."
+    },
+    {
+     "h": "200'den fazla simge",
+     "p": "200'den fazla simgelik bir kütüphaneden seç, istediğin renkte."
+    },
+    {
+     "h": "Her şey kategorilerini izler",
+     "p": "Bütçeler, istatistikler ve aktardığın ekstreler oluşturduğun kategorileri kullanır."
+    }
+   ],
+   "steps_title": "Kategori nasıl oluşturulur",
+   "steps": [
+    "Ayarlar'da Kategoriler'i aç ya da herhangi bir kategori listesinde Yeni'ye dokun.",
+    "Adını yaz, bir simge ve bir renk seç.",
+    "Kendi fotoğrafını kullanmak için Görsel Seç'e dokun.",
+    "Bir harcamada, bir bütçede ya da ekstre aktarırken kullan."
+   ],
+   "why_title": "Neden kendi kategorilerin",
+   "why": [
+    "Ayını kendi sözcüklerinle okursun.",
+    "Uzun bir listede görsel, küçük bir simgeden daha çabuk bulunur.",
+    "Paranın nereye gittiğini gizleyen bir torba kategori yoktur.",
+    "Kendi iCloud'un üzerinden iPhone'una, iPad'ine ve Mac'ine eşitlenir."
+   ],
+   "tools": [
+    "budget",
+    "savings",
+    "subs"
+   ],
+   "guides": [
+    "make-a-monthly-budget",
+    "save-for-a-goal",
+    "budget-widgets-iphone"
+   ],
+   "faq": [
+    {
+     "q": "Kaç kategori oluşturabilirim?",
+     "a": "İstediğin kadar."
+    },
+    {
+     "q": "Spendry fotoğraflarıma erişim istiyor mu?",
+     "a": "Hayır. Görseli sistemin kendi seçicisinden seçersin, uygulamaya yalnızca o görsel verilir."
+    },
+    {
+     "q": "Markaların da görseli oluyor mu?",
+     "a": "Evet. Tanınan markalar listelerde kendi görselleriyle görünür. Bunu Ayarlar'da, Kategoriler'in altından kapatabilirsin."
+    },
+    {
+     "q": "Hangi sürüm gerekiyor?",
+     "a": "Kategori görselleri Spendry 4.0 ile geldi."
     }
    ]
   }

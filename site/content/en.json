@@ -94,6 +94,21 @@
     "key": "themes",
     "title": "Make it yours",
     "text": "More than fifty themes, in light or dark."
+   },
+   {
+    "key": "statement",
+    "title": "Your statement, read for you",
+    "text": "Pick the PDF, Excel or CSV from your bank. Transactions arrive sorted into categories, read on your device."
+   },
+   {
+    "key": "card-statement",
+    "title": "Cards from their statements",
+    "text": "Limit, debt, due date and installments fill in from the card's own statement."
+   },
+   {
+    "key": "pictures",
+    "title": "Categories with your pictures",
+    "text": "Give a category a picture from your photos. Lists show it in place of the symbol."
    }
   ]
  },
@@ -175,7 +190,7 @@
   "pillars": [
    {
     "title": "No bank login",
-    "text": "Spendry never connects to your bank. You add entries yourself or import them from bank messages."
+    "text": "Spendry never connects to your bank. You add entries yourself or import them from a statement file or bank messages."
    },
    {
     "title": "Data not collected",
@@ -218,7 +233,12 @@
    },
    {
     "q": "Does Spendry connect to my bank?",
-    "a": "No. It never asks for a bank login. You add entries yourself, or import them from bank messages and Shortcuts automations."
+    "a": "No. It never asks for a bank login. You add entries yourself, or bring them in from a statement file, bank messages or Shortcuts automations."
+   },
+   {
+    "key": "statement",
+    "q": "Can I import my bank statement?",
+    "a": "Yes. Pick the PDF, Excel or CSV file you downloaded from your bank. Spendry reads the transactions, sorts them into categories and brings your balance up to date. The file is read on your device and is never sent anywhere."
    },
    {
     "q": "Where is my data stored?",
@@ -887,7 +907,7 @@
     },
     {
      "q": "Can I import transactions?",
-     "a": "Yes. Import them from bank messages or with Shortcuts automations, without sharing a bank login."
+     "a": "Yes. Import a statement file (PDF, Excel or CSV), bank messages or Apple Pay purchases with Shortcuts, without sharing a bank login."
     }
    ]
   },
@@ -1080,6 +1100,76 @@
     {
      "q": "Can I change the category later?",
      "a": "Yes. Edit the expense in Spendry at any time."
+    }
+   ]
+  },
+  {
+   "key": "download-bank-statement",
+   "slug": "download-bank-statement-excel-csv-pdf",
+   "screen": "01",
+   "tool": "",
+   "published": "2026-11-28",
+   "title": "How to Download a Bank Statement as Excel, CSV or PDF",
+   "description": "Where banks keep the export button, which format to choose and what to do with the file: a short guide to downloading your statement.",
+   "h1": "How to download your bank statement as Excel, CSV or PDF",
+   "intro": [
+    "Almost every bank lets you download your account activity as a file. The button is rarely on the first screen, but it is nearly always in the same place.",
+    "Once you have the file, a budget app can read it for you, so the month doesn't have to be typed in."
+   ],
+   "steps_title": "Where to find it",
+   "steps": [
+    "Open your bank's app or website and go to the account or the card you want.",
+    "Look for Account activity, Transactions or Statements, then for Export, Download or a share icon.",
+    "Choose the dates. A full calendar month, or the card's statement period, is the most useful.",
+    "Pick the format: Excel or CSV if they are offered, otherwise PDF.",
+    "Save the file to Files on your iPhone, then pick it in Spendry with Add from a Statement."
+   ],
+   "example_title": "Which format to choose",
+   "example": "Excel and CSV keep each column apart, so they are read most reliably. A PDF is fine too: Spendry reads its table, and scanned pages as well. If your bank emails a statement every month, that PDF is the one to use.",
+   "tip": "Download the statement on the same day each month, right after it is cut. The import then takes a minute and nothing overlaps.",
+   "faq": [
+    {
+     "q": "My bank only offers PDF. Is that enough?",
+     "a": "Yes. Spendry reads PDF statements, including scanned ones, on your device."
+    },
+    {
+     "q": "Is it safe to keep statements on my phone?",
+     "a": "A statement shows your account number and your spending, so keep it in Files or iCloud Drive and delete copies you no longer need. Spendry reads the file where it is and sends it nowhere."
+    }
+   ]
+  },
+  {
+   "key": "bank-statement-to-monthly-budget",
+   "slug": "bank-statement-to-monthly-budget",
+   "screen": "04",
+   "tool": "budget",
+   "published": "2026-11-28",
+   "title": "How to Turn a Bank Statement Into a Monthly Budget",
+   "description": "Use last month's statement to see what you really spend, set limits that fit and catch the subscriptions you forgot.",
+   "h1": "How to turn a bank statement into a monthly budget",
+   "intro": [
+    "A budget made from guesses rarely survives the month. Your statement already knows what you spend: the work is sorting it.",
+    "Start from one full month. With every line in a category, the limits almost set themselves."
+   ],
+   "steps_title": "From statement to budget",
+   "steps": [
+    "Import last month's statement into Spendry and check the suggested categories.",
+    "Open Statistics and look at the totals by category. These are your real numbers.",
+    "Set a budget for the categories you want to keep in check, a little under what you spent.",
+    "Look for charges that repeat every month and add them as subscriptions or recurring payments, so they show up before they are due.",
+    "Next month, import the new statement and compare."
+   ],
+   "example_title": "An example",
+   "example": "Say last month's statement shows $640 on groceries, $310 on eating out and $95 on subscriptions. Keeping groceries at $640, setting eating out to $250 and cancelling one $15 subscription frees $75 a month, about $900 a year, without changing anything else.",
+   "tip": "Do one statement first. Three months of history is nice, but one month is enough to set limits.",
+   "faq": [
+    {
+     "q": "How many months do I need?",
+     "a": "One full month is enough to start. More months smooth out the bills that only come now and then."
+    },
+    {
+     "q": "What about cash spending?",
+     "a": "A statement only shows the withdrawal. Add what you bought with cash yourself, it takes a few seconds."
     }
    ]
   }
@@ -2192,6 +2282,89 @@
     {
      "q": "Which devices does it work on?",
      "a": "iPhone and iPad with iOS 17 or later. There is also a version for Mac on the Mac App Store."
+    },
+    {
+     "q": "Can I stop the balance from carrying over to next month?",
+     "a": "Yes. Budget Settings has a switch for carrying the balance into the next month."
+    }
+   ]
+  },
+  {
+   "key": "bank-statement-import",
+   "slug": "import-bank-statement",
+   "nav": "Import a bank statement",
+   "screen": "01",
+   "footer": true,
+   "title": "Import a Bank Statement Into Your Budget App: Spendry",
+   "description": "Pick the PDF, Excel or CSV statement from your bank. Spendry reads it on your iPhone, sorts the transactions into categories and updates your balance. No bank login.",
+   "h1": "Import your bank statement and see where the month went",
+   "lead": "Download your statement from your bank as a PDF, Excel or CSV file and pick it in Spendry. The app reads every transaction on your device, suggests a category for each and brings your balance up to date. Your bank login stays with you.",
+   "points": [
+    {
+     "h": "PDF, Excel or CSV, as your bank gives it",
+     "p": "There is no template to fill in. Spendry finds the dates, descriptions and amounts in the file by itself, understands statements in 44 languages and reads scanned PDFs too. You can pick several files at once."
+    },
+    {
+     "h": "Read on your device, sent nowhere",
+     "p": "The file is opened and read on your iPhone, iPad or Mac. Nothing is uploaded, no bank is contacted and Spendry never asks for your bank password."
+    },
+    {
+     "h": "A category for every line",
+     "p": "Each transaction arrives with a suggested category. Change one, and Spendry offers to do the same for every line with that name and remembers your choice for the next statement."
+    },
+    {
+     "h": "Nothing is counted twice",
+     "p": "Entries you already recorded are marked, so importing an overlapping month adds only what is new. A credit card payment made from your account is tied to the card instead of counting as spending."
+    }
+   ],
+   "steps_title": "How to import a bank statement",
+   "steps": [
+    "Download the statement from your bank's app or website as a PDF, Excel or CSV file.",
+    "In Spendry, open Home, tap Add from a Statement and choose the file.",
+    "Look over the list. Every line shows its date, its amount and a suggested category, and you can change the category of any line.",
+    "Add the lines. Your balance, budgets and charts now show the whole month."
+   ],
+   "why_title": "Why a statement file instead of a bank connection",
+   "why": [
+    "Your bank password never leaves your hands, and no service sits between you and your bank.",
+    "There is no list of supported banks to wait for. The reader works from the file itself.",
+    "A whole month arrives at once, so you don't type every expense.",
+    "You see every line before it is added, and an import can be undone right after."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "debt"
+   ],
+   "guides": [
+    "download-bank-statement",
+    "bank-statement-to-monthly-budget",
+    "track-spending-without-bank-login"
+   ],
+   "faq": [
+    {
+     "q": "Which statement files can Spendry read?",
+     "a": "PDF, Excel (.xlsx and .xls) and CSV files downloaded from a bank, in 44 languages. Scanned PDFs are read on the device as well."
+    },
+    {
+     "q": "Is my bank statement uploaded anywhere?",
+     "a": "No. The file is read on your device and is never sent anywhere. Spendry does not ask for your bank login and has no server that receives your records."
+    },
+    {
+     "q": "Is importing a statement free?",
+     "a": "Reading a statement and reviewing its transactions is free. Adding them to your records is part of Premium, which starts with a free week."
+    },
+    {
+     "q": "Will importing the same statement twice create duplicates?",
+     "a": "No. Transactions that Spendry already holds are marked as recorded, and only the new ones are added."
+    },
+    {
+     "q": "What if Spendry can't read my bank's file?",
+     "a": "It tells you instead of guessing. Try the Excel or CSV version of the same statement, which banks usually offer next to the PDF, or write to support@spendryapp.com."
+    },
+    {
+     "q": "Which version do I need?",
+     "a": "Spendry 4.0 or later, on iPhone, iPad and Mac."
     }
    ]
   },
@@ -2263,6 +2436,10 @@
     {
      "q": "Is my data safe?",
      "a": "Spendry collects no data. Your records live on your device and sync through your own iCloud, and you can lock the app with Face ID."
+    },
+    {
+     "q": "Can I import a bank statement without linking my bank?",
+     "a": "Yes. Download the statement as a PDF, Excel or CSV file and pick it in Spendry. It is read on your device, and your bank login is never involved."
     }
    ]
   },
@@ -2402,6 +2579,10 @@
     {
      "q": "Does it connect to my card issuer?",
      "a": "No. Spendry never asks for a bank login. You add your cards and record payments yourself."
+    },
+    {
+     "q": "Can I add a card from its statement?",
+     "a": "Yes. In Debts, tap the plus and choose Add from Statement. The limit, the balance, the due date and the installments fill in from the file."
     }
    ]
   },
@@ -2471,6 +2652,10 @@
     {
      "q": "Do reminders need an internet connection?",
      "a": "No. They are scheduled on your device."
+    },
+    {
+     "q": "Can I get more than one reminder for a payment?",
+     "a": "Yes. Turn on the second reminder in Settings and choose its time. And if you mark a payment as paid by mistake, Undo takes it back."
     }
    ]
   },
@@ -2607,6 +2792,10 @@
     {
      "q": "Is it free?",
      "a": "Yes, the core features are free. Premium is optional, with a free week to try it."
+    },
+    {
+     "q": "Can I import expenses from my bank statement?",
+     "a": "Yes. Pick the PDF, Excel or CSV statement from your bank and Spendry lists its transactions with a category each. The file is read on your device."
     }
    ]
   },
@@ -2939,6 +3128,10 @@
     {
      "q": "Is Spendry free?",
      "a": "Yes, the core features are free. Premium is monthly, yearly or a one-time purchase, and subscriptions start with a free week."
+    },
+    {
+     "q": "Can I bring in my bank transactions without a connection?",
+     "a": "Yes. Export a statement from your bank as PDF, Excel or CSV and pick it in Spendry. Transactions are sorted into categories on your device."
     }
    ]
   },
@@ -3006,6 +3199,364 @@
     {
      "q": "Does it connect to my lender?",
      "a": "No. You add the loan once; Spendry works out the schedule."
+    }
+   ]
+  },
+  {
+   "key": "credit-card-statement-import",
+   "slug": "credit-card-statement-import",
+   "nav": "Credit card statement import",
+   "screen": "06",
+   "title": "Import a Credit Card Statement: Balance, Due Date, Installments",
+   "description": "Add your credit card to Spendry from its statement. The limit, the balance, the minimum payment, the due date and the installments fill in by themselves, read on your device.",
+   "h1": "Add your credit card from its statement",
+   "lead": "Pick the statement your bank sends for the card. Spendry fills in the limit, the statement balance, the minimum payment, the due date and the installments, and lists the card's purchases under it.",
+   "points": [
+    {
+     "h": "The whole card, filled in for you",
+     "p": "Limit, statement balance, minimum payment and due date come straight from the statement. You check them and save."
+    },
+    {
+     "h": "Installments with their end month",
+     "p": "Purchases you are paying in installments become a plan: how many payments are left, what each one costs and the month the last one ends."
+    },
+    {
+     "h": "Purchases on the card, payments tied to it",
+     "p": "The card's purchases come in with a category each. The payment you made from your bank account is tied to the card, so it is not counted as spending a second time."
+    },
+    {
+     "h": "Overdrafts work the same way",
+     "p": "An overdraft account can be added from its statement too, with its limit and what you owe."
+    }
+   ],
+   "steps_title": "How to add a card from its statement",
+   "steps": [
+    "Download the card's latest statement from your bank as a PDF, Excel or CSV file.",
+    "In Spendry, open Debts, tap the plus and choose Add from Statement.",
+    "Pick the file. The card form opens already filled in. Check it and save.",
+    "When the next statement arrives, add it on the card's page and the card is brought up to date."
+   ],
+   "why_title": "Why start from the statement",
+   "why": [
+    "The figures are the bank's own, not numbers typed from memory.",
+    "Spendry shows when the statement closes and reminds you before the payment is due.",
+    "Every installment and the month it ends are in one list.",
+    "The card's debt counts toward the day you'll be debt-free."
+   ],
+   "tools": [
+    "cc",
+    "debt",
+    "budget"
+   ],
+   "guides": [
+    "statement-date-vs-due-date",
+    "minimum-payment-trap",
+    "track-installment-payments"
+   ],
+   "faq": [
+    {
+     "q": "What does Spendry read from a credit card statement?",
+     "a": "The limit, the statement balance, the minimum payment, the due date, the installments and the card's transactions."
+    },
+    {
+     "q": "Do I have to import every old statement?",
+     "a": "No. The latest statement is enough to set the card up. Older ones are optional and only add history."
+    },
+    {
+     "q": "Is adding a card from its statement free?",
+     "a": "Yes. Filling in the card from its statement is free. Adding the statement's transactions to your records is part of Premium, which starts with a free week."
+    },
+    {
+     "q": "Is the statement sent to a server?",
+     "a": "No. It is read on your device. Spendry never asks for your bank or card login."
+    },
+    {
+     "q": "Does it work with any bank's card?",
+     "a": "The reader works from the statement file itself and understands statements in 44 languages. If a file can't be read, Spendry says so and you can enter the card by hand."
+    }
+   ]
+  },
+  {
+   "key": "pdf-statement-to-expenses",
+   "slug": "pdf-bank-statement-to-expenses",
+   "nav": "PDF statement to expenses",
+   "screen": "03",
+   "title": "Turn a PDF Bank Statement Into Categorized Expenses: Spendry",
+   "description": "Pick a PDF bank statement and Spendry lists every transaction with a category, on your iPhone. Scanned PDFs are read too. Nothing is uploaded.",
+   "h1": "Turn a PDF bank statement into categorized expenses",
+   "lead": "A PDF statement is made for reading, not for adding up. Spendry reads its table on your device and turns every line into an entry with a date, an amount and a category.",
+   "points": [
+    {
+     "h": "Text PDFs and scanned PDFs",
+     "p": "Most bank PDFs carry their text and are read directly. For a scan, or a PDF whose letters are only drawn as shapes, Spendry recognizes the text on the device."
+    },
+    {
+     "h": "Tables that run over many pages",
+     "p": "A long statement is one table cut into pages. Spendry puts it back together, including a line that a page break cut in half."
+    },
+    {
+     "h": "The balance has to add up",
+     "p": "Where a statement prints a running balance, Spendry uses it to tell money in from money out and to check the amounts it read."
+    },
+    {
+     "h": "Private by design",
+     "p": "The PDF never leaves your device. There is no upload, no account and no bank login."
+    }
+   ],
+   "steps_title": "How to turn a PDF statement into expenses",
+   "steps": [
+    "Save the PDF statement from your bank's app, website or email to Files.",
+    "In Spendry, open Home, tap Add from a Statement and pick the PDF.",
+    "Check the list of transactions and their suggested categories.",
+    "Add them, then open Statistics to see the month by category."
+   ],
+   "why_title": "Why not copy the PDF into a spreadsheet",
+   "why": [
+    "Copying a table out of a PDF breaks columns and drops lines.",
+    "A spreadsheet doesn't know that a grocery store is groceries. Spendry suggests the category.",
+    "Budgets, charts and reminders are built on the result right away.",
+    "Next month takes the same few taps."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "savings"
+   ],
+   "guides": [
+    "download-bank-statement",
+    "bank-statement-to-monthly-budget",
+    "track-subscriptions"
+   ],
+   "faq": [
+    {
+     "q": "Can Spendry read a scanned PDF statement?",
+     "a": "Yes. Pages without selectable text are recognized on the device, at about half a second a page."
+    },
+    {
+     "q": "Is the PDF uploaded to be converted?",
+     "a": "No. The PDF is read on your iPhone, iPad or Mac and is never sent anywhere."
+    },
+    {
+     "q": "My bank offers PDF and Excel. Which one should I pick?",
+     "a": "Either works. If both are offered, the Excel or CSV file is the surest, because its columns are already separate."
+    },
+    {
+     "q": "Can I import several PDFs at once?",
+     "a": "Yes. Pick several statements together and Spendry reads them in one go."
+    },
+    {
+     "q": "Is it free?",
+     "a": "Reading a PDF and reviewing its transactions is free. Adding them to your records is part of Premium, which starts with a free week."
+    }
+   ]
+  },
+  {
+   "key": "csv-excel-import",
+   "slug": "budget-app-csv-import",
+   "nav": "CSV and Excel import",
+   "screen": "04",
+   "title": "Budget App With CSV and Excel Import: Spendry",
+   "description": "Import your bank's CSV or Excel export into Spendry. Columns, dates and decimal marks are found for you, every line gets a category, and the file stays on your device.",
+   "h1": "A budget app that imports your bank's CSV and Excel files",
+   "lead": "Export your account activity from your bank as CSV or Excel and pick the file in Spendry. You don't map columns or fix date formats: the app works out the layout and lists your transactions with a category each.",
+   "points": [
+    {
+     "h": "No column mapping",
+     "p": "Spendry finds the date, description, amount and balance columns by their headings and their contents, in 44 languages."
+    },
+    {
+     "h": ".csv, .xlsx and .xls",
+     "p": "Files separated by commas, semicolons or tabs, modern Excel workbooks and the older .xls format that many banks still export."
+    },
+    {
+     "h": "Dates and decimals as your country writes them",
+     "p": "Day first or month first, a decimal comma or a decimal point, separate debit and credit columns or one signed amount: the reader works it out from the file."
+    },
+    {
+     "h": "Stays on your device",
+     "p": "The file is read locally. Nothing is uploaded and no bank login is asked for."
+    }
+   ],
+   "steps_title": "How to import a CSV or Excel file",
+   "steps": [
+    "In your bank's app or website, export your account activity as Excel or CSV.",
+    "In Spendry, open Home, tap Add from a Statement and pick the file.",
+    "Review the transactions and their suggested categories.",
+    "Add them. Entries you already recorded are marked and left out."
+   ],
+   "why_title": "Why import instead of keeping a spreadsheet",
+   "why": [
+    "Your bank's export becomes budgets, charts and reminders without a single formula.",
+    "Categories are suggested for you and remembered.",
+    "Upcoming bills, card due dates and installments sit next to your spending.",
+    "It is on your iPhone when you need it, with widgets on the Home Screen."
+   ],
+   "tools": [
+    "budget",
+    "savings",
+    "subs"
+   ],
+   "guides": [
+    "download-bank-statement",
+    "make-a-monthly-budget",
+    "budget-widgets-iphone"
+   ],
+   "faq": [
+    {
+     "q": "Does the CSV need a certain format?",
+     "a": "No. Spendry reads the file as your bank exports it and finds the columns itself."
+    },
+    {
+     "q": "Can it read .xls as well as .xlsx?",
+     "a": "Yes, both, and CSV files separated by commas, semicolons or tabs."
+    },
+    {
+     "q": "Is the file uploaded?",
+     "a": "No. It is read on your device and is never sent anywhere."
+    },
+    {
+     "q": "Is CSV import free?",
+     "a": "Reading a file and reviewing its transactions is free. Adding them to your records is part of Premium, which starts with a free week."
+    }
+   ]
+  },
+  {
+   "key": "automatic-expense-categories",
+   "slug": "automatic-expense-categorization",
+   "nav": "Automatic expense categories",
+   "screen": "03",
+   "title": "Automatic Expense Categories From Your Bank Statement: Spendry",
+   "description": "Spendry reads your bank statement and suggests a category for every transaction. Fix one and the rest with the same name follow. All on your device.",
+   "h1": "Your bank statement, sorted into categories for you",
+   "lead": "Sorting a month of transactions by hand is the part everyone gives up on. Spendry suggests a category for each line of your statement and learns from every change you make.",
+   "points": [
+    {
+     "h": "A suggestion for every line",
+     "p": "Groceries, fuel, restaurants, bills, subscriptions, transfers and fees are recognized from the words on the statement."
+    },
+    {
+     "h": "Fix one, fix them all",
+     "p": "Change the category of one line and Spendry offers to apply it to every line with the same name. Your choice is kept for the next statement."
+    },
+    {
+     "h": "Your own categories",
+     "p": "Create the categories you think in and give each a symbol, a color or a picture from your photos."
+    },
+    {
+     "h": "Money that isn't spending",
+     "p": "Card payments, transfers, cash withdrawals and bank fees are recognized as what they are, so a card payment is not counted as spending twice."
+    }
+   ],
+   "steps_title": "How it works",
+   "steps": [
+    "Pick your statement in Spendry: PDF, Excel or CSV.",
+    "Each transaction is listed with a suggested category.",
+    "Change the ones you see differently. Lines with the same name can follow.",
+    "Add them and open Statistics for the month by category."
+   ],
+   "why_title": "Why it matters",
+   "why": [
+    "A budget only works when every expense has a category.",
+    "Suggestions are made on your device. Your transactions are not sent to a server to be sorted.",
+    "What you correct once stays corrected.",
+    "Well-known brands show their own picture, so a long list is easy to scan."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "savings"
+   ],
+   "guides": [
+    "bank-statement-to-monthly-budget",
+    "make-a-monthly-budget",
+    "track-subscriptions"
+   ],
+   "faq": [
+    {
+     "q": "How does Spendry decide the category?",
+     "a": "From the words in the transaction's description, such as a store's name, with rules that work on your device."
+    },
+    {
+     "q": "Are my transactions sent anywhere to be categorized?",
+     "a": "No. Nothing leaves your device. The suggestions come from rules inside the app and from the choices you made yourself."
+    },
+    {
+     "q": "Can I change a category after importing?",
+     "a": "Yes. Open the entry and change it, or select several entries in Transactions and change them together."
+    },
+    {
+     "q": "Can I use my own categories?",
+     "a": "Yes. Create as many as you like, each with its own symbol, color or picture."
+    }
+   ]
+  },
+  {
+   "key": "custom-categories",
+   "slug": "budget-app-custom-categories",
+   "nav": "Custom categories",
+   "screen": "02",
+   "title": "Budget App With Custom Categories and Your Own Pictures: Spendry",
+   "description": "Make your own spending categories in Spendry and give each a symbol, a color or a picture from your photos. Budgets, charts and lists follow your categories.",
+   "h1": "A budget app with categories that are really yours",
+   "lead": "Ready-made category lists never quite fit. In Spendry you create your own, pick a symbol and a color from a large library, or give a category a picture from your photos.",
+   "points": [
+    {
+     "h": "Your categories, your names",
+     "p": "Add a category wherever you choose one: while adding an expense, setting a budget or reviewing a statement."
+    },
+    {
+     "h": "A picture from your photos",
+     "p": "Give a category a picture of your own and lists show it in place of the symbol. The photo is chosen with the system picker, so the app never asks for access to your library."
+    },
+    {
+     "h": "More than 200 symbols",
+     "p": "Pick from a library of over 200 symbols, in any color."
+    },
+    {
+     "h": "Everything follows",
+     "p": "Budgets, statistics and imported statements all use the categories you made."
+    }
+   ],
+   "steps_title": "How to make a category",
+   "steps": [
+    "Open Settings, then Categories, or tap New in any category list.",
+    "Type its name and pick a symbol and a color.",
+    "Tap Choose Picture to use one of your photos instead.",
+    "Use it in an expense, a budget or a statement import."
+   ],
+   "why_title": "Why your own categories",
+   "why": [
+    "You read your month in your own words.",
+    "A picture is found faster than a small symbol in a long list.",
+    "No catch-all category hides where the money went.",
+    "They sync through your own iCloud to your iPhone, iPad and Mac."
+   ],
+   "tools": [
+    "budget",
+    "savings",
+    "subs"
+   ],
+   "guides": [
+    "make-a-monthly-budget",
+    "save-for-a-goal",
+    "budget-widgets-iphone"
+   ],
+   "faq": [
+    {
+     "q": "How many categories can I create?",
+     "a": "As many as you like."
+    },
+    {
+     "q": "Does Spendry need access to my photos?",
+     "a": "No. You pick the picture in the system's own picker, and only that picture is given to the app."
+    },
+    {
+     "q": "Do brands get pictures too?",
+     "a": "Yes. Well-known brands show their own picture in your lists. You can turn this off in Settings, under Categories."
+    },
+    {
+     "q": "Which version do I need?",
+     "a": "Category pictures came with Spendry 4.0."
     }
    ]
   }

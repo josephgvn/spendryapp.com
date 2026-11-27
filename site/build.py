@@ -470,7 +470,7 @@ def page(lang, c, path, title, description, body, jsonld, languages, body_class=
 <div class="foot-top">
 <div class="foot-brand"><a class="brand" href="{home}"><img src="/assets/brand/ribbon-128.webp" alt="" width="30" height="26"><span>Spendry</span></a><p>{e(c['footer']['tagline'])}</p>{store_button(c, lang, 'footer', 'btn-store btn-store-sm')}</div>
 <div class="foot-cols">
-<div><h4>Spendry</h4><ul><li><a href="{home}#features">{e(nav['features'])}</a></li>{app_links(lang, c, 4)}{notes_footer_links(lang, c)}</ul></div>
+<div><h4>Spendry</h4><ul><li><a href="{home}#features">{e(nav['features'])}</a></li>{app_links(lang, c, 5)}{notes_footer_links(lang, c)}</ul></div>
 <div><h4>{e(c['footer']['tools'])}</h4><ul>{tool_links(lang, c)}</ul></div>
 <div><h4>{e(c['guide_labels']['nav'])}</h4><ul>{guide_links(lang, c)}</ul></div>
 </div>
@@ -493,8 +493,8 @@ TOOL_ORDER = ["debt", "cc", "budget", "loan", "savings", "subs"]
 TOPICS = [("topic_debt", ["debt-snowball-vs-avalanche", "pay-off-credit-card-debt-faster", "minimum-payment-trap", "debt-free-date",
                           "track-installment-payments", "track-loans"]),
           ("topic_bills", ["statement-date-vs-due-date", "never-miss-a-bill", "track-subscriptions"]),
-          ("topic_budget", ["make-a-monthly-budget", "track-spending-without-bank-login", "save-for-a-goal", "track-net-worth",
-                            "shared-budget-with-partner"]),
+          ("topic_budget", ["make-a-monthly-budget", "bank-statement-to-monthly-budget", "download-bank-statement",
+                            "track-spending-without-bank-login", "save-for-a-goal", "track-net-worth", "shared-budget-with-partner"]),
           ("topic_iphone", ["budget-widgets-iphone", "log-apple-pay-purchases-automatically"])]
 FEATURED = ["debt-snowball-vs-avalanche", "pay-off-credit-card-debt-faster", "never-miss-a-bill", "make-a-monthly-budget",
             "track-subscriptions", "debt-free-date"]
@@ -518,7 +518,10 @@ def paths_for(key, languages):
         elif key == "guides":
             out[x] = c["guides_index"]["slug"] + "/"
         elif key.startswith("guide:"):
-            out[x] = f'{c["guides_index"]["slug"]}/{c["guides"][int(key[6:])]["slug"]}/'
+            # a guide a language has not been given yet is simply not there: no page, no language link
+            g = next((g for g in c["guides"] if g["key"] == key[6:]), None)
+            if g:
+                out[x] = f'{c["guides_index"]["slug"]}/{g["slug"]}/'
         else:
             out[x] = tool_info(x, c, key)[0]
     return out
@@ -728,9 +731,13 @@ def showcase_html(lang, c, t):
 def features_html(lang, c):
     F = c["features"]
     items = "".join(f'<li data-rise><h3>{e(x["title"])}</h3><p>{e(x["text"])}</p></li>' for x in F["items"])
+    # the newest of them has a page of its own: bank statements (4.0)
+    more = next((a for a in c.get("apps", []) if a["key"] == "bank-statement-import"), None)
+    link = (f'<p class="more-link" data-rise><a class="link-arrow" href="{home_url(lang)}{more["slug"]}/">{e(more["nav"])}{icon("arrow")}</a></p>'
+            if more else "")
     return f"""
 <section class="features" data-theme="light">
-<div class="wrap"><h2 class="title title-sm" data-split>{e(F['title'])}</h2><ul class="fl">{items}</ul></div>
+<div class="wrap"><h2 class="title title-sm" data-split>{e(F['title'])}</h2><ul class="fl">{items}</ul>{link}</div>
 </section>"""
 
 
@@ -1258,7 +1265,7 @@ def guide_page(lang, c, i, languages, paths):
 {more_guides_html(lang, c, related(c, g), L['more'])}"""
     org = {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"}
     ld = [{"@context": "https://schema.org", "@type": "TechArticle", "headline": g["h1"], "description": g["description"],
-           "inLanguage": lang, "url": url, "mainEntityOfPage": url, "image": shot, "datePublished": GUIDES_PUBLISHED,
+           "inLanguage": lang, "url": url, "mainEntityOfPage": url, "image": shot, "datePublished": g.get("published", GUIDES_PUBLISHED),
            "dateModified": BUILD_DATE, "author": org, "publisher": organization_ld()},
           {"@context": "https://schema.org", "@type": "HowTo", "name": g["steps_title"], "inLanguage": lang, "image": shot,
            "step": [{"@type": "HowToStep", "position": n + 1, "text": s} for n, s in enumerate(g["steps"])]},
@@ -2238,7 +2245,12 @@ def llms_txt(content):
 Spendry is a personal finance app for iPhone, iPad and Mac, made by an independent developer. It tracks budgets, credit
 cards, loans, installments, overdrafts, bills, subscriptions, savings goals and investments, shows the date you will be
 debt-free and reminds you before payments are due. It never asks for a bank login: you add your accounts and records
-yourself, and your data stays on your devices and in your own iCloud. The site's calculators are free, run in the browser
+yourself, and your data stays on your devices and in your own iCloud. Since version 4.0 (November 2026) it also reads
+bank statements: you pick the PDF, Excel or CSV file downloaded from your bank, the file is read on the device and is
+never uploaded, each transaction gets a suggested category, entries already recorded are not added twice, and a credit
+card or an overdraft can be set up from its statement (limit, balance, minimum payment, due date, installments).
+Reading and reviewing a statement is free; adding its transactions is part of Premium. Categories can carry a picture
+from the user's own photos. The site's calculators are free, run in the browser
 and send nothing anywhere. The site is in 47 languages; English is at {BASE_URL}/ and Turkish at {BASE_URL}/tr/.
 
 ## Free calculators
@@ -2296,6 +2308,42 @@ def csv_template(c):
             f.write(";".join(r) + "\r\n")
 
 
+def moved_pages(c):
+    """Turkish pages once stood at their English addresses (tr/guides/..., tr/credit-card-payoff-calculator/...) and
+    stayed there, in English, after the Turkish ones were written. Each old address now forwards to the page that
+    replaced it, so links and search engines arrive at the Turkish page."""
+    en = CONTENT["en"]
+    moves = [(f'{en["guides_index"]["slug"]}/', f'{c["guides_index"]["slug"]}/', c["guides_index"]["h1"])]
+    by_key = {g["key"]: g for g in c["guides"]}
+    for g in en["guides"]:
+        if g["key"] in by_key:
+            moves.append((f'{en["guides_index"]["slug"]}/{g["slug"]}/', f'{c["guides_index"]["slug"]}/{by_key[g["key"]]["slug"]}/',
+                          by_key[g["key"]]["h1"]))
+    for key in ("cc", "savings", "subs", "debt", "budget"):
+        moves.append((tool_info("en", en, key)[0], tool_info("tr", c, key)[0], tool_info("tr", c, key)[1]))
+    for old, new, title in moves:
+        if old == new or not os.path.exists(os.path.join(ROOT, "tr", old, "index.html")):
+            continue
+        if os.path.exists(os.path.join(ROOT, "tr", new, "index.html")) is False:
+            continue
+        url = f"{BASE_URL}/tr/{new}"
+        write(f"tr/{old}index.html", f"""<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>{e(title)} | Spendry</title>
+<link rel="canonical" href="{url}">
+<meta http-equiv="refresh" content="0; url={url}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<p><a href="{url}">{e(title)}</a></p>
+<script>location.replace({json.dumps(url)});</script>
+</body>
+</html>
+""")
+
+
 def not_found_page(c, languages):
     N = c["not_found"]
     body = f"""
@@ -2349,7 +2397,7 @@ def main():
     only = [x for x in os.environ.get("LANGS", "").split(",") if x]
     languages = [x for x in LANGS if x in content]
     build = [x for x in languages if not only or x in only]
-    keys = ["home", "guides", "debt", "cc", "budget", "loan", "savings", "subs"] + [f"guide:{i}" for i in range(len(content["en"]["guides"]))]
+    keys = ["home", "guides", "debt", "cc", "budget", "loan", "savings", "subs"] + [f"guide:{g['key']}" for g in content["en"]["guides"]]
     P = {k: paths_for(k, languages) for k in keys}
     for lang in build:
         c = content[lang]
@@ -2385,15 +2433,19 @@ def main():
             write(f"{prefix(lang)}{c['payoff_amounts']['slug']}/index.html", payoff_hub_page(lang, c, languages))
             for amount in c["payoff_amounts"]["amounts"]:
                 write(f"{prefix(lang)}{amount_path(c['payoff_amounts'], amount)}index.html", payoff_amount_page(lang, c, languages, amount))
-        for i in range(len(c["guides"])):
-            out(f"guide:{i}", guide_page(lang, c, i, languages, P[f"guide:{i}"]))
+        for i, g in enumerate(c["guides"]):
+            out(f"guide:{g['key']}", guide_page(lang, c, i, languages, P[f"guide:{g['key']}"]))
+        if lang == "tr":
+            moved_pages(c)
     write("404.html", not_found_page(content["en"], languages))
     # Sitemaps: one per language, every page with its language versions, under one index.
     files = []
     for lang in languages:
         urls = []
         for k in keys:
-            alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{P[k][x]}"/>' for x in languages)
+            if lang not in P[k]:
+                continue
+            alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{P[k][x]}"/>' for x in languages if x in P[k])
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}/{P[k]["en"]}"/>'
             urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{P[k][lang]}</loc><lastmod>{BUILD_DATE}</lastmod>{alts}</url>")
         if lang in SAVE_LANGS:
