@@ -1172,6 +1172,134 @@
      "a": "A statement only shows the withdrawal. Add what you bought with cash yourself, it takes a few seconds."
     }
    ]
+  },
+  {
+   "key": "how-much-did-i-spend-this-year",
+   "slug": "how-much-did-i-spend-this-year",
+   "screen": "04",
+   "recap_shot": "months",
+   "tool": "budget",
+   "published": "2026-12-02",
+   "title": "How Much Did I Spend This Year? How to Find Out",
+   "description": "Add up a whole year of spending in a few minutes: download your bank statements, import them and read the total, the months and the categories.",
+   "h1": "How much did I spend this year? Here is how to find out",
+   "intro": [
+    "Most people know roughly what a month costs and have no idea what the year came to. The answer is already in your bank statements.",
+    "You don't need a spreadsheet. Twelve statements and a few minutes, and the year adds itself up."
+   ],
+   "sections": [
+    {
+     "h": "What you need",
+     "p": [
+      "The year's statements from every account and card you pay with. Banks let you download them as PDF, Excel or CSV files, usually month by month or for a range of dates you choose."
+     ],
+     "list": [
+      "Current accounts and debit cards",
+      "Credit cards",
+      "Any account your bills are paid from"
+     ]
+    },
+    {
+     "h": "What the year will tell you",
+     "p": [
+      "Once the statements are in, four numbers are worth a look."
+     ],
+     "list": [
+      "The total: everything you spent, in one figure.",
+      "The months: which ones ran high, and why.",
+      "The categories: where the biggest share went.",
+      "The cost of borrowing: the interest and fees you paid."
+     ]
+    }
+   ],
+   "steps_title": "From statements to the year's total",
+   "steps": [
+    "Download the year's statements from your bank's app or website, one account at a time.",
+    "In Spendry, open Home, tap Add from a Statement and pick the files. You can pick several at once.",
+    "Look over the suggested categories and add the transactions. A credit card payment made from your account is tied to the card instead of counting as spending.",
+    "Open Statistics to read the year's total, month by month and category by category.",
+    "Open Spendry Recap to watch the year as a video."
+   ],
+   "example_title": "An example",
+   "example": "Say the year's statements come to $38,500. Month by month, July stands out at $5,200 because of a holiday, and November because of gifts. By category, home takes almost half. The interest on one card adds up to $340 over the year, a number that never looked large in any single month.",
+   "tip": "Start with the account your card payments and bills are paid from. It usually holds most of the year.",
+   "faq": [
+    {
+     "q": "Do I have to import all twelve months?",
+     "a": "No. Every month you add makes the year more complete, and you can add the rest later. Transactions you already recorded are not counted twice."
+    },
+    {
+     "q": "My bank only gives PDFs. Is that enough?",
+     "a": "Yes. Spendry reads PDF statements on your device, scanned ones included."
+    },
+    {
+     "q": "What about cash?",
+     "a": "A statement shows the withdrawal, not what you bought with it. Add the larger cash purchases yourself if you want to see them in their categories."
+    }
+   ]
+  },
+  {
+   "key": "year-end-money-review",
+   "slug": "year-end-money-review",
+   "screen": "04",
+   "recap_shot": "summary",
+   "tool": "budget",
+   "published": "2026-12-02",
+   "title": "Year-End Money Review: Seven Numbers to Check Before January",
+   "description": "A year-end review of your money in seven numbers: total spending, top months and categories, subscriptions, interest and fees, debt and what was left.",
+   "h1": "A year-end money review: seven numbers to check before January",
+   "intro": [
+    "The end of the year is the one time a full picture of your money is easy to get: twelve whole months, nothing still in progress.",
+    "Seven numbers tell most of the story. None of them needs a spreadsheet."
+   ],
+   "sections": [
+    {
+     "h": "The seven numbers",
+     "list": [
+      "Total spending: everything that left your accounts for something you bought or paid.",
+      "Your most expensive month: usually a holiday, a move or the end-of-year gifts. Worth planning for next time.",
+      "Your top three categories: together they are often more than half of the year.",
+      "Subscriptions: the monthly price times twelve, for every one of them.",
+      "Interest and fees: what borrowing and banking cost you.",
+      "Debt at the start and at the end: whether the year left you owing less or more.",
+      "What was left: income minus spending."
+     ]
+    },
+    {
+     "h": "What to do with them",
+     "p": [
+      "Each number points at one decision."
+     ],
+     "list": [
+      "A category that grew: set a budget for it a little under this year's monthly average.",
+      "Subscriptions you forgot: cancel them before the next renewal.",
+      "Interest paid: put the card with the highest rate first in line.",
+      "Money left over: give it a job, a savings goal or an extra payment."
+     ]
+    }
+   ],
+   "steps_title": "How to do the review in Spendry",
+   "steps": [
+    "Add the year's bank statements if you didn't record everything.",
+    "Watch Spendry Recap. It shows the total, the top month, the categories, the interest and fees and what was left.",
+    "Open Statistics for the details by category.",
+    "Set next year's budgets from this year's averages."
+   ],
+   "tip": "Do the review before you make resolutions. A goal built on this year's real numbers lasts longer than one built on a round figure.",
+   "faq": [
+    {
+     "q": "When is the best time for a year-end review?",
+     "a": "The last week of December or the first days of January, once the year's last statement is available."
+    },
+    {
+     "q": "How long does it take?",
+     "a": "About half an hour if your statements are already downloaded: a few minutes to import them, the rest to read the numbers."
+    },
+    {
+     "q": "What if my records cover only part of the year?",
+     "a": "Review what you have. Even six months show your categories and your regular costs."
+    }
+   ]
   }
  ],
  "guides_index": {
@@ -3559,6 +3687,81 @@
      "a": "Category pictures came with Spendry 4.0."
     }
    ]
+  },
+  {
+   "key": "yearly-spending-summary",
+   "slug": "yearly-spending-summary-app",
+   "nav": "Yearly spending summary",
+   "screen": "04",
+   "recap_shot": "months",
+   "title": "Yearly Spending Summary App for iPhone: Spendry",
+   "description": "See what you spent this year, month by month and by category, from your own records or bank statements. No bank login, and a video of your year to keep.",
+   "h1": "Your whole year of spending, month by month",
+   "lead": "Spendry adds up the year for you: the total, every month, every category, your cards, your subscriptions and what the banks took. Record as you go or add the year's bank statements, then see it as charts, as a report or as a video.",
+   "points": [
+    {
+     "h": "The year's total and every month",
+     "p": "Statistics shows what you spent in each month of the year and your average, so the expensive months stand out."
+    },
+    {
+     "h": "Where it went, category by category",
+     "p": "Every record has a category, and the year's totals by category show what took the biggest share. Statements you import arrive with a category suggested for every line."
+    },
+    {
+     "h": "A report you can keep",
+     "p": "Reports puts the year on paper: income and spending, categories, cards and debts, as a PDF you can save or print."
+    },
+    {
+     "h": "The year as a video",
+     "p": "Spendry Recap tells the same year as a short personal video: your total, your top month and categories, your day of the week, what the banks took and what was left."
+    }
+   ],
+   "steps_title": "How to see your year",
+   "steps": [
+    "Add what is missing. Download the year's statements from your bank and import them, or keep recording as you go.",
+    "Open Statistics for the totals by month and by category.",
+    "Open Reports for a PDF of the year.",
+    "Open Spendry Recap to watch the year as a video and save it."
+   ],
+   "why_title": "Why look at the whole year",
+   "why": [
+    "A single month hides the bills that come once or twice a year.",
+    "Twelve months show which categories are really growing.",
+    "Interest and fees look small each month and add up over a year.",
+    "Next year's budget is easier to set from this year's real numbers."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "savings"
+   ],
+   "guides": [
+    "how-much-did-i-spend-this-year",
+    "year-end-money-review",
+    "bank-statement-to-monthly-budget"
+   ],
+   "faq": [
+    {
+     "q": "How can I see how much I spent this year?",
+     "a": "Record your spending in Spendry or import the year's bank statements. Statistics then shows the year's total, each month and each category, and Spendry Recap tells the same year as a video."
+    },
+    {
+     "q": "Do I need to connect my bank?",
+     "a": "No. Spendry never asks for a bank login. You record as you go or pick the statement files you downloaded from your bank, and they are read on your device."
+    },
+    {
+     "q": "Can I get the year as a file?",
+     "a": "Yes. Reports makes a PDF of the year that you can save, print or send, and your Recap can be saved as a video."
+    },
+    {
+     "q": "Is it free?",
+     "a": "Spendry is free to download and use. Adding a statement's transactions to your records and watching your own Recap are part of Premium, which starts with a free week."
+    },
+    {
+     "q": "Which devices does it work on?",
+     "a": "iPhone, iPad and Mac. Spendry Recap needs version 4.2 on iPhone or iPad."
+    }
+   ]
   }
  ],
  "app_labels": {
@@ -4693,5 +4896,148 @@
    ],
    "cta": "Get Spendry and Spendry Notes together in one tap."
   }
+ },
+ "recap": {
+  "slug": "spendry-recap",
+  "nav": "Spendry Recap",
+  "title": "Spendry Recap: Your Year of Spending in One Video",
+  "description": "Your spending year in review as a personal video: total, top month, top categories, bank costs and what was left. Made on your iPhone, never uploaded.",
+  "og_alt": "Three pages of Spendry Recap: top category, the year 2026 and top spending month",
+  "h1": "Your year of spending, in one video",
+  "lead": "Spendry Recap turns the year's records into a personal video: how much you spent, the month and the day that took the most, where the money went, what the banks took and what was left. It is made on your device, from your own records or your bank statements.",
+  "free": "The sample Recap is free to watch. Your own year is part of Premium, which starts with a free week.",
+  "film": "Spendry Recap: a sample year in 40 seconds",
+  "shows_title": "What your Recap shows",
+  "shows_lead": "Every page is drawn from your own numbers, and every shape stands for a figure. These pages are from the sample year.",
+  "shows": [
+   {
+    "shot": "intro",
+    "h": "The year, month by month",
+    "p": "It opens with the year as a ring of twelve beads, one for each month, each as long as that month's share of your spending."
+   },
+   {
+    "shot": "total",
+    "h": "Your total spending",
+    "p": "The whole year in one figure, with the number of transactions and your monthly and daily averages."
+   },
+   {
+    "shot": "months",
+    "h": "Your top spending month",
+    "p": "All twelve months side by side, with the month you spent the most in picked out."
+   },
+   {
+    "shot": "categories",
+    "h": "Where the money went",
+    "p": "Your top categories as discs sized by their share of the year, with the amount for each."
+   },
+   {
+    "shot": "bank",
+    "h": "What the banks took",
+    "p": "The interest and fees you paid over the year, and how many days of spending they add up to."
+   },
+   {
+    "shot": "weekdays",
+    "h": "Your day of the week",
+    "p": "The weekday you spend the most on, the days you spent nothing, and every day of the year as a dot."
+   },
+   {
+    "shot": "net",
+    "h": "What was left",
+    "p": "Your income next to your spending, and what was left over at the end of the year."
+   },
+   {
+    "shot": "summary",
+    "h": "The year on one page",
+    "p": "It ends with the year's figures together, ready to save or share."
+   }
+  ],
+  "points": [
+   {
+    "h": "Made on your device, from your own records",
+    "p": "Recap is put together on your iPhone or iPad. Nothing is uploaded to make it, there is no account to open and Spendry never asks for your bank login."
+   },
+   {
+    "h": "A whole year from your bank statements",
+    "p": "You don't need to have tracked every purchase. Download the year's statements from your bank as PDF, Excel or CSV files and add them. Spendry reads them on your device, and your Recap is ready a few minutes later."
+   },
+   {
+    "h": "Save it as a video, share what you want",
+    "p": "Save your Recap as a vertical video at 60 frames per second, or share it straight from the app. Before sharing you can hide the amounts, leave out the pages you'd rather keep to yourself and pick the colours."
+   },
+   {
+    "h": "More pages when your year has them",
+    "p": "The places you spent the most at, your largest purchase, the share you paid by card and your subscriptions each get a page when your records include them."
+   },
+   {
+    "h": "In your language",
+    "p": "Recap speaks 44 languages, right-to-left ones included, with each language's own digits and your own currency."
+   }
+  ],
+  "steps_title": "How to get your Recap",
+  "steps": [
+   "Update Spendry to version 4.2 or later.",
+   "Open Home and tap the Spendry Recap card. It is there in December and January; the rest of the year you'll find Recap in Settings.",
+   "If the year has too few records, tap Add Statement and pick the year's bank statements. You can watch a sample in the meantime.",
+   "Watch your Recap, pick its colours, then save it as a video or share it."
+  ],
+  "facts_title": "Good to know",
+  "facts": [
+   "On iPhone and iPad, in Spendry 4.2 and later.",
+   "The sample Recap is free. Watching and saving your own year is part of Premium.",
+   "It needs at least five spending records in the year.",
+   "In December it tells the year that is ending; from January to November, the year that ended.",
+   "A saved video is 1080 by 1920 at 60 frames per second, about a minute long.",
+   "With Reduce Motion on, a calm version plays, and VoiceOver reads each page."
+  ],
+  "guides": [
+   "how-much-did-i-spend-this-year",
+   "year-end-money-review",
+   "download-bank-statement"
+  ],
+  "faq": [
+   {
+    "q": "What is Spendry Recap?",
+    "a": "A personal video of your year in spending: your total, your top month and categories, your day of the week, what the banks took in interest and fees, and what was left. Spendry makes it on your device from your own records."
+   },
+   {
+    "q": "Is Spendry Recap free?",
+    "a": "Watching the sample Recap is free. Watching and saving your own year is part of Spendry Premium, which starts with a free week."
+   },
+   {
+    "q": "I didn't track my spending all year. Can I still get a Recap?",
+    "a": "Yes. Download the year's statements from your bank as PDF, Excel or CSV files and add them in Spendry. They are read on your device, and your Recap is made from them."
+   },
+   {
+    "q": "Is my data uploaded to make the video?",
+    "a": "No. The video is made on your device and nothing is sent anywhere. Spendry has no account and never asks for your bank login."
+   },
+   {
+    "q": "Can I share my Recap without showing amounts?",
+    "a": "Yes. Turn on Hide amounts before you save or share. The video keeps its shapes and names and leaves the figures out."
+   },
+   {
+    "q": "When can I watch it?",
+    "a": "The Recap card is on Home in December and January. Recap is also in Settings all year, where from January to November it tells the year that ended."
+   },
+   {
+    "q": "Is Spendry Recap like Spotify Wrapped for my spending?",
+    "a": "The idea is the same: a look back at your year. Here it is about money: how much you spent, where and when. Unlike most year-end summaries it is made on your own device, from records only you hold."
+   },
+   {
+    "q": "Which languages does Recap support?",
+    "a": "44 languages, right-to-left ones included, with your own currency."
+   },
+   {
+    "q": "Which version do I need?",
+    "a": "Spendry 4.2 or later, on iPhone and iPad."
+   }
+  ],
+  "cta": "Download Spendry and watch your year.",
+  "home": {
+   "h": "Spendry Recap 2026",
+   "p": "Your year of spending in one video: the total, your top month and categories, what the banks took and what was left. Made on your device, ready to save and share.",
+   "link": "See what Recap shows"
+  },
+  "llms": "Spendry Recap (version 4.2, December 2026) is a personal year-in-review video made on the device from the user's own records or imported bank statements: the year's total, spending month by month, top categories, the weekday with the most spending, interest and fees paid to banks, income against spending and what was left, plus the places, the largest purchase, the share paid by card and subscriptions when the records have them. It can be saved as a 60 fps vertical video and shared, with the amounts hidden if wanted. The sample Recap is free to watch; one's own year is part of Premium. It is in 44 languages, and nothing is uploaded to make it."
  }
 }

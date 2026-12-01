@@ -41,6 +41,11 @@ and send nothing anywhere. The site is in 47 languages; English is at https://sp
 - [CSV and Excel import](https://spendryapp.com/budget-app-csv-import/): Import your bank's CSV or Excel export into Spendry. Columns, dates and decimal marks are found for you, every line gets a category, and the file stays on your device.
 - [Automatic expense categories](https://spendryapp.com/automatic-expense-categorization/): Spendry reads your bank statement and suggests a category for every transaction. Fix one and the rest with the same name follow. All on your device.
 - [Custom categories](https://spendryapp.com/budget-app-custom-categories/): Make your own spending categories in Spendry and give each a symbol, a color or a picture from your photos. Budgets, charts and lists follow your categories.
+- [Yearly spending summary](https://spendryapp.com/yearly-spending-summary-app/): See what you spent this year, month by month and by category, from your own records or bank statements. No bank login, and a video of your year to keep.
+
+## Spendry Recap, the year in review
+Spendry Recap (version 4.2, December 2026) is a personal year-in-review video made on the device from the user's own records or imported bank statements: the year's total, spending month by month, top categories, the weekday with the most spending, interest and fees paid to banks, income against spending and what was left, plus the places, the largest purchase, the share paid by card and subscriptions when the records have them. It can be saved as a 60 fps vertical video and shared, with the amounts hidden if wanted. The sample Recap is free to watch; one's own year is part of Premium. It is in 44 languages, and nothing is uploaded to make it.
+- [Spendry Recap](https://spendryapp.com/spendry-recap/): Your spending year in review as a personal video: total, top month, top categories, bank costs and what was left. Made on your iPhone, never uploaded.
 
 ## Spendry Notes, the companion notes app, and the Spendry & Notes bundle
 Spendry Notes is a free iPhone notes app that understands money: shopping lists add up as you write, the days in your
@@ -109,6 +114,8 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 - [Log Apple Pay purchases automatically](https://spendryapp.com/guides/log-apple-pay-purchases-automatically/): Use a ready-made Shortcuts automation to log every Apple Pay purchase in Spendry, so your budgets stay up to date without typing.
 - [How to download your bank statement as Excel, CSV or PDF](https://spendryapp.com/guides/download-bank-statement-excel-csv-pdf/): Where banks keep the export button, which format to choose and what to do with the file: a short guide to downloading your statement.
 - [How to turn a bank statement into a monthly budget](https://spendryapp.com/guides/bank-statement-to-monthly-budget/): Use last month's statement to see what you really spend, set limits that fit and catch the subscriptions you forgot.
+- [How much did I spend this year? Here is how to find out](https://spendryapp.com/guides/how-much-did-i-spend-this-year/): Add up a whole year of spending in a few minutes: download your bank statements, import them and read the total, the months and the categories.
+- [A year-end money review: seven numbers to check before January](https://spendryapp.com/guides/year-end-money-review/): A year-end review of your money in seven numbers: total spending, top months and categories, subscriptions, interest and fees, debt and what was left.
 
 ## Türkçe (Turkish)
 - [Borç kapatma hesaplama](https://spendryapp.com/tr/borc-kapatma-hesaplama/): Borç kapatma hesaplama: kar topu ve çığ yöntemini karşılaştır, borçsuz olacağın ayı ve ödeyeceğin toplam faizi gör. Kredi kartı, kredi ve KMH için ücretsiz.
@@ -117,6 +124,7 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 - [Kredi hesaplama](https://spendryapp.com/tr/kredi-hesaplama/): Kredi hesaplama: aylık taksit, toplam geri ödeme, faiz, KKDF ve BSMV. İhtiyaç, taşıt ve konut kredisi için ay ay ödeme tablosu. Ücretsiz, kayıt gerektirmez.
 - [Birikim hesaplama](https://spendryapp.com/tr/birikim-hesaplama/): Ücretsiz birikim hesaplama aracı. Hedefini, birikmiş paranı ve süreni gir; her ay ne kadar biriktirmen gerektiğini getirisiyle birlikte gör.
 - [Abonelik maliyeti hesaplama](https://spendryapp.com/tr/abonelik-maliyeti-hesaplama/): Ücretsiz abonelik hesaplama aracı. Aboneliklerini fiyatı ve ödeme döngüsüyle listele; aylık, yıllık ve beş yıllık toplamını gör.
+- [Spendry Recap](https://spendryapp.com/tr/spendry-recap/): Yıllık harcama özetin sana özel bir videoda: toplam, en çok harcadığın ay, kategoriler, bankaya giden ve kalan. Telefonunda hazırlanır, yüklenmez.
 - [Bütçe uygulaması](https://spendryapp.com/tr/butce-uygulamasi/): Spendry iPhone ve iPad için bir bütçe uygulaması: kategori bütçeleri dolmadan uyarır, kartlar, krediler ve faturalar tek yerde durur, ödeme gününden önce hatırlatır.
 - [Banka ekstresi aktarma](https://spendryapp.com/tr/banka-ekstresi-aktarma/): Bankandan indirdiğin PDF, Excel ya da CSV ekstreyi seç. Spendry hesap hareketlerini telefonunda okur, kategorilere ayırır ve bakiyeni günceller. Banka şifresi istemez.
 - [Banka şifresi istemeyen bütçe uygulaması](https://spendryapp.com/tr/banka-sifresi-istemeyen-butce-uygulamasi/): Banka şifreni hiç istemeyen bir bütçe uygulaması: harcamaları kendin ekle, banka SMS'lerinden aktar ya da Apple Pay harcamalarını otomatik kaydet. Verilerin iPhone'unda kalır.
@@ -136,6 +144,7 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 - [Excel ve CSV aktarma](https://spendryapp.com/tr/excel-hesap-hareketleri-aktarma/): Bankandan indirdiğin Excel ya da CSV hesap hareketlerini Spendry'ye aktar. Sütunlar, tarihler ve ondalık işaretleri kendiliğinden bulunur, dosya cihazında kalır.
 - [Otomatik harcama kategorileri](https://spendryapp.com/tr/otomatik-harcama-kategorileri/): Spendry banka ekstreni okur ve her harekete bir kategori önerir. Birini düzelt, aynı adlı diğerleri de düzelsin. Hepsi cihazında.
 - [Özel kategoriler](https://spendryapp.com/tr/ozel-kategorili-butce-uygulamasi/): Spendry'de kendi harcama kategorilerini oluştur, her birine bir simge, bir renk ya da fotoğraflarından bir görsel ver. Bütçeler, grafikler ve listeler senin kategorilerini izler.
+- [Yıllık harcama özeti](https://spendryapp.com/tr/yillik-harcama-ozeti-uygulamasi/): Bu yıl ne kadar harcadığını ay ay, kategori kategori gör. Kendi kayıtlarından ya da banka ekstrelerinden, banka şifresi vermeden, videosuyla birlikte.
 - [Spendry Notes](https://spendryapp.com/tr/spendry-notes/): Spendry Notes, alışveriş listelerini toplayan, notlarındaki günleri plana çeviren ve Spendry ile çalışan ücretsiz bir iPhone not uygulaması.
 - [Market listesi uygulaması](https://spendryapp.com/tr/market-listesi-uygulamasi/): Yazdıkça fiyatları toplayan, alınacakları gösteren ve geçen sefer ödediğin fiyatı hatırlayan ücretsiz iPhone market listesi uygulaması.
 - [Fiyatlı alışveriş listesi](https://spendryapp.com/tr/fiyatli-alisveris-listesi/): Alışveriş listeni fiyatlarıyla yaz; Spendry Notes toplamı anlık tutar, indirimleri hesaplar ve bütçende ne kaldığını gösterir.
@@ -186,6 +195,8 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 - [Apple Pay harcamalarını otomatik olarak kaydet](https://spendryapp.com/tr/rehberler/apple-pay-harcamalarini-otomatik-kaydetme/): Hazır bir Kestirmeler otomasyonuyla her Apple Pay alışverişini Spendry'ye kaydet; bütçelerin yazı yazmadan güncel kalsın.
 - [Banka ekstresi ve hesap hareketleri Excel ya da PDF olarak nasıl indirilir](https://spendryapp.com/tr/rehberler/hesap-hareketleri-excel-pdf-indirme/): Bankalar indirme düğmesini nereye koyar, hangi biçim seçilmeli ve dosyayla ne yapılır: banka ekstresi indirmek için kısa bir rehber.
 - [Banka ekstresinden aylık bütçe nasıl çıkarılır](https://spendryapp.com/tr/rehberler/ekstreden-aylik-butce/): Geçen ayın ekstresiyle gerçekte ne harcadığını gör, sana uyan sınırlar koy ve unuttuğun abonelikleri yakala.
+- [Bu yıl ne kadar harcadım? İşte öğrenmenin yolu](https://spendryapp.com/tr/rehberler/bu-yil-ne-kadar-harcadim/): Bir yıllık harcamanı birkaç dakikada topla: banka ekstrelerini indir, Spendry'ye aktar; toplamı, ayları ve kategorileri oku.
+- [Yıl sonu para değerlendirmesi: ocaktan önce bakılacak yedi rakam](https://spendryapp.com/tr/rehberler/yil-sonu-para-degerlendirmesi/): Paranın yıl sonu değerlendirmesi yedi rakamda: toplam harcama, pahalı aylar ve kategoriler, abonelikler, faiz ve masraflar, borç ve elde kalan.
 
 ## App
 - [Spendry on the App Store](https://apps.apple.com/app/apple-store/id6754893380?pt=128270734&ct=web-en-llms&mt=8)

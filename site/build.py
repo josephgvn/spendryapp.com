@@ -374,8 +374,9 @@ def bundle_button(c, lang, place, cls="btn-store"):
 
 # ---------------------------------------------------------------- page frame
 def page(lang, c, path, title, description, body, jsonld, languages, body_class="", not_found=False, preload="", og_title=None,
-         paths=None, og_type="website"):
-    """paths: the page's path in each language, when it isn't the same everywhere (Turkish slugs)."""
+         paths=None, og_type="website", og_image=None, og_alt_text=None):
+    """paths: the page's path in each language, when it isn't the same everywhere (Turkish slugs).
+    og_image: the picture shown when the page's link is shared, when it isn't the language's own (a path under the root)."""
     name, og_locale, direction = LANGS[lang][:3]
     paths = paths or {code: path for code in languages}
     full = prefix(lang) + path
@@ -386,7 +387,7 @@ def page(lang, c, path, title, description, body, jsonld, languages, body_class=
     robots = "noindex" if not_found else "index, follow, max-image-preview:large, max-snippet:-1"
     links = "" if not_found else f'<link rel="canonical" href="{url}">\n{alternates}'
     og_alt = "\n".join(f'<meta property="og:locale:alternate" content="{LANGS[x][1]}">' for x in languages if x != lang)
-    og_image = f"{BASE_URL}/assets/og/{lang}.jpg"
+    og_image = f"{BASE_URL}/{og_image}" if og_image else f"{BASE_URL}/assets/og/{lang}.jpg"
     home = home_url(lang)
     ld = "\n".join(f'<script type="application/ld+json">{json.dumps(item, ensure_ascii=False)}</script>' for item in jsonld)
     choose = ""
@@ -427,7 +428,7 @@ def page(lang, c, path, title, description, body, jsonld, languages, body_class=
 <meta property="og:image" content="{og_image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{e(c['meta']['og_alt'])}">
+<meta property="og:image:alt" content="{e(og_alt_text or c['meta']['og_alt'])}">
 <meta property="og:locale" content="{og_locale}">
 {og_alt}
 <meta name="twitter:card" content="summary_large_image">
@@ -470,7 +471,7 @@ def page(lang, c, path, title, description, body, jsonld, languages, body_class=
 <div class="foot-top">
 <div class="foot-brand"><a class="brand" href="{home}"><img src="/assets/brand/ribbon-128.webp" alt="" width="30" height="26"><span>Spendry</span></a><p>{e(c['footer']['tagline'])}</p>{store_button(c, lang, 'footer', 'btn-store btn-store-sm')}</div>
 <div class="foot-cols">
-<div><h4>Spendry</h4><ul><li><a href="{home}#features">{e(nav['features'])}</a></li>{app_links(lang, c, 5)}{notes_footer_links(lang, c)}</ul></div>
+<div><h4>Spendry</h4><ul><li><a href="{home}#features">{e(nav['features'])}</a></li>{recap_link(lang, c)}{app_links(lang, c, 5)}{notes_footer_links(lang, c)}</ul></div>
 <div><h4>{e(c['footer']['tools'])}</h4><ul>{tool_links(lang, c)}</ul></div>
 <div><h4>{e(c['guide_labels']['nav'])}</h4><ul>{guide_links(lang, c)}</ul></div>
 </div>
@@ -494,7 +495,8 @@ TOPICS = [("topic_debt", ["debt-snowball-vs-avalanche", "pay-off-credit-card-deb
                           "track-installment-payments", "track-loans"]),
           ("topic_bills", ["statement-date-vs-due-date", "never-miss-a-bill", "track-subscriptions"]),
           ("topic_budget", ["make-a-monthly-budget", "bank-statement-to-monthly-budget", "download-bank-statement",
-                            "track-spending-without-bank-login", "save-for-a-goal", "track-net-worth", "shared-budget-with-partner"]),
+                            "track-spending-without-bank-login", "how-much-did-i-spend-this-year", "year-end-money-review", "save-for-a-goal",
+                            "track-net-worth", "shared-budget-with-partner"]),
           ("topic_iphone", ["budget-widgets-iphone", "log-apple-pay-purchases-automatically"])]
 FEATURED = ["debt-snowball-vs-avalanche", "pay-off-credit-card-debt-faster", "never-miss-a-bill", "make-a-monthly-budget",
             "track-subscriptions", "debt-free-date"]
@@ -699,6 +701,133 @@ def film_ld(lang, c):
     return {"@context": "https://schema.org", "@type": "VideoObject", "name": f["label"], "description": c["meta"]["description"],
             "thumbnailUrl": f"{BASE_URL}/assets/video/{files['wide']}.webp", "contentUrl": f"{BASE_URL}/assets/video/{files['wide']}.mp4",
             "uploadDate": FILM_UPLOADED[lang], "duration": "PT50S", "inLanguage": lang}
+
+
+# ---------------------------------------------------------------- Spendry Recap
+# The year in review as a film (Spendry 4.2, December 2026). A language whose content has a "recap" block gets a page
+# for it, a place on Home, a link in the footer and in the lists of what the app does. Its pictures are drawn by the app
+# itself in the page's language (the app's repository, Tools/Recap/site_assets.py): assets/video/recap-<lang>.mp4 and
+# .webp (the 40-second sample film, the cut with nobody else's name in it, and its cover), assets/img/recap/<lang>/
+# <page>.webp (its eight pages) and assets/og/recap-<lang>.jpg (for shared links). A language shows nothing of Recap
+# until all of them are there.
+RECAP_PAGES = ("intro", "total", "months", "categories", "bank", "weekdays", "net", "summary")
+# The film starts at its cover the first time (the categories page, 18.5 seconds in), so nothing jumps when it begins.
+RECAP_COVER = 18.5
+# When each language's film went up (the VideoObject's uploadDate, a time with its zone).
+RECAP_UPLOADED = dict.fromkeys("en tr".split(), "2026-12-02T00:30:00+03:00")
+
+
+def recap_ready(lang, c):
+    if "recap" not in c or lang not in RECAP_UPLOADED:
+        return False
+    files = [f"assets/video/recap-{lang}.mp4", f"assets/video/recap-{lang}.webp", f"assets/og/recap-{lang}.jpg"]
+    files += [f"assets/img/recap/{lang}/{n}.webp" for n in RECAP_PAGES]
+    return all(os.path.exists(os.path.join(ROOT, f)) for f in files)
+
+
+def recap_paths(languages):
+    return {x: CONTENT[x]["recap"]["slug"] + "/" for x in languages if recap_ready(x, CONTENT[x])}
+
+
+def recap_link(lang, c):
+    if not recap_ready(lang, c):
+        return ""
+    return f'<li><a href="{home_url(lang)}{c["recap"]["slug"]}/">{e(c["recap"]["nav"])}</a></li>'
+
+
+def recap_still(lang, name, alt, cls="", eager=False):
+    v = version(f"assets/img/recap/{lang}/{name}.webp")
+    return (f'<img{f" class={chr(34)}{cls}{chr(34)}" if cls else ""} src="/assets/img/recap/{lang}/{name}.webp?v={v}" width="540" height="960" '
+            f'alt="{e(alt)}" {"fetchpriority=" + chr(34) + "high" + chr(34) if eager else LAZY_ATTR + " decoding=" + chr(34) + "async" + chr(34)}>')
+
+
+def recap_film_html(lang, c):
+    """The sample film, upright, as the app shows it: silent and looping, its cover the page's main picture until it
+    plays over it; it stops while out of view. Readers who ask for less motion get the cover and the player's controls."""
+    R = c["recap"]
+    v = version(f"assets/video/recap-{lang}.mp4")
+    src = f"/assets/video/recap-{lang}"
+    return f"""<div class="recap-film" data-rise="now">
+<img class="recap-cover" src="{src}.webp?v={v}" width="720" height="1280" alt="{e(R['film'])}" fetchpriority="high">
+<video class="recap-v" muted loop playsinline preload="none" data-src="{src}.mp4?v={v}" aria-label="{e(R['film'])}"></video>
+<script>(function(s){{var v=s.querySelector("video");if(matchMedia("(prefers-reduced-motion: reduce)").matches){{v.src=v.dataset.src;v.controls=true;v.preload="metadata";return}}v.src=v.dataset.src+"#t={RECAP_COVER}";v.preload="auto";var play=function(){{var p=v.play();if(p&&p.catch)p.catch(function(){{}})}};v.addEventListener("playing",function(){{s.classList.add("playing")}});if("IntersectionObserver" in window)new IntersectionObserver(function(l){{l.forEach(function(x){{if(x.isIntersecting)play();else v.pause()}})}},{{threshold:.2}}).observe(v);else play()}})(document.currentScript.parentNode)</script>
+</div>"""
+
+
+def recap_ld(lang, c):
+    R = c["recap"]
+    return {"@context": "https://schema.org", "@type": "VideoObject", "name": R["film"], "description": R["description"],
+            "thumbnailUrl": f"{BASE_URL}/assets/video/recap-{lang}.webp", "contentUrl": f"{BASE_URL}/assets/video/recap-{lang}.mp4",
+            "uploadDate": RECAP_UPLOADED[lang], "duration": "PT40S", "inLanguage": lang}
+
+
+def recap_home_html(lang, c):
+    """Home: three of the film's pages and a way to its own page."""
+    if not recap_ready(lang, c):
+        return ""
+    R = c["recap"]
+    H = R["home"]
+    names = {x["shot"]: x["h"] for x in R["shows"]}
+    shots = "".join(f'<div class="recap-shot">{recap_still(lang, n, names.get(n, R["film"]))}</div>' for n in ("categories", "intro", "months"))
+    return f"""
+<section class="recap-home" data-theme="dark" id="recap">
+<div class="wrap recap-home-in">
+<div class="recap-home-copy"><h2 class="title title-sm" data-rise>{e(H['h'])}</h2><p class="sub" data-rise>{e(H['p'])}</p>
+<p class="more-link" data-rise><a class="link-arrow" href="{home_url(lang)}{R['slug']}/">{e(H['link'])}{icon('arrow')}</a></p></div>
+<div class="recap-home-shots" data-rise>{shots}</div>
+</div>
+</section>"""
+
+
+def recap_page(lang, c, languages, paths):
+    R, L = c["recap"], c["app_labels"]
+    home = home_url(lang)
+    path = R["slug"] + "/"
+    url = f"{BASE_URL}/{prefix(lang)}{path}"
+    by_key = {g["key"]: g for g in c["guides"]}
+    shows = "".join(f'<li data-rise><div class="recap-shot">{recap_still(lang, x["shot"], x["h"])}</div><h3>{e(x["h"])}</h3><p>{e(x["p"])}</p></li>'
+                    for x in R["shows"])
+    points = "".join(f'<h2 data-rise>{e(x["h"])}</h2><p>{e(x["p"])}</p>' for x in R["points"])
+    steps = "".join(f"<li data-rise>{e(x)}</li>" for x in R["steps"])
+    facts = '<ul class="ticks">' + "".join(f"<li>{e(x)}</li>" for x in R["facts"]) + "</ul>"
+    guides = [by_key[k] for k in R.get("guides", []) if k in by_key]
+    others = app_links(lang, c) + notes_footer_links(lang, c)
+    body = f"""
+<section class="tool-hero guide-hero recap-hero" data-theme="dark">
+<div class="wrap guide-top recap-top"><div class="guide-copy"><nav class="crumbs" aria-label="breadcrumb"><a href="{home}">Spendry</a>{icon('arrow')}<span>{e(R['nav'])}</span></nav>
+<h1 class="title title-lg" data-split>{e(R['h1'])}</h1><p class="sub" data-rise="now">{e(R['lead'])}</p>
+<div class="app-cta" data-rise="now">{store_button(c, lang, 'recap')}<p>{e(R['free'])}</p></div></div>
+{recap_film_html(lang, c)}</div>
+</section>
+<section class="recap-shows" data-theme="light"><div class="wrap">
+<h2 class="title title-sm" data-rise>{e(R['shows_title'])}</h2><p class="sub" data-rise>{e(R['shows_lead'])}</p>
+<ul class="recap-grid">{shows}</ul>
+</div></section>
+<section class="guide-body recap-body" data-theme="light"><div class="wrap">
+<article class="prose guide app-page">
+{points}
+<h2 data-rise>{e(R['steps_title'])}</h2>
+<ol class="steps">{steps}</ol>
+<h2 data-rise>{e(R['facts_title'])}</h2>
+{facts}
+{f'<h2 data-rise>{e(L["guides_title"])}</h2><ul class="tool-list n3">{guide_cards(lang, c, guides)}</ul>' if guides else ''}
+<h2 data-rise>{e(c['guide_labels']['faq'])}</h2>
+<div class="qas">{qa_list(R['faq'])}</div>
+<h2>{e(L['more'])}</h2>
+<ul class="amounts app-links">{others}</ul>
+</article></div></section>
+{cta_html(lang, c, R['cta'], "01", 'recap-final')}"""
+    ld = [app_ld(lang, c, url), recap_ld(lang, c), faq_ld(R["faq"]),
+          crumbs_ld([("Spendry", f"{BASE_URL}/{prefix(lang)}"), (R["nav"], url)])]
+    v = version(f"assets/video/recap-{lang}.mp4")
+    preload = f'<link rel="preload" as="image" href="/assets/video/recap-{lang}.webp?v={v}" fetchpriority="high">\n'
+    return page(lang, c, path, R["title"], R["description"], body, ld, languages, "page-tool page-guide page-app page-recap",
+                paths=paths, preload=preload, og_image=f"assets/og/recap-{lang}.jpg", og_alt_text=R["og_alt"])
+
+
+def recap_hero_shot(lang, c, name, alt):
+    """A page of the film in place of a phone's screen, at the top of a page that is about the year (see `recap_shot`)."""
+    return f'<div class="recap-film recap-film-still" data-rise="now">{recap_still(lang, name, alt, "recap-cover", eager=True)}</div>'
 
 
 def statement_html(lang, c):
@@ -921,7 +1050,8 @@ def home_page(lang, c, languages):
     t = TERMS.get(lang, TERMS["en"])
     film = film_html(lang, c)
     body = "".join([
-        film, stage_html(lang, c, t, main=not film), statement_html(lang, c), showcase_html(lang, c, t), features_html(lang, c),
+        film, stage_html(lang, c, t, main=not film), statement_html(lang, c), recap_home_html(lang, c), showcase_html(lang, c, t),
+        features_html(lang, c),
         reminders_html(lang, c, t), widgets_html(lang, c), automations_html(lang, c, t), privacy_html(lang, c), faq_html(lang, c),
         tools_html(lang, c), guides_html(lang, c), notes_home_html(lang, c), final_html(lang, c),
     ])
@@ -1235,6 +1365,11 @@ def guide_page(lang, c, i, languages, paths):
     path = f"{I['slug']}/{g['slug']}/"
     url = f"{BASE_URL}/{prefix(lang)}{path}"
     shot = f"{BASE_URL}/assets/img/{img_dir(lang)}/screen-{g['screen']}.webp"
+    year = g.get("recap_shot") and recap_ready(lang, c)          # a guide about the year shows a page of the Recap film
+    if year:
+        shot = f"{BASE_URL}/assets/img/recap/{lang}/{g['recap_shot']}.webp"
+    top = (recap_hero_shot(lang, c, g["recap_shot"], g["h1"]) if year else
+           f'<div class="guide-phone" data-rise="now">{screen(lang, g["screen"], g["h1"], "(max-width: 900px) 230px, 300px", fetch_high=True)}</div>')
     steps = "".join(f"<li data-rise>{e(s)}</li>" for s in g["steps"])
     example = f'<div class="ex" data-rise><h2>{e(g["example_title"])}</h2><p>{e(g["example"])}</p></div>' if g.get("example") else ""
     tool = ""
@@ -1242,11 +1377,11 @@ def guide_page(lang, c, i, languages, paths):
         p, h, d = tool_info(lang, c, g["tool"])
         tool = f'<a class="tool tool-in" href="{home}{p}" data-rise><h3>{e(h)}</h3><p>{e(d)}</p><span class="t-go">{icon("arrow")}</span></a>'
     body = f"""
-<section class="tool-hero guide-hero" data-theme="dark">
+<section class="tool-hero guide-hero{' recap-hero' if year else ''}" data-theme="dark">
 <div class="aurora-css" aria-hidden="true"></div>
-<div class="wrap guide-top"><div class="guide-copy"><nav class="crumbs" aria-label="breadcrumb"><a href="{home}">Spendry</a>{icon('arrow')}<a href="{index}">{e(L['nav'])}</a></nav>
+<div class="wrap guide-top{' recap-top' if year else ''}"><div class="guide-copy"><nav class="crumbs" aria-label="breadcrumb"><a href="{home}">Spendry</a>{icon('arrow')}<a href="{index}">{e(L['nav'])}</a></nav>
 <h1 class="title title-lg" data-split>{e(g['h1'])}</h1><p class="sub" data-rise="now">{e(g['intro'][0])}</p></div>
-<div class="guide-phone" data-rise="now">{screen(lang, g['screen'], g['h1'], "(max-width: 900px) 230px, 300px", fetch_high=True)}</div></div>
+{top}</div>
 </section>
 <section class="guide-body" data-theme="light"><div class="wrap">
 <article class="prose guide">
@@ -1882,16 +2017,19 @@ def app_page(lang, c, languages, a, paths):
     points = "".join(f'<h2 data-rise>{e(p["h"])}</h2><p>{e(p["p"])}</p>' for p in a["points"])
     steps = "".join(f"<li data-rise>{e(s)}</li>" for s in a["steps"])
     why = '<ul class="ticks">' + "".join(f"<li>{e(x)}</li>" for x in a["why"]) + "</ul>"
-    others = "".join(f'<li><a href="{home}{x["slug"]}/">{e(x["nav"])}</a></li>' for x in c["apps"] if x["key"] != a["key"])
+    others = recap_link(lang, c) + "".join(f'<li><a href="{home}{x["slug"]}/">{e(x["nav"])}</a></li>' for x in c["apps"] if x["key"] != a["key"])
     others += notes_footer_links(lang, c)
+    # recap_shot: a page of the Recap film at the top, for a page that is about the year
+    top = (recap_hero_shot(lang, c, a["recap_shot"], a["h1"]) if a.get("recap_shot") and recap_ready(lang, c) else
+           f'<div class="guide-phone" data-rise="now">{screen(lang, a["screen"], a["h1"], "(max-width: 900px) 230px, 300px", fetch_high=True)}</div>')
     guides = [by_key[k] for k in a.get("guides", []) if k in by_key]
     body = f"""
-<section class="tool-hero guide-hero" data-theme="dark">
+<section class="tool-hero guide-hero{' recap-hero' if a.get('recap_shot') and recap_ready(lang, c) else ''}" data-theme="dark">
 <div class="aurora-css" aria-hidden="true"></div>
-<div class="wrap guide-top"><div class="guide-copy"><nav class="crumbs" aria-label="breadcrumb"><a href="{home}">Spendry</a>{icon('arrow')}<span>{e(a['nav'])}</span></nav>
+<div class="wrap guide-top{' recap-top' if a.get('recap_shot') and recap_ready(lang, c) else ''}"><div class="guide-copy"><nav class="crumbs" aria-label="breadcrumb"><a href="{home}">Spendry</a>{icon('arrow')}<span>{e(a['nav'])}</span></nav>
 <h1 class="title title-lg" data-split>{e(a['h1'])}</h1><p class="sub" data-rise="now">{e(a['lead'])}</p>
 <div class="app-cta" data-rise="now">{store_button(c, lang, 'app-' + a['key'])}<p>{e(L['free'])}</p></div></div>
-<div class="guide-phone" data-rise="now">{screen(lang, a['screen'], a['h1'], "(max-width: 900px) 230px, 300px", fetch_high=True)}</div></div>
+{top}</div>
 </section>
 <section class="guide-body" data-theme="light"><div class="wrap">
 <article class="prose guide app-page">
@@ -2224,6 +2362,11 @@ def llms_txt(content):
         return "\n".join(f"- [{g['h1']}]({BASE_URL}/{prefix(lang)}{slug}/{g['slug']}/): {g['description']}" for g in c["guides"])
     def apps(lang, c):
         return "\n".join(f"- [{a['nav']}]({BASE_URL}/{prefix(lang)}{a['slug']}/): {a['description']}" for a in c.get("apps", []))
+    def recap(lang, c):
+        if not recap_ready(lang, c):
+            return ""
+        R = c["recap"]
+        return (R["llms"] + "\n" if lang == "en" else "") + f"- [{R['nav']}]({BASE_URL}/{prefix(lang)}{R['slug']}/): {R['description']}"
     def notes(lang, c):
         if "notes" not in c:
             return ""
@@ -2259,6 +2402,9 @@ and send nothing anywhere. The site is in 47 languages; English is at {BASE_URL}
 ## What the app does
 {apps('en', en)}
 
+## Spendry Recap, the year in review
+{recap('en', en)}
+
 ## Spendry Notes, the companion notes app, and the Spendry & Notes bundle
 Spendry Notes is a free iPhone notes app that understands money: shopping lists add up as you write, the days in your
 lines become plans on a calendar, and notes can be linked to budgets, goals and loans in Spendry. Spendry and Spendry
@@ -2277,6 +2423,7 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 
 ## Türkçe (Turkish)
 {tools('tr', tr)}
+{recap('tr', tr)}
 {apps('tr', tr)}
 {notes('tr', tr)}
 {balances('tr', tr)}
@@ -2416,6 +2563,8 @@ def main():
         out("guides", guides_index_page(lang, c, languages, P["guides"]))
         for a in c.get("apps", []):
             write(f"{prefix(lang)}{a['slug']}/index.html", app_page(lang, c, languages, a, app_page_paths(languages, a["key"])))
+        if recap_ready(lang, c):
+            write(f"{prefix(lang)}{c['recap']['slug']}/index.html", recap_page(lang, c, languages, recap_paths(languages)))
         if "notes" in c:
             for n in c["notes"]["pages"]:
                 write(f"{prefix(lang)}{n['slug']}/index.html", notes_page(lang, c, languages, n, notes_page_paths(languages, n["key"])))
@@ -2456,6 +2605,11 @@ def main():
             ap = app_page_paths(languages, a["key"])
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{ap[x]}"/>' for x in ap)
             urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{a['slug']}/</loc><lastmod>{BUILD_DATE}</lastmod>{alts}</url>")
+        if recap_ready(lang, content[lang]):
+            rp = recap_paths(languages)
+            alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{rp[x]}"/>' for x in rp)
+            alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}/{rp["en"]}"/>'
+            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{rp[lang]}</loc><lastmod>{BUILD_DATE}</lastmod>{alts}</url>")
         if "notes" in content[lang]:
             pages = [(n["slug"], notes_page_paths(languages, n["key"])) for n in content[lang]["notes"]["pages"]]
             pages.append((content[lang]["notes"]["bundle"]["slug"], bundle_paths(languages)))

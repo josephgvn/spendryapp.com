@@ -1478,6 +1478,134 @@
      "a": "Ekstre yalnızca çekilen parayı gösterir. Nakitle aldıklarını kendin ekle, birkaç saniye sürer."
     }
    ]
+  },
+  {
+   "key": "how-much-did-i-spend-this-year",
+   "slug": "bu-yil-ne-kadar-harcadim",
+   "screen": "04",
+   "recap_shot": "months",
+   "tool": "budget",
+   "published": "2026-12-02",
+   "title": "Bu Yıl Ne Kadar Harcadım? Nasıl Öğrenirsin",
+   "description": "Bir yıllık harcamanı birkaç dakikada topla: banka ekstrelerini indir, Spendry'ye aktar; toplamı, ayları ve kategorileri oku.",
+   "h1": "Bu yıl ne kadar harcadım? İşte öğrenmenin yolu",
+   "intro": [
+    "Çoğu kişi bir ayın kabaca kaça mal olduğunu bilir, bir yılın ne tuttuğunu bilmez. Cevap banka ekstrelerinde zaten yazıyor.",
+    "Tabloya gerek yok. On iki ekstre ve birkaç dakika, yıl kendi kendini toplar."
+   ],
+   "sections": [
+    {
+     "h": "Neye ihtiyacın var",
+     "p": [
+      "Ödeme yaptığın her hesabın ve kartın yıllık ekstreleri. Bankalar bunları PDF, Excel ya da CSV olarak indirmene izin verir; çoğu zaman ay ay ya da seçtiğin tarih aralığı için."
+     ],
+     "list": [
+      "Vadesiz hesaplar ve banka kartları",
+      "Kredi kartları",
+      "Faturalarının ödendiği hesaplar"
+     ]
+    },
+    {
+     "h": "Yıl sana ne söyler",
+     "p": [
+      "Ekstreler içeri girince bakmaya değer dört rakam var."
+     ],
+     "list": [
+      "Toplam: harcadığın her şey, tek bir rakamda.",
+      "Aylar: hangileri yüksek çıktı ve neden.",
+      "Kategoriler: en büyük pay nereye gitti.",
+      "Borcun maliyeti: ödediğin faiz ve masraflar."
+     ]
+    }
+   ],
+   "steps_title": "Ekstrelerden yılın toplamına",
+   "steps": [
+    "Yılın ekstrelerini bankanın uygulamasından ya da internet şubesinden indir, her hesap için ayrı ayrı.",
+    "Spendry'de Ana Sayfa'yı aç, Ekstreden Ekle'ye dokun ve dosyaları seç. Birden fazla dosyayı aynı anda seçebilirsin.",
+    "Önerilen kategorilere göz at ve hareketleri ekle. Hesabından yaptığın kredi kartı ödemesi harcama sayılmaz, karta bağlanır.",
+    "Yılın toplamını ay ay ve kategori kategori okumak için İstatistikler'i aç.",
+    "Yılı bir video olarak izlemek için Spendry Recap'i aç."
+   ],
+   "example_title": "Bir örnek",
+   "example": "Diyelim yılın ekstreleri 1.320.000 TL tutuyor. Ay ay bakınca temmuz tatil yüzünden 178.000 TL ile, kasım da alışveriş yüzünden öne çıkıyor. Kategorilere göre ev neredeyse yarısını alıyor. Bir kartın faizi yıl boyunca 11.800 TL etmiş; hiçbir ayda büyük görünmeyen bir rakam.",
+   "tip": "Kart ödemelerinin ve faturalarının çıktığı hesapla başla. Yılın çoğu genellikle oradadır.",
+   "faq": [
+    {
+     "q": "On iki ayın hepsini aktarmam şart mı?",
+     "a": "Hayır. Eklediğin her ay yılı biraz daha tamamlar, kalanını sonra ekleyebilirsin. Daha önce kaydettiğin hareketler ikinci kez sayılmaz."
+    },
+    {
+     "q": "Bankam yalnızca PDF veriyor. Yeter mi?",
+     "a": "Yeter. Spendry PDF ekstreleri, taranmış olanlar dahil, cihazında okur."
+    },
+    {
+     "q": "Nakit harcamalar ne olacak?",
+     "a": "Ekstre parayı çektiğini gösterir, onunla ne aldığını göstermez. Büyük nakit harcamalarını kategorisinde görmek istersen kendin ekle."
+    }
+   ]
+  },
+  {
+   "key": "year-end-money-review",
+   "slug": "yil-sonu-para-degerlendirmesi",
+   "screen": "04",
+   "recap_shot": "summary",
+   "tool": "budget",
+   "published": "2026-12-02",
+   "title": "Yıl Sonu Para Değerlendirmesi: Ocaktan Önce Bakılacak 7 Rakam",
+   "description": "Paranın yıl sonu değerlendirmesi yedi rakamda: toplam harcama, pahalı aylar ve kategoriler, abonelikler, faiz ve masraflar, borç ve elde kalan.",
+   "h1": "Yıl sonu para değerlendirmesi: ocaktan önce bakılacak yedi rakam",
+   "intro": [
+    "Yıl sonu, paranın tam resmini görmenin kolay olduğu tek zamandır: on iki tam ay, yarım kalan bir şey yok.",
+    "Hikâyenin çoğunu yedi rakam anlatır. Hiçbiri tablo gerektirmez."
+   ],
+   "sections": [
+    {
+     "h": "Yedi rakam",
+     "list": [
+      "Toplam harcama: bir şey almak ya da ödemek için hesaplarından çıkan her şey.",
+      "En pahalı ayın: çoğu zaman bir tatil, bir taşınma ya da yıl sonu hediyeleri. Gelecek sefer için planlamaya değer.",
+      "İlk üç kategorin: birlikte çoğu zaman yılın yarısından fazlasını tutar.",
+      "Abonelikler: her birinin aylık fiyatı çarpı on iki.",
+      "Faiz ve masraflar: borçlanmanın ve bankacılığın sana maliyeti.",
+      "Yılın başında ve sonunda borç: yıl seni daha az borçlu mu bıraktı, daha çok mu.",
+      "Elde kalan: gelir eksi harcama."
+     ]
+    },
+    {
+     "h": "Bu rakamlarla ne yapılır",
+     "p": [
+      "Her rakam bir karara işaret eder."
+     ],
+     "list": [
+      "Büyüyen bir kategori: bu yılın aylık ortalamasının biraz altında bir bütçe koy.",
+      "Unuttuğun abonelikler: bir sonraki yenilemeden önce iptal et.",
+      "Ödenen faiz: en yüksek faizli kartı sıranın başına al.",
+      "Artan para: ona bir iş ver, bir birikim hedefi ya da fazladan bir ödeme."
+     ]
+    }
+   ],
+   "steps_title": "Değerlendirmeyi Spendry'de nasıl yaparsın",
+   "steps": [
+    "Her şeyi kaydetmediysen yılın banka ekstrelerini ekle.",
+    "Spendry Recap'i izle. Toplamı, en pahalı ayı, kategorileri, faiz ve masrafları ve elde kalanı gösterir.",
+    "Kategori ayrıntıları için İstatistikler'i aç.",
+    "Gelecek yılın bütçelerini bu yılın ortalamalarından kur."
+   ],
+   "tip": "Değerlendirmeyi yeni yıl kararlarından önce yap. Bu yılın gerçek rakamlarına dayanan bir hedef, yuvarlak bir rakama dayanandan daha uzun yaşar.",
+   "faq": [
+    {
+     "q": "Yıl sonu değerlendirmesi için en iyi zaman ne?",
+     "a": "Aralığın son haftası ya da ocağın ilk günleri, yılın son ekstresi hazır olduğunda."
+    },
+    {
+     "q": "Ne kadar sürer?",
+     "a": "Ekstrelerin indirilmişse yarım saat kadar: aktarmak birkaç dakika, kalanı rakamları okumak."
+    },
+    {
+     "q": "Kayıtlarım yılın yalnızca bir kısmını kapsıyorsa?",
+     "a": "Elindekini değerlendir. Altı ay bile kategorilerini ve düzenli giderlerini gösterir."
+    }
+   ]
   }
  ],
  "guides_index": {
@@ -3625,6 +3753,81 @@
      "a": "Kategori görselleri Spendry 4.0 ile geldi."
     }
    ]
+  },
+  {
+   "key": "yearly-spending-summary",
+   "slug": "yillik-harcama-ozeti-uygulamasi",
+   "nav": "Yıllık harcama özeti",
+   "screen": "04",
+   "recap_shot": "months",
+   "title": "Yıllık Harcama Özeti Uygulaması: Spendry",
+   "description": "Bu yıl ne kadar harcadığını ay ay, kategori kategori gör. Kendi kayıtlarından ya da banka ekstrelerinden, banka şifresi vermeden, videosuyla birlikte.",
+   "h1": "Bütün bir yılın harcamaları, ay ay",
+   "lead": "Spendry yılı senin yerine toplar: toplam, her ay, her kategori, kartların, aboneliklerin ve bankaya giden. Harcadıkça kaydet ya da yılın banka ekstrelerini ekle; sonucu grafiklerde, bir raporda ya da bir videoda gör.",
+   "points": [
+    {
+     "h": "Yılın toplamı ve her ay",
+     "p": "İstatistikler yılın her ayında ne harcadığını ve ortalamanı gösterir, pahalı aylar hemen belli olur."
+    },
+    {
+     "h": "Nereye gitti, kategori kategori",
+     "p": "Her kaydın bir kategorisi vardır, yılın kategori toplamları en büyük payı neyin aldığını gösterir. Eklediğin ekstrelerde her satır önerilen bir kategoriyle gelir."
+    },
+    {
+     "h": "Saklayabileceğin bir rapor",
+     "p": "Raporlar yılı kâğıda döker: gelir ve gider, kategoriler, kartlar ve borçlar, kaydedip yazdırabileceğin bir PDF olarak."
+    },
+    {
+     "h": "Yıl, bir video olarak",
+     "p": "Spendry Recap aynı yılı sana özel kısa bir videoda anlatır: toplamın, en çok harcadığın ay ve kategoriler, haftanın günü, bankaya giden ve elinde kalan."
+    }
+   ],
+   "steps_title": "Yılını nasıl görürsün",
+   "steps": [
+    "Eksik olanı ekle. Yılın ekstrelerini bankandan indirip aktar ya da harcadıkça kaydetmeye devam et.",
+    "Ay ay ve kategori kategori toplamlar için İstatistikler'i aç.",
+    "Yılın PDF'i için Raporlar'ı aç.",
+    "Yılı video olarak izlemek ve kaydetmek için Spendry Recap'i aç."
+   ],
+   "why_title": "Neden bütün yıla bakmalı",
+   "why": [
+    "Tek bir ay, yılda bir iki kez gelen ödemeleri göstermez.",
+    "On iki ay, hangi kategorinin gerçekten büyüdüğünü gösterir.",
+    "Faiz ve masraflar her ay küçük görünür, bir yılda birikir.",
+    "Gelecek yılın bütçesini bu yılın gerçek rakamlarından kurmak daha kolaydır."
+   ],
+   "tools": [
+    "budget",
+    "subs",
+    "savings"
+   ],
+   "guides": [
+    "how-much-did-i-spend-this-year",
+    "year-end-money-review",
+    "bank-statement-to-monthly-budget"
+   ],
+   "faq": [
+    {
+     "q": "Bu yıl ne kadar harcadığımı nasıl görürüm?",
+     "a": "Harcamalarını Spendry'ye kaydet ya da yılın banka ekstrelerini aktar. İstatistikler yılın toplamını, her ayı ve her kategoriyi gösterir, Spendry Recap de aynı yılı bir videoda anlatır."
+    },
+    {
+     "q": "Bankamı bağlamam gerekiyor mu?",
+     "a": "Hayır. Spendry banka şifreni asla istemez. Harcadıkça kaydedersin ya da bankandan indirdiğin ekstre dosyalarını seçersin, dosyalar cihazında okunur."
+    },
+    {
+     "q": "Yılı dosya olarak alabilir miyim?",
+     "a": "Evet. Raporlar yılın PDF'ini hazırlar; kaydedebilir, yazdırabilir ya da gönderebilirsin. Recap'in de video olarak kaydedilir."
+    },
+    {
+     "q": "Ücretsiz mi?",
+     "a": "Spendry'yi indirmek ve kullanmak ücretsiz. Ekstredeki hareketleri kayıtlarına eklemek ve kendi Recap'ini izlemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+    },
+    {
+     "q": "Hangi cihazlarda çalışır?",
+     "a": "iPhone, iPad ve Mac'te. Spendry Recap için iPhone ya da iPad'de 4.2 sürümü gerekir."
+    }
+   ]
   }
  ],
  "app_labels": {
@@ -4628,6 +4831,148 @@
     }
    ],
    "cta": "Spendry ve Spendry Notes'u tek dokunuşta birlikte al."
+  }
+ },
+ "recap": {
+  "slug": "spendry-recap",
+  "nav": "Spendry Recap",
+  "title": "Spendry Recap: Bir Yıllık Harcamaların Tek Bir Videoda",
+  "description": "Yıllık harcama özetin sana özel bir videoda: toplam, en çok harcadığın ay, kategoriler, bankaya giden ve kalan. Telefonunda hazırlanır, yüklenmez.",
+  "og_alt": "Spendry Recap'ten üç sayfa: en çok harcanan kategori, 2026 yılı ve en çok harcanan ay",
+  "h1": "Bir yıllık harcamaların tek bir videoda",
+  "lead": "Spendry Recap yılın kayıtlarını sana özel bir videoya çevirir: ne kadar harcadın, en çok hangi ay ve hangi gün harcadın, para nereye gitti, bankaya ne kadar faiz ve masraf ödedin, elinde ne kaldı. Kendi kayıtlarından ya da banka ekstrelerinden, cihazında hazırlanır.",
+  "free": "Örnek Recap'i izlemek ücretsiz. Kendi yılın Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar.",
+  "film": "Spendry Recap: 40 saniyede örnek bir yıl",
+  "shows_title": "Recap'inde neler var",
+  "shows_lead": "Her sayfa kendi rakamlarından çizilir, her şekil bir rakamın karşılığıdır. Buradaki sayfalar örnek yıldan.",
+  "shows": [
+   {
+    "shot": "intro",
+    "h": "Ay ay bütün yıl",
+    "p": "Film, yılı on iki boncuklu bir halka olarak açar. Her boncuk bir aydır, uzunluğu o ayın yıllık harcamandaki payı kadardır."
+   },
+   {
+    "shot": "total",
+    "h": "Toplam harcaman",
+    "p": "Bütün yıl tek bir rakamda, işlem sayın ve aylık, günlük ortalamanla birlikte."
+   },
+   {
+    "shot": "months",
+    "h": "En çok harcadığın ay",
+    "p": "On iki ay yan yana, en çok harcadığın ay öne çıkarılmış olarak."
+   },
+   {
+    "shot": "categories",
+    "h": "Para nereye gitti",
+    "p": "En çok harcadığın kategoriler, yıldaki payları kadar büyük dairelerle ve tutarlarıyla."
+   },
+   {
+    "shot": "bank",
+    "h": "Bankaya giden",
+    "p": "Yıl boyunca ödediğin faiz ve masraflar, ve bunların kaç günlük harcamana denk geldiği."
+   },
+   {
+    "shot": "weekdays",
+    "h": "Haftanın günü",
+    "p": "En çok harcadığın gün, hiç harcama yapmadığın günler ve yılın her günü birer nokta olarak."
+   },
+   {
+    "shot": "net",
+    "h": "Elinde kalan",
+    "p": "Gelirin harcamanın yanında, ve yıl sonunda elinde kalan."
+   },
+   {
+    "shot": "summary",
+    "h": "Tek sayfada yıl",
+    "p": "Film, yılın rakamlarının bir arada durduğu, kaydetmeye ve paylaşmaya hazır bir sayfayla biter."
+   }
+  ],
+  "points": [
+   {
+    "h": "Cihazında, kendi kayıtlarından hazırlanır",
+    "p": "Recap iPhone'unda ya da iPad'inde hazırlanır. Bunun için hiçbir şey bir yere yüklenmez, hesap açman gerekmez ve Spendry banka şifreni asla istemez."
+   },
+   {
+    "h": "Banka ekstrelerinden bütün bir yıl",
+    "p": "Her harcamayı tek tek kaydetmiş olman gerekmez. Yılın ekstrelerini bankandan PDF, Excel ya da CSV olarak indir ve ekle. Spendry onları cihazında okur, Recap'in birkaç dakika sonra hazır olur."
+   },
+   {
+    "h": "Video olarak kaydet, istediğini paylaş",
+    "p": "Recap'ini saniyede 60 karelik dikey bir video olarak kaydedebilir ya da doğrudan uygulamadan paylaşabilirsin. Paylaşmadan önce tutarları gizleyebilir, kendine saklamak istediğin sayfaları çıkarabilir ve renklerini seçebilirsin."
+   },
+   {
+    "h": "Yılında varsa daha fazla sayfa",
+    "p": "En çok harcama yaptığın yerler, en büyük harcaman, kartla ödediğin pay ve aboneliklerin, kayıtlarında varsa birer sayfa alır."
+   },
+   {
+    "h": "Kendi dilinde",
+    "p": "Recap 44 dilde, sağdan sola yazılanlar dahil, her dilin kendi rakamlarıyla ve senin para biriminle çalışır."
+   }
+  ],
+  "steps_title": "Recap'ine nasıl ulaşırsın",
+  "steps": [
+   "Spendry'yi 4.2 ya da sonraki bir sürüme güncelle.",
+   "Ana Sayfa'yı aç ve Spendry Recap kartına dokun. Kart aralık ve ocak aylarında orada durur, yılın geri kalanında Recap'i Ayarlar'da bulursun.",
+   "Yılın kayıtları yetersizse Ekstre Ekle'ye dokun ve yılın banka ekstrelerini seç. Bu arada örnek filmi izleyebilirsin.",
+   "Recap'ini izle, renklerini seç, sonra video olarak kaydet ya da paylaş."
+  ],
+  "facts_title": "Bilmen gerekenler",
+  "facts": [
+   "iPhone ve iPad'de, Spendry 4.2 ve sonrasında.",
+   "Örnek Recap ücretsiz. Kendi yılını izlemek ve kaydetmek Premium'a dahil.",
+   "Yıl içinde en az beş harcama kaydı gerekir.",
+   "Aralıkta içinde olduğun yılı, ocaktan kasıma kadar biten yılı anlatır.",
+   "Kaydedilen video 1080 × 1920, saniyede 60 kare ve yaklaşık bir dakikadır.",
+   "Hareketi Azalt açıkken sakin bir sürüm oynar, VoiceOver her sayfayı okur."
+  ],
+  "guides": [
+   "how-much-did-i-spend-this-year",
+   "year-end-money-review",
+   "download-bank-statement"
+  ],
+  "faq": [
+   {
+    "q": "Spendry Recap nedir?",
+    "a": "Bir yıllık harcamalarının sana özel videosu: toplamın, en çok harcadığın ay ve kategoriler, haftanın günü, bankaya ödediğin faiz ve masraflar, elinde kalan. Spendry onu kendi kayıtlarından, cihazında hazırlar."
+   },
+   {
+    "q": "Spendry Recap ücretsiz mi?",
+    "a": "Örnek Recap'i izlemek ücretsiz. Kendi yılını izlemek ve kaydetmek Spendry Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+   },
+   {
+    "q": "Yıl boyunca harcamalarımı kaydetmedim. Yine de Recap'im olur mu?",
+    "a": "Olur. Yılın ekstrelerini bankandan PDF, Excel ya da CSV olarak indir ve Spendry'ye ekle. Ekstreler cihazında okunur, Recap'in onlardan hazırlanır."
+   },
+   {
+    "q": "Video hazırlanırken verilerim bir yere yükleniyor mu?",
+    "a": "Hayır. Video cihazında hazırlanır ve hiçbir yere gönderilmez. Spendry'de hesap açılmaz, banka şifren de istenmez."
+   },
+   {
+    "q": "Recap'imi tutarları göstermeden paylaşabilir miyim?",
+    "a": "Evet. Kaydetmeden ya da paylaşmadan önce Tutarları gizle'yi aç. Video şekilleri ve adları gösterir, rakamları göstermez."
+   },
+   {
+    "q": "Ne zaman izleyebilirim?",
+    "a": "Recap kartı aralık ve ocak aylarında Ana Sayfa'da durur. Recap yıl boyunca Ayarlar'da da bulunur, ocaktan kasıma kadar biten yılı anlatır."
+   },
+   {
+    "q": "Spendry Recap, harcamalar için bir Spotify Wrapped gibi mi?",
+    "a": "Fikir aynı: yılına dönüp bakmak. Burada konu para: ne kadar, nereye ve ne zaman harcadın. Çoğu yıl sonu özetinden farkı, yalnızca sende duran kayıtlardan, kendi cihazında hazırlanması."
+   },
+   {
+    "q": "Recap hangi dillerde?",
+    "a": "44 dilde, sağdan sola yazılanlar dahil, kendi para biriminle."
+   },
+   {
+    "q": "Hangi sürüm gerekiyor?",
+    "a": "iPhone ve iPad'de Spendry 4.2 ya da sonrası."
+   }
+  ],
+  "cta": "Spendry'yi indir, yılını izle.",
+  "home": {
+   "h": "Spendry Recap 2026",
+   "p": "Bir yıllık harcamaların tek bir videoda: toplam, en çok harcadığın ay ve kategoriler, bankaya giden ve elinde kalan. Cihazında hazırlanır, kaydetmeye ve paylaşmaya hazırdır.",
+   "link": "Recap'te neler var"
   }
  }
 }

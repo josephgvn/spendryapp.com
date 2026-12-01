@@ -849,3 +849,37 @@ tbody tr:nth-child(2n) { background: #fafbff; }
   .film { padding-top: 76px; }
   .film-frame { width: min(calc(100% - 32px), calc((100svh - 110px) * 9 / 16)); aspect-ratio: 9 / 16; }
 }
+
+/* Spendry Recap: the film upright, as the app shows it, and its pages as pictures. The film's own dark is the hero's.
+   Words stand beside the pictures or under them, never on them. */
+.recap-hero { background: #06141c; padding-bottom: clamp(48px, 6vw, 84px); }
+.recap-hero .aurora-css { display: none; }
+.recap-film { position: relative; justify-self: center; width: min(62vw, 260px); aspect-ratio: 9 / 16; border-radius: 30px; overflow: hidden;
+  background: #06141c; box-shadow: 0 30px 80px rgba(0, 0, 0, .45); }
+.recap-cover, .recap-v { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.recap-shows { background: var(--paper); padding: var(--pad) 0 0; }
+.recap-shows .sub { margin-top: 14px; }
+.recap-grid { list-style: none; margin: clamp(30px, 4vw, 52px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 14px; }
+.recap-shot { aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden; background: #06141c; outline: 1px solid var(--line); outline-offset: -1px; }
+.recap-shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.recap-grid h3 { font-size: 18px; font-weight: 700; letter-spacing: var(--tight-2); line-height: 1.25; margin: 14px 0 4px; }
+.recap-grid p { font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+.recap-body { padding-top: clamp(40px, 6vw, 72px); }
+.recap-home { background: #06141c; color: #fff; padding: var(--pad) 0; }
+.recap-home-in { display: grid; gap: 36px; align-items: center; }
+.recap-home .title { color: #fff; }
+.recap-home .sub { color: #a9bcc4; margin-top: 16px; }
+.recap-home .link-arrow { color: #7fe0c3; }
+.recap-home-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.recap-home .recap-shot { border-radius: 16px; }
+@media (min-width: 820px) {
+  .recap-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 48px 22px; }
+  .recap-shot { border-radius: 26px; }
+}
+@media (min-width: 900px) {
+  .guide-top.recap-top { grid-template-columns: minmax(0, 1fr) 310px; align-items: center; }
+  .recap-film { width: 310px; }
+  .recap-home-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 64px; }
+  .recap-home-shots { gap: 18px; }
+  .recap-home .recap-shot { border-radius: 24px; }
+}
