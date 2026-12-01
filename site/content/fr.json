@@ -3479,5 +3479,133 @@
    ],
    "cta": "Obtenez Spendry et Spendry Notes en un seul geste."
   }
+ },
+ "recap": {
+  "slug": "spendry-recap",
+  "nav": "Spendry Recap",
+  "title": "Spendry Recap : votre année de dépenses en une vidéo",
+  "description": "Le bilan de votre année de dépenses en vidéo : total, mois le plus cher, catégories, frais bancaires et ce qu'il reste. Créé sur votre iPhone, sans envoi.",
+  "og_alt": "Trois pages de Spendry Recap : la première catégorie, l'année 2026 et le mois le plus dépensier",
+  "h1": "Votre année de dépenses, en une vidéo",
+  "lead": "Spendry Recap transforme les enregistrements de l'année en une vidéo personnelle : combien vous avez dépensé, le mois et le jour où vous avez dépensé le plus, où est allé l'argent, ce que les banques ont pris et ce qu'il est resté. Elle est créée sur votre appareil, à partir de vos propres enregistrements ou de vos relevés bancaires.",
+  "free": "Regarder le Recap d'exemple est gratuit. Votre propre année fait partie de Premium, qui commence par une semaine gratuite.",
+  "film": "Spendry Recap : une année d'exemple en 40 secondes",
+  "shows_title": "Ce que montre votre Recap",
+  "shows_lead": "Chaque page est dessinée à partir de vos propres chiffres, et chaque forme représente un nombre. Ces pages viennent de l'année d'exemple.",
+  "shows": [
+   {
+    "shot": "intro",
+    "h": "L'année, mois par mois",
+    "p": "Il s'ouvre sur l'année en anneau de douze perles, une par mois, chacune aussi longue que la part de vos dépenses de ce mois."
+   },
+   {
+    "shot": "total",
+    "h": "Vos dépenses totales",
+    "p": "Toute l'année en un chiffre, avec le nombre d'opérations et vos moyennes mensuelle et quotidienne."
+   },
+   {
+    "shot": "months",
+    "h": "Votre mois le plus dépensier",
+    "p": "Les douze mois côte à côte, celui où vous avez le plus dépensé mis en avant."
+   },
+   {
+    "shot": "categories",
+    "h": "Où est allé l'argent",
+    "p": "Vos principales catégories en disques à la taille de leur part de l'année, avec le montant de chacune."
+   },
+   {
+    "shot": "bank",
+    "h": "Ce que les banques ont pris",
+    "p": "Les intérêts et les frais payés dans l'année, et le nombre de jours de dépenses qu'ils représentent."
+   },
+   {
+    "shot": "weekdays",
+    "h": "Votre jour de la semaine",
+    "p": "Le jour où vous dépensez le plus, les jours sans dépense et chaque jour de l'année sous forme de point."
+   },
+   {
+    "shot": "net",
+    "h": "Ce qu'il est resté",
+    "p": "Vos revenus à côté de vos dépenses, et ce qu'il est resté à la fin de l'année."
+   },
+   {
+    "shot": "summary",
+    "h": "L'année sur une page",
+    "p": "Il se termine par les chiffres de l'année réunis, prêts à être enregistrés ou partagés."
+   }
+  ],
+  "points": [
+   {
+    "h": "Créé sur votre appareil, à partir de vos enregistrements",
+    "p": "Recap est préparé sur votre iPhone ou votre iPad. Rien n'est envoyé pour le créer, il n'y a aucun compte à ouvrir et Spendry ne demande jamais vos identifiants bancaires."
+   },
+   {
+    "h": "Une année entière à partir de vos relevés bancaires",
+    "p": "Inutile d'avoir noté chaque achat. Téléchargez les relevés de l'année auprès de votre banque en PDF, Excel ou CSV et ajoutez-les. Spendry les lit sur votre appareil et votre Recap est prêt quelques minutes plus tard."
+   },
+   {
+    "h": "Enregistrez-le en vidéo, partagez ce que vous voulez",
+    "p": "Enregistrez votre Recap en vidéo verticale à 60 images par seconde ou partagez-le depuis l'app. Avant cela, vous pouvez masquer les montants, retirer les pages que vous préférez garder pour vous et choisir les couleurs."
+   },
+   {
+    "h": "D'autres pages si votre année les contient",
+    "p": "Les lieux où vous avez le plus dépensé, votre plus gros achat, la part payée par carte et vos abonnements ont chacun leur page quand vos enregistrements les contiennent."
+   }
+  ],
+  "steps_title": "Comment obtenir votre Recap",
+  "steps": [
+   "Mettez Spendry à jour vers la version 4.2 ou ultérieure.",
+   "Ouvrez Accueil et touchez la carte Spendry Recap. Elle s'y trouve en décembre et en janvier ; le reste de l'année, Recap est dans Paramètres.",
+   "Si l'année compte trop peu d'enregistrements, touchez Ajouter un relevé et choisissez les relevés bancaires de l'année. En attendant, vous pouvez regarder l'exemple.",
+   "Regardez votre Recap, choisissez ses couleurs, puis enregistrez-le en vidéo ou partagez-le."
+  ],
+  "facts_title": "Bon à savoir",
+  "facts": [
+   "Sur iPhone et iPad, avec Spendry 4.2 ou version ultérieure.",
+   "Le Recap d'exemple est gratuit. Regarder et enregistrer votre propre année fait partie de Premium.",
+   "Il faut au moins cinq dépenses enregistrées dans l'année.",
+   "En décembre, il raconte l'année qui se termine ; de janvier à novembre, l'année écoulée.",
+   "Disponible en 44 langues, dans votre propre devise."
+  ],
+  "guides": [
+   "download-bank-statement",
+   "bank-statement-to-monthly-budget"
+  ],
+  "faq": [
+   {
+    "q": "Qu'est-ce que Spendry Recap ?",
+    "a": "Une vidéo personnelle de votre année de dépenses : le total, le mois et les catégories les plus importants, votre jour de la semaine, les intérêts et frais bancaires et ce qu'il est resté. Spendry la crée sur votre appareil à partir de vos propres enregistrements."
+   },
+   {
+    "q": "Spendry Recap est-il gratuit ?",
+    "a": "Regarder le Recap d'exemple est gratuit. Regarder et enregistrer votre propre année fait partie de Spendry Premium, qui commence par une semaine gratuite."
+   },
+   {
+    "q": "Je n'ai pas suivi mes dépenses toute l'année. Puis-je quand même avoir un Recap ?",
+    "a": "Oui. Téléchargez les relevés de l'année auprès de votre banque en PDF, Excel ou CSV et ajoutez-les dans Spendry. Ils sont lus sur votre appareil et votre Recap est créé à partir d'eux."
+   },
+   {
+    "q": "Mes données sont-elles envoyées pour créer la vidéo ?",
+    "a": "Non. La vidéo est créée sur votre appareil et rien n'est envoyé nulle part. Spendry n'a pas de compte utilisateur et ne demande jamais vos identifiants bancaires."
+   },
+   {
+    "q": "Puis-je partager mon Recap sans afficher les montants ?",
+    "a": "Oui. Activez Masquer les montants avant d'enregistrer ou de partager. La vidéo garde ses formes et ses noms et laisse les chiffres de côté."
+   },
+   {
+    "q": "Quand puis-je le regarder ?",
+    "a": "La carte Recap est sur Accueil en décembre et en janvier. Recap se trouve aussi toute l'année dans Paramètres, où de janvier à novembre il raconte l'année écoulée."
+   },
+   {
+    "q": "Spendry Recap, est-ce un Spotify Wrapped de mes dépenses ?",
+    "a": "L'idée est la même : un regard en arrière sur votre année. Ici, il s'agit d'argent : combien vous avez dépensé, où et quand. Contrairement à la plupart des bilans de fin d'année, il est créé sur votre propre appareil, à partir d'enregistrements que vous êtes seul à détenir."
+   }
+  ],
+  "cta": "Téléchargez Spendry et regardez votre année.",
+  "home": {
+   "h": "Spendry Recap 2026",
+   "p": "Votre année de dépenses en une vidéo : le total, le mois et les catégories les plus importants, ce que les banques ont pris et ce qu'il est resté. Créée sur votre appareil, prête à enregistrer et à partager.",
+   "link": "Voir ce que montre Recap"
+  }
  }
 }

@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Tells Bing, Yandex, Naver and Seznam (IndexNow) that every page in the sitemaps changed.
+"""Tells Bing, Yandex, Naver and Seznam (IndexNow) that every page in the sitemaps changed, or only the pages named.
 
-    python3 site/indexnow.py
+    python3 site/indexnow.py                                     every page
+    python3 site/indexnow.py https://spendryapp.com/a/ ...       those pages
 
 The key is the name of the <key>.txt file at the site root (public by design: it only proves the site is ours)."""
 import glob
 import json
 import os
 import re
+import sys
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,7 +20,7 @@ def locs(name):
 
 
 # sitemap.xml is an index of one sitemap per language
-urls = [u for f in locs("sitemap.xml") for u in locs(f.replace("https://spendryapp.com/", ""))]
+urls = sys.argv[1:] or [u for f in locs("sitemap.xml") for u in locs(f.replace("https://spendryapp.com/", ""))]
 for i in range(0, len(urls), 10000):   # at most 10,000 addresses per request
     body = {"host": "spendryapp.com", "key": key, "keyLocation": f"https://spendryapp.com/{key}.txt", "urlList": urls[i:i + 10000]}
     req = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(body).encode(),

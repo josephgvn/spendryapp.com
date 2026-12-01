@@ -715,6 +715,7 @@ RECAP_PAGES = ("intro", "total", "months", "categories", "bank", "weekdays", "ne
 RECAP_COVER = 18.5
 # When each language's film went up (the VideoObject's uploadDate, a time with its zone).
 RECAP_UPLOADED = dict.fromkeys("en tr".split(), "2026-12-02T00:30:00+03:00")
+RECAP_UPLOADED.update(dict.fromkeys("es es-MX de fr pt-BR it".split(), "2026-12-02T01:00:00+03:00"))
 
 
 def recap_ready(lang, c):

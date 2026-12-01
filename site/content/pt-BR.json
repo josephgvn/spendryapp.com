@@ -3479,5 +3479,133 @@
    ],
    "cta": "Baixe o Spendry e o Spendry Notes juntos em um toque."
   }
+ },
+ "recap": {
+  "slug": "spendry-recap",
+  "nav": "Spendry Recap",
+  "title": "Spendry Recap: seu ano de gastos em um só vídeo",
+  "description": "A retrospectiva dos seus gastos em um vídeo pessoal: total, mês mais caro, categorias, custos do banco e o que sobrou. Feito no seu iPhone, sem enviar nada.",
+  "og_alt": "Três páginas do Spendry Recap: a principal categoria, o ano de 2026 e o mês de maior gasto",
+  "h1": "Seu ano de gastos, em um só vídeo",
+  "lead": "O Spendry Recap transforma os registros do ano em um vídeo pessoal: quanto você gastou, o mês e o dia em que mais gastou, para onde o dinheiro foi, quanto ficou com os bancos e o que sobrou. Ele é feito no seu aparelho, com seus próprios registros ou seus extratos bancários.",
+  "free": "Assistir ao Recap de exemplo é grátis. Seu próprio ano faz parte do Premium, que começa com uma semana grátis.",
+  "film": "Spendry Recap: um ano de exemplo em 40 segundos",
+  "shows_title": "O que seu Recap mostra",
+  "shows_lead": "Cada página é desenhada com seus próprios números, e cada forma representa um valor. Estas páginas são do ano de exemplo.",
+  "shows": [
+   {
+    "shot": "intro",
+    "h": "O ano, mês a mês",
+    "p": "Começa com o ano como um anel de doze contas, uma para cada mês, do tamanho da parte dos seus gastos naquele mês."
+   },
+   {
+    "shot": "total",
+    "h": "Seu gasto total",
+    "p": "O ano inteiro em um número, com a quantidade de lançamentos e suas médias mensal e diária."
+   },
+   {
+    "shot": "months",
+    "h": "O mês em que você mais gastou",
+    "p": "Os doze meses lado a lado, com o de maior gasto em destaque."
+   },
+   {
+    "shot": "categories",
+    "h": "Para onde o dinheiro foi",
+    "p": "Suas principais categorias em círculos do tamanho da parte de cada uma no ano, com o valor de cada."
+   },
+   {
+    "shot": "bank",
+    "h": "O que ficou com os bancos",
+    "p": "Os juros e as tarifas que você pagou no ano, e a quantos dias de gasto isso equivale."
+   },
+   {
+    "shot": "weekdays",
+    "h": "Seu dia da semana",
+    "p": "O dia em que você mais gasta, os dias sem nenhum gasto e cada dia do ano como um ponto."
+   },
+   {
+    "shot": "net",
+    "h": "O que sobrou",
+    "p": "Sua renda ao lado dos seus gastos, e o que sobrou no fim do ano."
+   },
+   {
+    "shot": "summary",
+    "h": "O ano em uma página",
+    "p": "Termina com os números do ano reunidos, prontos para salvar ou compartilhar."
+   }
+  ],
+  "points": [
+   {
+    "h": "Feito no seu aparelho, com seus registros",
+    "p": "O Recap é montado no seu iPhone ou iPad. Nada é enviado para criá-lo, não é preciso abrir conta e o Spendry nunca pede a senha do seu banco."
+   },
+   {
+    "h": "Um ano inteiro a partir dos seus extratos",
+    "p": "Você não precisa ter anotado cada compra. Baixe os extratos do ano no seu banco em PDF, Excel ou CSV e adicione. O Spendry lê tudo no seu aparelho e seu Recap fica pronto em poucos minutos."
+   },
+   {
+    "h": "Salve como vídeo e compartilhe o que quiser",
+    "p": "Salve seu Recap como vídeo vertical a 60 quadros por segundo ou compartilhe direto do app. Antes, você pode ocultar os valores, tirar as páginas que prefere guardar para você e escolher as cores."
+   },
+   {
+    "h": "Mais páginas quando seu ano tem",
+    "p": "Os lugares onde você mais gastou, sua maior compra, a parte paga no cartão e suas assinaturas ganham uma página cada quando estão nos seus registros."
+   }
+  ],
+  "steps_title": "Como ter seu Recap",
+  "steps": [
+   "Atualize o Spendry para a versão 4.2 ou posterior.",
+   "Abra Início e toque no cartão Spendry Recap. Ele fica ali em dezembro e janeiro; no resto do ano, o Recap está em Configurações.",
+   "Se o ano tiver poucos registros, toque em Adicionar Extrato e escolha os extratos bancários do ano. Enquanto isso, você pode assistir ao exemplo.",
+   "Assista ao seu Recap, escolha as cores e salve como vídeo ou compartilhe."
+  ],
+  "facts_title": "Bom saber",
+  "facts": [
+   "No iPhone e no iPad, com o Spendry 4.2 ou posterior.",
+   "O Recap de exemplo é grátis. Assistir e salvar seu próprio ano faz parte do Premium.",
+   "São necessários pelo menos cinco gastos registrados no ano.",
+   "Em dezembro ele conta o ano que está terminando; de janeiro a novembro, o ano que terminou.",
+   "Disponível em 44 idiomas, com a sua moeda."
+  ],
+  "guides": [
+   "download-bank-statement",
+   "bank-statement-to-monthly-budget"
+  ],
+  "faq": [
+   {
+    "q": "O que é o Spendry Recap?",
+    "a": "Um vídeo pessoal do seu ano de gastos: o total, o mês e as categorias principais, seu dia da semana, os juros e tarifas dos bancos e o que sobrou. O Spendry cria o vídeo no seu aparelho com seus próprios registros."
+   },
+   {
+    "q": "O Spendry Recap é grátis?",
+    "a": "Assistir ao Recap de exemplo é grátis. Assistir e salvar seu próprio ano faz parte do Spendry Premium, que começa com uma semana grátis."
+   },
+   {
+    "q": "Não anotei meus gastos o ano todo. Ainda posso ter um Recap?",
+    "a": "Sim. Baixe os extratos do ano no seu banco em PDF, Excel ou CSV e adicione no Spendry. Eles são lidos no seu aparelho e seu Recap é feito a partir deles."
+   },
+   {
+    "q": "Meus dados são enviados para criar o vídeo?",
+    "a": "Não. O vídeo é criado no seu aparelho e nada é enviado a lugar nenhum. O Spendry não tem conta de usuário e nunca pede a senha do seu banco."
+   },
+   {
+    "q": "Posso compartilhar meu Recap sem mostrar valores?",
+    "a": "Sim. Ative Ocultar valores antes de salvar ou compartilhar. O vídeo mantém as formas e os nomes e deixa os números de fora."
+   },
+   {
+    "q": "Quando posso assistir?",
+    "a": "O cartão do Recap fica em Início em dezembro e janeiro. O Recap também está o ano todo em Configurações, onde de janeiro a novembro ele conta o ano que terminou."
+   },
+   {
+    "q": "O Spendry Recap é como um Spotify Wrapped dos meus gastos?",
+    "a": "A ideia é a mesma: olhar para trás, para o seu ano. Aqui o assunto é dinheiro: quanto você gastou, onde e quando. Diferente da maioria das retrospectivas, ele é feito no seu próprio aparelho, com registros que só você tem."
+   }
+  ],
+  "cta": "Baixe o Spendry e assista ao seu ano.",
+  "home": {
+   "h": "Spendry Recap 2026",
+   "p": "Seu ano de gastos em um só vídeo: o total, o mês e as categorias principais, o que ficou com os bancos e o que sobrou. Feito no seu aparelho, pronto para salvar e compartilhar.",
+   "link": "Veja o que o Recap mostra"
+  }
  }
 }
