@@ -1383,6 +1383,147 @@
      "a": "Yes. From January to November, Spendry Recap covers the year that has just ended, so that year's statements are the ones to add."
     }
    ]
+  },
+  {
+   "key": "no-spend-january",
+   "slug": "no-spend-january",
+   "screen": "04",
+   "recap_shot": "weekdays",
+   "tool": "budget",
+   "published": "2026-12-03",
+   "title": "No-Spend January: Rules, a Plan and How to Track It",
+   "description": "How a no-spend January works: what counts as essential, how to plan the month, what to do on hard days and how to see your no-spend days at the end.",
+   "h1": "No-spend January: how to do it and keep track",
+   "intro": [
+    "A no-spend month means buying only what you need to live for 31 days: rent, bills, groceries, getting to work. Everything else waits until February.",
+    "It works best in January. The holidays are over, the year's numbers are fresh, and a month of small wins sets the tone for the rest of the year."
+   ],
+   "sections": [
+    {
+     "h": "What counts as essential",
+     "p": [
+      "Decide before January 1 and write it down. A list made in advance stops the daily debate."
+     ],
+     "list": [
+      "Rent or mortgage, utilities, phone and internet",
+      "Groceries, but not takeaway or delivery",
+      "Transport to work and school",
+      "Medicine and anything children or pets need",
+      "Debt payments: they are not spending, they are progress"
+     ]
+    },
+    {
+     "h": "What waits until February",
+     "list": [
+      "Clothes, gadgets and things for the home",
+      "Takeaway, delivery, coffee to go and eating out",
+      "New subscriptions and in-app purchases",
+      "Anything you would buy only because it is on sale"
+     ]
+    },
+    {
+     "h": "Hard days",
+     "p": [
+      "Most no-spend months break on a Friday evening or a birthday. Plan both in advance: something free for the weekend, and a set amount for a gift if you need one."
+     ]
+    }
+   ],
+   "steps_title": "How to track it in Spendry",
+   "steps": [
+    "Before January, set a budget for your essentials so you know what the month should cost.",
+    "Record every purchase, even small ones. Days without a record are your no-spend days.",
+    "Turn on reminders for rent and bills, so the essentials go out on time.",
+    "Open Statistics once a week: everything outside the essentials should stay at zero.",
+    "At the end of the year, Spendry Recap counts your days with no spending."
+   ],
+   "example_title": "An example",
+   "example": "Say a usual month costs you $3,400, and $2,300 of it is rent, bills and groceries. A no-spend January keeps the $2,300 and leaves out most of the other $1,100. If the month ends at $2,500, the $900 difference can go straight to a debt or a savings goal.",
+   "tip": "Move the money you did not spend at the end of each week, not at the end of the month. Watching it grow in a savings goal keeps the month going.",
+   "faq": [
+    {
+     "q": "What is a no-spend January?",
+     "a": "A challenge to buy only essentials for the whole of January, usually rent, bills, groceries and transport, and to put everything else off until February."
+    },
+    {
+     "q": "Do bills and groceries count as spending?",
+     "a": "No. They are the essentials the month is built around. The challenge is about everything else."
+    },
+    {
+     "q": "What if I slip?",
+     "a": "Record it and carry on. One purchase does not undo the month, and your count of no-spend days keeps growing."
+    },
+    {
+     "q": "How many no-spend days should I aim for?",
+     "a": "There is no standard. Many people start with weekends or a few days a week and go further once it feels normal."
+    },
+    {
+     "q": "What should I do with the money I save?",
+     "a": "Give it a job before the month starts: an extra debt payment, an emergency fund or a savings goal."
+    }
+   ]
+  },
+  {
+   "key": "52-week-savings-challenge",
+   "slug": "52-week-savings-challenge",
+   "screen": "05",
+   "tool": "savings",
+   "published": "2026-12-03",
+   "title": "52-Week Savings Challenge: Chart, Total and Tracking",
+   "description": "The 52-week savings challenge saves $1,378 in a year by adding $1 more each week. The full chart, easier versions and how to track it week by week.",
+   "h1": "The 52-week savings challenge: chart and how to keep it going",
+   "intro": [
+    "Week one you save $1, week two $2, and so on until week 52. By the end of the year you have $1,378 without ever saving a large amount at once.",
+    "It is popular in January because it starts small. The hard part is the end of the year, when the weekly amount is highest and so is December spending, which is why many people use one of the versions below."
+   ],
+   "sections": [
+    {
+     "h": "The chart in four lines",
+     "list": [
+      "Weeks 1 to 13: $1 to $13, $91 in all",
+      "Weeks 14 to 26: $14 to $26, $260 in all",
+      "Weeks 27 to 39: $27 to $39, $429 in all",
+      "Weeks 40 to 52: $40 to $52, $598 in all"
+     ]
+    },
+    {
+     "h": "Easier versions",
+     "list": [
+      "Reverse: start at $52 and go down, so December is the easy part.",
+      "Steady: the same $26.50 every week, the same $1,378 in the end.",
+      "Double: $2 more each week, $2,756 in the year.",
+      "Your own step: multiply 1,378 by any amount. $5 steps make $6,890."
+     ]
+    }
+   ],
+   "steps_title": "How to track it in Spendry",
+   "steps": [
+    "Create a savings goal for $1,378, or for your own total.",
+    "Each week, add that week's amount to the goal as a contribution.",
+    "Or set up a regular contribution plan and let it run.",
+    "Check the goal's progress and the date Spendry estimates you will reach it.",
+    "Try other weekly amounts in the savings calculator."
+   ],
+   "example_title": "An example",
+   "example": "Say you start in the first week of January with the reverse version: $52 in week one, $51 in week two. By the end of March you have put away $598, more than 40% of the total, while the new year's resolve is still fresh.",
+   "tip": "Round the odd weeks to an amount you can repeat. A plan you keep beats a perfect chart you drop in May.",
+   "faq": [
+    {
+     "q": "How much does the 52-week challenge save?",
+     "a": "$1,378 with $1 steps. Multiply 1,378 by your step: $2 steps save $2,756, $5 steps $6,890."
+    },
+    {
+     "q": "Is it better to start high or low?",
+     "a": "Starting high, the reverse version, is easier for most people, because the big weeks fall in January instead of December."
+    },
+    {
+     "q": "Can I start later in the year?",
+     "a": "Yes. Week one is simply the week you start."
+    },
+    {
+     "q": "Where should the money go?",
+     "a": "Somewhere apart from your everyday card, ideally a savings account that pays interest."
+    }
+   ]
   }
  ],
  "guides_index": {

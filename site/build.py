@@ -495,7 +495,8 @@ TOPICS = [("topic_debt", ["debt-snowball-vs-avalanche", "pay-off-credit-card-deb
                           "track-installment-payments", "track-loans"]),
           ("topic_bills", ["statement-date-vs-due-date", "never-miss-a-bill", "track-subscriptions"]),
           ("topic_budget", ["make-a-monthly-budget", "bank-statement-to-monthly-budget", "download-bank-statement",
-                            "track-spending-without-bank-login", "how-much-did-i-spend-this-year", "year-end-money-review", "save-for-a-goal",
+                            "track-spending-without-bank-login", "how-much-did-i-spend-this-year", "year-end-money-review", "spending-wrapped",
+                            "no-spend-january", "52-week-savings-challenge", "save-for-a-goal",
                             "track-net-worth", "shared-budget-with-partner"]),
           ("topic_iphone", ["budget-widgets-iphone", "log-apple-pay-purchases-automatically"])]
 FEATURED = ["debt-snowball-vs-avalanche", "pay-off-credit-card-debt-faster", "never-miss-a-bill", "make-a-monthly-budget",

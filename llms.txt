@@ -118,6 +118,8 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 - [How much did I spend this year? Here is how to find out](https://spendryapp.com/guides/how-much-did-i-spend-this-year/): Add up a whole year of spending in a few minutes: download your bank statements, import them and read the total, the months and the categories.
 - [A year-end money review: seven numbers to check before January](https://spendryapp.com/guides/year-end-money-review/): A year-end review of your money in seven numbers: total spending, top months and categories, subscriptions, interest and fees, debt and what was left.
 - [Spending wrapped: how to make a year in review of your own money](https://spendryapp.com/guides/spending-wrapped/): A spending wrapped is a year in review of your money: the total, the top months and categories, the fees. Here is how to make your own on your iPhone.
+- [No-spend January: how to do it and keep track](https://spendryapp.com/guides/no-spend-january/): How a no-spend January works: what counts as essential, how to plan the month, what to do on hard days and how to see your no-spend days at the end.
+- [The 52-week savings challenge: chart and how to keep it going](https://spendryapp.com/guides/52-week-savings-challenge/): The 52-week savings challenge saves $1,378 in a year by adding $1 more each week. The full chart, easier versions and how to track it week by week.
 
 ## Türkçe (Turkish)
 - [Borç kapatma hesaplama](https://spendryapp.com/tr/borc-kapatma-hesaplama/): Borç kapatma hesaplama: kar topu ve çığ yöntemini karşılaştır, borçsuz olacağın ayı ve ödeyeceğin toplam faizi gör. Kredi kartı, kredi ve KMH için ücretsiz.
@@ -201,6 +203,8 @@ Notes are also a free App Store bundle; one Spendry Premium subscription covers 
 - [Bu yıl ne kadar harcadım? İşte öğrenmenin yolu](https://spendryapp.com/tr/rehberler/bu-yil-ne-kadar-harcadim/): Bir yıllık harcamanı birkaç dakikada topla: banka ekstrelerini indir, Spendry'ye aktar; toplamı, ayları ve kategorileri oku.
 - [Yıl sonu para değerlendirmesi: ocaktan önce bakılacak yedi rakam](https://spendryapp.com/tr/rehberler/yil-sonu-para-degerlendirmesi/): Paranın yıl sonu değerlendirmesi yedi rakamda: toplam harcama, pahalı aylar ve kategoriler, abonelikler, faiz ve masraflar, borç ve elde kalan.
 - [Harcama wrapped: kendi paranın yıl özetini nasıl çıkarırsın](https://spendryapp.com/tr/rehberler/harcama-wrapped/): Harcama wrapped, paranın yıl özetidir: toplam, en pahalı aylar, kategoriler, faiz ve masraflar. Kendi özetini iPhone'unda nasıl çıkaracağını anlatıyoruz.
+- [Harcamasız ocak: nasıl yapılır, nasıl takip edilir](https://spendryapp.com/tr/rehberler/harcamasiz-ocak/): Harcamasız ocak nasıl yapılır: neyin zorunlu sayılacağı, ayın planı, zor günlerde ne yapılacağı ve ay sonunda harcamasız günlerin nasıl görüleceği.
+- [52 haftalık birikim: tablo ve sonuna kadar sürdürmenin yolu](https://spendryapp.com/tr/rehberler/52-haftalik-birikim/): 52 haftalık birikimde her hafta bir öncekinden biraz fazla ayırırsın. 50 TL'lik adımlarla yıl sonunda 68.900 TL birikir. Tablo, kolay sürümler ve takip.
 
 ## App
 - [Spendry on the App Store](https://apps.apple.com/app/apple-store/id6754893380?pt=128270734&ct=web-en-llms&mt=8)

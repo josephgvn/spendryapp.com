@@ -1095,6 +1095,147 @@
      "a": "Sí. Puedes editar cualquier gasto dentro de Spendry cuando quieras."
     }
    ]
+  },
+  {
+   "key": "no-spend-january",
+   "slug": "enero-sin-gastos",
+   "screen": "04",
+   "recap_shot": "weekdays",
+   "tool": "budget",
+   "published": "2026-12-03",
+   "title": "Enero sin gastos: reglas, un plan sencillo y cómo seguirlo",
+   "description": "Cómo funciona un enero sin gastos: qué cuenta como esencial, cómo planear el mes, qué hacer los días difíciles y cómo ver tus días sin gastos al final.",
+   "h1": "Enero sin gastos: cómo hacerlo y llevar la cuenta",
+   "intro": [
+    "Un mes sin gastos significa comprar solo lo necesario para vivir durante 31 días: renta, servicios, súper, ir al trabajo. Todo lo demás espera a febrero.",
+    "Funciona mejor en enero. Las fiestas ya pasaron, los números del año están frescos y un mes de pequeñas victorias marca el tono del resto del año."
+   ],
+   "sections": [
+    {
+     "h": "Qué cuenta como esencial",
+     "p": [
+      "Decídelo antes del 1 de enero y escríbelo. Una lista hecha de antemano evita el debate de cada día."
+     ],
+     "list": [
+      "Renta o hipoteca, servicios, teléfono e internet",
+      "Súper, pero no comida a domicilio ni para llevar",
+      "Transporte al trabajo y a la escuela",
+      "Medicinas y lo que necesiten los niños o las mascotas",
+      "Pagos de deudas: no son gasto, son avance"
+     ]
+    },
+    {
+     "h": "Lo que espera a febrero",
+     "list": [
+      "Ropa, aparatos y cosas para la casa",
+      "Comida a domicilio, café para llevar y comer fuera",
+      "Suscripciones nuevas y compras dentro de apps",
+      "Todo lo que comprarías solo porque está en oferta"
+     ]
+    },
+    {
+     "h": "Días difíciles",
+     "p": [
+      "La mayoría de los meses sin gastos se rompen un viernes por la noche o en un cumpleaños. Planea ambos: algo gratis para el fin de semana y una cantidad fija para un regalo si hace falta."
+     ]
+    }
+   ],
+   "steps_title": "Cómo llevarlo en Spendry",
+   "steps": [
+    "Antes de enero, crea un presupuesto para lo esencial y sabrás cuánto debería costar el mes.",
+    "Registra cada compra, aunque sea pequeña. Los días sin registros son tus días sin gastos.",
+    "Activa los recordatorios de renta y servicios para que lo esencial se pague a tiempo.",
+    "Abre Estadísticas una vez por semana: todo lo que no es esencial debería quedarse en cero.",
+    "Al final del año, Spendry Recap cuenta tus días sin gastos."
+   ],
+   "example_title": "Un ejemplo",
+   "example": "Supón que un mes normal te cuesta $25,000, y $17,000 son renta, servicios y súper. Un enero sin gastos mantiene $17,000 y deja fuera casi todo lo demás ($8,000). Si el mes termina en $19,000, los $6,000 de diferencia pueden ir directo a una deuda o a una meta de ahorro.",
+   "tip": "Aparta el dinero que no gastaste al final de cada semana, no al final del mes. Verlo crecer en una meta de ahorro ayuda a seguir.",
+   "faq": [
+    {
+     "q": "¿Qué es un enero sin gastos?",
+     "a": "Un reto para comprar solo lo esencial durante todo enero, normalmente renta, servicios, súper y transporte, y dejar todo lo demás para febrero."
+    },
+    {
+     "q": "¿Los servicios y el súper cuentan como gasto?",
+     "a": "No. Son lo esencial alrededor de lo que se arma el mes. El reto trata de todo lo demás."
+    },
+    {
+     "q": "¿Y si un día fallo?",
+     "a": "Regístralo y sigue. Una compra no arruina el mes y tu cuenta de días sin gastos sigue creciendo."
+    },
+    {
+     "q": "¿Cuántos días sin gastos debería buscar?",
+     "a": "No hay una regla. Mucha gente empieza con los fines de semana o unos días por semana y va subiendo cuando se acostumbra."
+    },
+    {
+     "q": "¿Qué hago con el dinero que ahorro?",
+     "a": "Dale un destino antes de que empiece el mes: un pago extra de una deuda, un fondo de emergencia o una meta de ahorro."
+    }
+   ]
+  },
+  {
+   "key": "52-week-savings-challenge",
+   "slug": "reto-de-ahorro-52-semanas",
+   "screen": "05",
+   "tool": "savings",
+   "published": "2026-12-03",
+   "title": "Reto de ahorro de 52 semanas: tabla, total y cómo seguirlo",
+   "description": "El reto de 52 semanas ahorra $13,780 en un año sumando $10 más cada semana. La tabla completa, versiones más fáciles y cómo seguirlo semana a semana.",
+   "h1": "Reto de ahorro de 52 semanas: la tabla y cómo no abandonarlo",
+   "intro": [
+    "La primera semana ahorras $10, la segunda $20, la tercera $30, y así hasta la semana 52. Al final del año tienes $13,780 sin haber apartado nunca una cantidad grande de golpe.",
+    "Es popular en enero porque empieza poco a poco. Lo difícil es el final del año, cuando la cantidad semanal es la más alta y los gastos de diciembre también, por eso mucha gente elige una de las versiones de abajo."
+   ],
+   "sections": [
+    {
+     "h": "La tabla en cuatro líneas",
+     "list": [
+      "Semanas 1 a 13: de $10 a $130, $910 en total",
+      "Semanas 14 a 26: de $140 a $260, $2,600 en total",
+      "Semanas 27 a 39: de $270 a $390, $4,290 en total",
+      "Semanas 40 a 52: de $400 a $520, $5,980 en total"
+     ]
+    },
+    {
+     "h": "Versiones más fáciles",
+     "list": [
+      "Al revés: empieza por lo más alto y baja, así diciembre es la parte fácil.",
+      "Fija: la misma cantidad cada semana, $265, y el mismo total de $13,780 al final.",
+      "Doble: $20 más cada semana, $27,560 en el año.",
+      "Tu propio paso: multiplica 1378 por cualquier cantidad. Pasos de $50 dan $68,900."
+     ]
+    }
+   ],
+   "steps_title": "Cómo llevarlo en Spendry",
+   "steps": [
+    "Crea una meta de ahorro de $13,780, o de tu propio total.",
+    "Cada semana, añade la cantidad de esa semana a la meta como aportación.",
+    "O crea un plan de aportaciones periódicas y deja que avance solo.",
+    "Mira el progreso de la meta y la fecha en la que Spendry calcula que la alcanzarás.",
+    "Prueba otras cantidades semanales en la calculadora de ahorro."
+   ],
+   "example_title": "Un ejemplo",
+   "example": "Supón que empiezas la primera semana de enero con la versión al revés: $520 la primera semana, $510 la segunda. A finales de marzo ya has apartado $5,980, más del 40% del total, mientras el propósito de año nuevo sigue fresco.",
+   "tip": "Redondea las semanas con cantidades raras a una cantidad que puedas repetir. Un plan que mantienes vale más que una tabla perfecta que abandonas en mayo.",
+   "faq": [
+    {
+     "q": "¿Cuánto se ahorra con el reto de 52 semanas?",
+     "a": "1378 veces tu paso. Con pasos de $10 son $13,780, y con pasos de $50 son $68,900."
+    },
+    {
+     "q": "¿Es mejor empezar alto o bajo?",
+     "a": "Para la mayoría es más fácil empezar alto, la versión al revés, porque las semanas grandes caen en enero y no en diciembre."
+    },
+    {
+     "q": "¿Puedo empezar a mitad de año?",
+     "a": "Sí. La semana uno es simplemente la semana en que empiezas."
+    },
+    {
+     "q": "¿Dónde debería guardar el dinero?",
+     "a": "Separado de la tarjeta de todos los días, idealmente en una cuenta de ahorro que pague intereses."
+    }
+   ]
   }
  ],
  "guides_index": {

@@ -1689,6 +1689,147 @@
      "a": "Evet. Ocaktan kasıma kadar Spendry Recap biten yılı gösterir, yani o yılın ekstrelerini eklemen yeterli."
     }
    ]
+  },
+  {
+   "key": "no-spend-january",
+   "slug": "harcamasiz-ocak",
+   "screen": "04",
+   "recap_shot": "weekdays",
+   "tool": "budget",
+   "published": "2026-12-03",
+   "title": "Harcamasız Ocak: Kurallar, Basit Bir Plan ve Takibi",
+   "description": "Harcamasız ocak nasıl yapılır: neyin zorunlu sayılacağı, ayın planı, zor günlerde ne yapılacağı ve ay sonunda harcamasız günlerin nasıl görüleceği.",
+   "h1": "Harcamasız ocak: nasıl yapılır, nasıl takip edilir",
+   "intro": [
+    "Harcamasız ay, 31 gün boyunca yalnızca yaşamak için gerekeni almak demek: kira, faturalar, market, işe gidiş. Gerisi şubatı bekler.",
+    "En iyi ocakta işler. Yılbaşı harcamaları geride kalmış, yılın rakamları tazedir ve küçük başarılarla geçen bir ay yılın geri kalanının havasını belirler."
+   ],
+   "sections": [
+    {
+     "h": "Neler zorunlu sayılır",
+     "p": [
+      "1 Ocak'tan önce karar ver ve yaz. Önceden yapılmış bir liste her gün aynı tartışmayı önler."
+     ],
+     "list": [
+      "Kira ya da konut kredisi, faturalar, telefon ve internet",
+      "Market alışverişi, ama paket servis ve dışarıda yemek değil",
+      "İşe ve okula ulaşım",
+      "İlaç, çocuklar ve evcil hayvanlar için gerekenler",
+      "Borç ödemeleri: bunlar harcama değil, ilerleme"
+     ]
+    },
+    {
+     "h": "Şubatı bekleyenler",
+     "list": [
+      "Kıyafet, elektronik ve ev eşyası",
+      "Paket servis, dışarıda kahve ve yemek",
+      "Yeni abonelikler ve uygulama içi satın almalar",
+      "Yalnızca indirimde olduğu için alınacak her şey"
+     ]
+    },
+    {
+     "h": "Zor günler",
+     "p": [
+      "Harcamasız ayların çoğu bir cuma akşamı ya da bir doğum gününde bozulur. İkisini de önceden planla: hafta sonu için parasız bir plan, gerekirse bir hediye için belirlenmiş bir tutar."
+     ]
+    }
+   ],
+   "steps_title": "Spendry'de nasıl takip edilir",
+   "steps": [
+    "Ocaktan önce zorunlu harcamalar için bir bütçe kur, ayın ne tutması gerektiğini bil.",
+    "Küçük de olsa her harcamayı kaydet. Kayıt olmayan günler harcamasız günlerindir.",
+    "Kira ve faturalar için hatırlatıcıları aç, zorunlular zamanında ödensin.",
+    "Haftada bir İstatistikler'i aç: zorunluların dışındaki her şey sıfırda kalmalı.",
+    "Yılın sonunda Spendry Recap harcamasız günlerini sayar."
+   ],
+   "example_title": "Bir örnek",
+   "example": "Diyelim olağan bir ay 60.000 TL tutuyor ve bunun 40.000 TL'si kira, fatura ve market. Harcamasız ocakta 40.000 TL kalır, geri kalan 20.000 TL'nin çoğu harcanmaz. Ay 45.000 TL'de kapanırsa aradaki 15.000 TL doğrudan bir borca ya da bir birikim hedefine gidebilir.",
+   "tip": "Harcamadığın parayı ay sonunda değil, her hafta sonunda kenara koy. Bir birikim hedefinde büyüdüğünü görmek ayı sürdürmeyi kolaylaştırır.",
+   "faq": [
+    {
+     "q": "Harcamasız ocak nedir?",
+     "a": "Ocak boyunca yalnızca zorunlu harcamaları yapma, genellikle kira, fatura, market ve ulaşım dışındaki her şeyi şubata erteleme denemesidir."
+    },
+    {
+     "q": "Faturalar ve market harcama sayılır mı?",
+     "a": "Hayır. Ay zaten onların etrafında kurulur. Deneme geri kalan her şeyle ilgilidir."
+    },
+    {
+     "q": "Bir gün dayanamazsam ne olur?",
+     "a": "Kaydet ve devam et. Tek bir alışveriş ayı bozmaz, harcamasız gün sayın büyümeye devam eder."
+    },
+    {
+     "q": "Kaç harcamasız gün hedeflemeliyim?",
+     "a": "Bir standardı yok. Çoğu kişi hafta sonlarıyla ya da haftada birkaç günle başlar, alıştıkça artırır."
+    },
+    {
+     "q": "Biriken parayı ne yapmalıyım?",
+     "a": "Ay başlamadan ona bir görev ver: fazladan bir borç ödemesi, bir acil durum fonu ya da bir birikim hedefi."
+    }
+   ]
+  },
+  {
+   "key": "52-week-savings-challenge",
+   "slug": "52-haftalik-birikim",
+   "screen": "05",
+   "tool": "savings",
+   "published": "2026-12-03",
+   "title": "52 Haftalık Birikim: Tablo, Toplam ve Takip",
+   "description": "52 haftalık birikimde her hafta bir öncekinden biraz fazla ayırırsın. 50 TL'lik adımlarla yıl sonunda 68.900 TL birikir. Tablo, kolay sürümler ve takip.",
+   "h1": "52 haftalık birikim: tablo ve sonuna kadar sürdürmenin yolu",
+   "intro": [
+    "İlk hafta 50 TL, ikinci hafta 100 TL, böyle 52. haftaya kadar. Yıl sonunda hiç büyük bir tutar ayırmadan 68.900 TL biriktirmiş olursun.",
+    "Küçük başladığı için en çok ocakta başlanır. Zor kısmı yılın sonu: haftalık tutarın da aralık harcamalarının da en yüksek olduğu dönem. Bu yüzden çoğu kişi aşağıdaki sürümlerden birini seçer."
+   ],
+   "sections": [
+    {
+     "h": "Dört satırda tablo (50 TL'lik adımlarla)",
+     "list": [
+      "1-13. haftalar: 50 TL'den 650 TL'ye, toplam 4.550 TL",
+      "14-26. haftalar: 700 TL'den 1.300 TL'ye, toplam 13.000 TL",
+      "27-39. haftalar: 1.350 TL'den 1.950 TL'ye, toplam 21.450 TL",
+      "40-52. haftalar: 2.000 TL'den 2.600 TL'ye, toplam 29.900 TL"
+     ]
+    },
+    {
+     "h": "Daha kolay sürümler",
+     "list": [
+      "Tersten: 2.600 TL ile başla ve azalt, aralık en kolay kısım olsun.",
+      "Sabit: her hafta aynı 1.325 TL, sonunda yine 68.900 TL.",
+      "Küçük adım: 10 TL'lik adımlarla 13.780 TL.",
+      "Kendi adımın: 1.378'i seçtiğin tutarla çarp. 100 TL'lik adımlar 137.800 TL eder."
+     ]
+    }
+   ],
+   "steps_title": "Spendry'de nasıl takip edilir",
+   "steps": [
+    "68.900 TL'lik ya da kendi toplamın kadar bir birikim hedefi oluştur.",
+    "Her hafta o haftanın tutarını hedefe katkı olarak ekle.",
+    "İstersen düzenli bir katkı planı kur, kendiliğinden işlesin.",
+    "Hedefin ilerlemesine ve Spendry'nin tahmin ettiği bitiş tarihine bak.",
+    "Başka haftalık tutarları birikim hesaplayıcısında dene."
+   ],
+   "example_title": "Bir örnek",
+   "example": "Diyelim ocağın ilk haftasında tersten başladın: ilk hafta 2.600 TL, ikinci hafta 2.550 TL. Mart sonunda 29.900 TL kenara konmuş olur, toplamın %40'ından fazlası, üstelik yeni yıl kararlılığı henüz tazeyken.",
+   "tip": "Tuhaf tutarlı haftaları tekrarlayabileceğin bir tutara yuvarla. Sürdürdüğün bir plan, mayısta bıraktığın kusursuz bir tablodan iyidir.",
+   "faq": [
+    {
+     "q": "52 haftalık birikimle ne kadar birikir?",
+     "a": "Adımla 1.378'in çarpımı kadar: 10 TL'lik adımlar 13.780 TL, 50 TL'lik adımlar 68.900 TL, 100 TL'lik adımlar 137.800 TL."
+    },
+    {
+     "q": "Yüksekten mi başlamak iyi, düşükten mi?",
+     "a": "Çoğu kişi için yüksekten, yani tersten başlamak daha kolay: büyük haftalar aralık yerine ocağa denk gelir."
+    },
+    {
+     "q": "Yılın ortasında başlayabilir miyim?",
+     "a": "Evet. İlk hafta, başladığın haftadır."
+    },
+    {
+     "q": "Para nerede durmalı?",
+     "a": "Günlük kullandığın karttan ayrı bir yerde, mümkünse faiz getiren bir birikim hesabında."
+    }
+   ]
   }
  ],
  "guides_index": {
