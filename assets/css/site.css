@@ -857,6 +857,24 @@ tbody tr:nth-child(2n) { background: #fafbff; }
 .recap-film { position: relative; justify-self: center; width: min(62vw, 260px); aspect-ratio: 9 / 16; border-radius: 30px; overflow: hidden;
   background: #06141c; box-shadow: 0 30px 80px rgba(0, 0, 0, .45); }
 .recap-cover, .recap-v { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+/* The film with its sound, on its own page: the player's controls, and the list of its pages that jumps to each. */
+.recap-player video { background: #06141c; }
+.recap-watch .recap-film { width: min(78vw, 320px); }
+.recap-watch .recap-watch-cta { margin-top: 0; justify-content: center; text-align: center; }
+@media (min-width: 900px) {
+  /* The film beside the words, the way to the store under the words. On a phone the film comes before it. */
+  .recap-watch .guide-top.recap-top { grid-template-columns: minmax(0, 1fr) 360px; grid-template-areas: "copy film" "cta film"; row-gap: 26px; }
+  .recap-watch .guide-copy { grid-area: copy; align-self: end; padding-bottom: 0; }
+  .recap-watch .recap-film { grid-area: film; width: 360px; }
+  .recap-watch .recap-watch-cta { grid-area: cta; align-self: start; justify-content: flex-start; text-align: start; }
+}
+.recap-watch-link { margin-top: 18px; }
+.recap-watch-link .link-arrow { color: #7fe0c3; }
+.recap-moments { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 2px; }
+.recap-moments a { display: flex; align-items: baseline; gap: 14px; padding: 11px 0; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none;
+  font-weight: 600; }
+.recap-moments a span { flex: none; min-width: 3.2ch; font-variant-numeric: tabular-nums; color: var(--ink-2); font-weight: 500; }
+.recap-moments a:hover, .recap-moments a:focus-visible { color: var(--blue); }
 .recap-shows { background: var(--paper); padding: var(--pad) 0 0; }
 .recap-shows .sub { margin-top: 14px; }
 .recap-grid { list-style: none; margin: clamp(30px, 4vw, 52px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 14px; }

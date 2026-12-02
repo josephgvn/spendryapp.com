@@ -3384,5 +3384,133 @@
    ],
    "cta": "Dapatkan Spendry dan Spendry Notes sekaligus dalam sekali ketuk."
   }
+ },
+ "recap": {
+  "slug": "spendry-recap",
+  "nav": "Spendry Recap",
+  "title": "Spendry Recap: Pengeluaran Setahun Anda dalam Satu Video",
+  "description": "Rekap pengeluaran setahun dalam video pribadi: total, bulan paling boros, kategori, bunga dan biaya bank, serta sisa uang. Dibuat di iPhone Anda, tanpa diunggah.",
+  "og_alt": "Tiga halaman Spendry Recap: kategori terbesar, tahun 2026, dan bulan dengan pengeluaran terbanyak",
+  "h1": "Pengeluaran setahun Anda, dalam satu video",
+  "lead": "Spendry Recap mengubah catatan setahun Anda menjadi video pribadi. Video ini menunjukkan berapa yang Anda belanjakan, bulan dan hari apa pengeluaran Anda paling besar, ke mana uang Anda pergi, berapa bunga dan biaya yang Anda bayar ke bank, dan berapa yang tersisa. Video dibuat di perangkat Anda, dari catatan Anda sendiri atau dari laporan bank (mutasi rekening).",
+  "free": "Recap contoh dapat ditonton gratis. Tahun Anda sendiri termasuk dalam Premium, yang dimulai dengan uji coba gratis selama seminggu.",
+  "film": "Spendry Recap: contoh satu tahun dalam 40 detik",
+  "shows_title": "Apa yang ditampilkan Recap",
+  "shows_lead": "Setiap halaman digambar dari angka Anda sendiri, dan setiap bentuk mewakili satu angka. Halaman berikut berasal dari tahun contoh.",
+  "shows": [
+   {
+    "shot": "intro",
+    "h": "Tahun Anda, bulan demi bulan",
+    "p": "Pembukanya menampilkan setahun sebagai cincin berisi dua belas manik, satu untuk tiap bulan, yang panjangnya sesuai porsi pengeluaran bulan itu."
+   },
+   {
+    "shot": "total",
+    "h": "Total pengeluaran",
+    "p": "Setahun penuh dalam satu angka, lengkap dengan jumlah transaksi serta rata-rata per bulan dan per hari."
+   },
+   {
+    "shot": "months",
+    "h": "Bulan dengan pengeluaran terbanyak",
+    "p": "Dua belas bulan berdampingan, dengan bulan paling boros ditonjolkan."
+   },
+   {
+    "shot": "categories",
+    "h": "Ke mana uang Anda pergi",
+    "p": "Kategori teratas ditampilkan sebagai lingkaran yang ukurannya sesuai porsinya dalam setahun, beserta jumlah masing-masing."
+   },
+   {
+    "shot": "bank",
+    "h": "Yang Anda bayar ke bank",
+    "p": "Bunga dan biaya yang Anda bayar sepanjang tahun, dan setara dengan berapa hari pengeluaran."
+   },
+   {
+    "shot": "weekdays",
+    "h": "Hari-hari Anda dalam seminggu",
+    "p": "Hari saat Anda paling banyak berbelanja, jumlah hari tanpa pengeluaran, dan setiap hari dalam setahun sebagai titik."
+   },
+   {
+    "shot": "net",
+    "h": "Yang tersisa",
+    "p": "Pemasukan berdampingan dengan pengeluaran, dan jumlah yang tersisa di akhir tahun."
+   },
+   {
+    "shot": "summary",
+    "h": "Setahun dalam satu halaman",
+    "p": "Penutupnya merangkum angka-angka setahun dalam satu halaman, siap disimpan atau dibagikan."
+   }
+  ],
+  "points": [
+   {
+    "h": "Di perangkat Anda, dari catatan Anda sendiri",
+    "p": "Recap dibuat di iPhone atau iPad Anda. Tidak ada yang diunggah untuk membuatnya, tidak perlu membuat akun, dan Spendry tidak pernah meminta login bank Anda."
+   },
+   {
+    "h": "Setahun penuh dari laporan bank",
+    "p": "Anda tidak harus mencatat setiap pembelian. Unduh laporan bank setahun dari bank Anda dalam format PDF, Excel, atau CSV, lalu tambahkan. Spendry membacanya di perangkat Anda dan Recap siap dalam beberapa menit."
+   },
+   {
+    "h": "Simpan sebagai video, bagikan hanya yang Anda mau",
+    "p": "Simpan Recap sebagai video vertikal 60 frame per detik atau bagikan langsung dari aplikasi. Sebelum membagikan, Anda dapat menyembunyikan jumlah, membuang halaman yang tidak ingin ditampilkan, dan memilih warna."
+   },
+   {
+    "h": "Halaman tambahan jika ada di tahun Anda",
+    "p": "Tempat Anda paling sering membayar, pembelian terbesar, porsi pembayaran dengan kartu, dan langganan Anda mendapat halaman sendiri jika ada dalam catatan Anda."
+   }
+  ],
+  "steps_title": "Cara melihat Recap Anda",
+  "steps": [
+   "Perbarui Spendry ke versi 4.2 atau yang lebih baru.",
+   "Buka \"Beranda\" dan ketuk kartu Spendry Recap. Kartu ini muncul pada bulan Desember dan Januari. Di luar itu, Recap ada di \"Pengaturan\".",
+   "Jika catatan untuk tahun itu terlalu sedikit, ketuk \"Tambah Laporan Bank\" dan pilih laporan bank setahun. Sambil menunggu, Anda dapat menonton contohnya.",
+   "Tonton Recap Anda, pilih warna, lalu simpan sebagai video atau bagikan."
+  ],
+  "facts_title": "Yang perlu diketahui",
+  "facts": [
+   "Tersedia di iPhone dan iPad, di Spendry 4.2 atau yang lebih baru.",
+   "Recap contoh gratis. Menonton dan menyimpan tahun Anda sendiri termasuk dalam Premium.",
+   "Perlu setidaknya lima catatan pengeluaran dalam tahun tersebut.",
+   "Pada bulan Desember, Recap merangkum tahun yang akan berakhir. Dari Januari hingga November, Recap merangkum tahun yang baru saja lewat.",
+   "Tersedia dalam 44 bahasa dan dalam mata uang Anda sendiri."
+  ],
+  "guides": [
+   "download-bank-statement",
+   "bank-statement-to-monthly-budget"
+  ],
+  "faq": [
+   {
+    "q": "Apa itu Spendry Recap?",
+    "a": "Video pribadi tentang pengeluaran Anda selama setahun: total, bulan dan kategori terbesar, hari-hari Anda dalam seminggu, bunga dan biaya yang dibayar ke bank, serta yang tersisa. Spendry membuatnya di perangkat Anda dari catatan Anda sendiri."
+   },
+   {
+    "q": "Apakah Spendry Recap gratis?",
+    "a": "Recap contoh dapat ditonton gratis. Menonton dan menyimpan tahun Anda sendiri termasuk dalam Spendry Premium, yang dimulai dengan uji coba gratis selama seminggu."
+   },
+   {
+    "q": "Saya tidak mencatat pengeluaran sepanjang tahun. Apakah saya tetap bisa mendapatkan Recap?",
+    "a": "Bisa. Unduh laporan bank setahun dari bank Anda dalam format PDF, Excel, atau CSV, lalu tambahkan ke Spendry. Laporan dibaca di perangkat Anda dan Recap dibuat dari sana."
+   },
+   {
+    "q": "Apakah data saya diunggah untuk membuat video?",
+    "a": "Tidak. Video dibuat di perangkat Anda dan tidak dikirim ke mana pun. Spendry tidak memiliki akun pengguna dan tidak pernah meminta login bank Anda."
+   },
+   {
+    "q": "Bisakah saya membagikan Recap tanpa menampilkan jumlahnya?",
+    "a": "Bisa. Aktifkan \"Sembunyikan jumlah\" sebelum menyimpan atau membagikan. Video tetap menampilkan bentuk dan nama, tetapi tanpa angka."
+   },
+   {
+    "q": "Kapan saya bisa melihatnya?",
+    "a": "Kartu Recap ada di \"Beranda\" pada bulan Desember dan Januari. Recap dapat dibuka dari \"Pengaturan\" sepanjang tahun, dan dari Januari hingga November Recap merangkum tahun yang baru saja lewat."
+   },
+   {
+    "q": "Apakah Spendry Recap seperti Spotify Wrapped untuk pengeluaran?",
+    "a": "Idenya sama, yaitu melihat kembali tahun Anda. Bedanya, ini tentang uang Anda: berapa yang Anda belanjakan, di mana, dan kapan. Dan tidak seperti kebanyakan rekap akhir tahun, Recap dibuat di perangkat Anda sendiri dari catatan yang hanya Anda miliki."
+   }
+  ],
+  "cta": "Unduh Spendry dan lihat tahun Anda.",
+  "home": {
+   "h": "Spendry Recap 2026",
+   "p": "Pengeluaran setahun Anda dalam satu video: total, bulan dan kategori terbesar, yang Anda bayar ke bank, dan yang tersisa. Dibuat di perangkat Anda, siap disimpan dan dibagikan.",
+   "link": "Lihat apa yang ditampilkan Recap"
+  }
  }
 }

@@ -1300,6 +1300,89 @@
      "a": "Review what you have. Even six months show your categories and your regular costs."
     }
    ]
+  },
+  {
+   "key": "spending-wrapped",
+   "slug": "spending-wrapped",
+   "screen": "04",
+   "recap_shot": "categories",
+   "tool": "budget",
+   "published": "2026-12-02",
+   "title": "Spending Wrapped: Your Year of Spending as a Video",
+   "description": "A spending wrapped is a year in review of your money: the total, the top months and categories, the fees. Here is how to make your own on your iPhone.",
+   "h1": "Spending wrapped: how to make a year in review of your own money",
+   "intro": [
+    "Every December, apps hand the year back: the songs you played, the miles you ran. People now ask for the same thing about money, a spending wrapped that shows where a year of it went.",
+    "Some banks and cards make one for their own account. Yours can cover everything you paid with, and it can be made without handing your records to anyone."
+   ],
+   "sections": [
+    {
+     "h": "What a spending wrapped shows",
+     "p": [
+      "A good one answers the questions a monthly statement never does."
+     ],
+     "list": [
+      "The year's total, and the number of payments behind it.",
+      "The months that ran high, and the one that ran highest.",
+      "The categories that took the biggest share.",
+      "The places you paid most often, and the largest single purchase.",
+      "What borrowing cost you: the interest and fees paid to banks.",
+      "The weekday you spend most on, and the days you spent nothing.",
+      "What was left of the year's income."
+     ]
+    },
+    {
+     "h": "Why one bank's recap is not your whole year",
+     "p": [
+      "A recap made by one bank or one card sees only the payments made with it. Most people pay from two or three places: a current account, a card or two, sometimes cash. A wrapped that leaves some of them out puts the wrong month and the wrong category on top.",
+      "The whole year is in your statements. Put the statements of every account together and the picture is complete."
+     ]
+    },
+    {
+     "h": "Sharing it without sharing your numbers",
+     "p": [
+      "A year of spending is personal. Before you post it, decide what it shows."
+     ],
+     "list": [
+      "Hide the amounts. The shapes still show which month and which category led.",
+      "Leave out the pages you'd rather keep to yourself, such as income or what you paid to banks.",
+      "Check the names on screen. A page that lists shops says more about you than a page of categories."
+     ]
+    }
+   ],
+   "steps_title": "How to make yours in Spendry",
+   "steps": [
+    "Download the year's statements from each bank and card, as PDF, Excel or CSV files.",
+    "In Spendry, open Home, tap Add from a Statement and pick the files. They are read on your device.",
+    "Open Spendry Recap from its card on Home. Outside December and January you'll find it in Settings.",
+    "Watch it, pick the colours, turn on Hide amounts if you want to, and leave out any page.",
+    "Save it as a video or share it straight from the app."
+   ],
+   "example_title": "An example",
+   "example": "Say two accounts and one card come to $41,200 for the year. July leads at $5,100. Home takes 38% of the year and groceries 17%. The card's interest and the account fees add up to $450, as much as four days of spending. Saturday is the expensive day, and on 61 days nothing was spent at all.",
+   "tip": "Make it in the last days of December or the first days of January, once the year's last statement is out. Any earlier and it is missing its most expensive weeks.",
+   "faq": [
+    {
+     "q": "What is a spending wrapped?",
+     "a": "A year in review of your own spending, in the style of the yearly recaps that music and fitness apps make: the total, the top months, categories and places, shown as a short video or a set of pages."
+    },
+    {
+     "q": "Can one wrapped cover all my accounts?",
+     "a": "Yes, when it is made from your statements. Spendry reads the statements of any bank or card on your device and makes one Recap from all of them."
+    },
+    {
+     "q": "Do I have to connect my bank?",
+     "a": "No. Spendry never asks for a bank login. You download the statements yourself and add the files."
+    },
+    {
+     "q": "Is it free?",
+     "a": "The sample Recap is free to watch. Watching and saving your own year is part of Spendry Premium, which starts with a free week."
+    },
+    {
+     "q": "Can I make one for last year?",
+     "a": "Yes. From January to November, Spendry Recap covers the year that has just ended, so that year's statements are the ones to add."
+    }
+   ]
   }
  ],
  "guides_index": {
@@ -5038,6 +5121,22 @@
    "p": "Your year of spending in one video: the total, your top month and categories, what the banks took and what was left. Made on your device, ready to save and share.",
    "link": "See what Recap shows"
   },
-  "llms": "Spendry Recap (version 4.2, December 2026) is a personal year-in-review video made on the device from the user's own records or imported bank statements: the year's total, spending month by month, top categories, the weekday with the most spending, interest and fees paid to banks, income against spending and what was left, plus the places, the largest purchase, the share paid by card and subscriptions when the records have them. It can be saved as a 60 fps vertical video and shared, with the amounts hidden if wanted. The sample Recap is free to watch; one's own year is part of Premium. It is in 44 languages, and nothing is uploaded to make it."
+  "llms": "Spendry Recap (version 4.2, December 2026) is a personal year-in-review video made on the device from the user's own records or imported bank statements: the year's total, spending month by month, top categories, the weekday with the most spending, interest and fees paid to banks, income against spending and what was left, plus the places, the largest purchase, the share paid by card and subscriptions when the records have them. It can be saved as a 60 fps vertical video and shared, with the amounts hidden if wanted. The sample Recap is free to watch; one's own year is part of Premium. It is in 44 languages, and nothing is uploaded to make it.",
+  "watch": {
+   "slug": "spendry-recap-video",
+   "nav": "The film",
+   "link": "Watch the film with sound",
+   "title": "Spendry Recap 2026 Video: A Year of Spending in 40 Seconds",
+   "description": "Watch the Spendry Recap sample film with sound: a year of spending in 40 seconds, from the total and the top month to what went to banks and what was left.",
+   "h1": "Watch Spendry Recap: a year of spending in 40 seconds",
+   "lead": "This is the sample Recap, drawn by the app itself and cut to music. Yours is made the same way on your iPhone, from your own year.",
+   "moments_title": "In this video",
+   "about_title": "About this film",
+   "about": [
+    "Every frame is drawn by Spendry on the device, 60 times a second, from a made-up year of 486 payments. Nothing in it is stock footage. Each shape stands for a figure, and each page opens out of the one before it.",
+    "Your own Recap uses your records or your bank statements in place of the sample year. You can save it as a 60 fps video, hide the amounts and leave out pages before you share it."
+   ],
+   "more": "Everything Recap shows"
+  }
  }
 }

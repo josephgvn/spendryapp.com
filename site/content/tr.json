@@ -1606,6 +1606,89 @@
      "a": "Elindekini değerlendir. Altı ay bile kategorilerini ve düzenli giderlerini gösterir."
     }
    ]
+  },
+  {
+   "key": "spending-wrapped",
+   "slug": "harcama-wrapped",
+   "screen": "04",
+   "recap_shot": "categories",
+   "tool": "budget",
+   "published": "2026-12-02",
+   "title": "Harcama Wrapped: Yılının Harcamalarını Tek Videoda Gör",
+   "description": "Harcama wrapped, paranın yıl özetidir: toplam, en pahalı aylar, kategoriler, faiz ve masraflar. Kendi özetini iPhone'unda nasıl çıkaracağını anlatıyoruz.",
+   "h1": "Harcama wrapped: kendi paranın yıl özetini nasıl çıkarırsın",
+   "intro": [
+    "Her aralıkta uygulamalar yılı geri verir: dinlediğin şarkılar, koştuğun kilometreler. Artık aynısı para için de isteniyor, bir yılın nereye gittiğini gösteren bir harcama özeti.",
+    "Bazı bankalar ve kartlar bunu kendi hesabı için hazırlıyor. Seninki ödeme yaptığın her şeyi kapsayabilir ve kayıtlarını kimseye vermeden hazırlanabilir."
+   ],
+   "sections": [
+    {
+     "h": "Bir harcama özeti neyi gösterir",
+     "p": [
+      "İyisi, aylık ekstrenin hiç cevaplamadığı soruları cevaplar."
+     ],
+     "list": [
+      "Yılın toplamı ve arkasındaki ödeme sayısı.",
+      "Yüksek giden aylar ve en yüksek gideni.",
+      "En büyük payı alan kategoriler.",
+      "En çok ödeme yaptığın yerler ve tek seferdeki en büyük harcama.",
+      "Borçlanmanın sana maliyeti: bankalara ödenen faiz ve masraflar.",
+      "En çok harcadığın gün ve hiç harcamadığın günler.",
+      "Yılın gelirinden elde kalan."
+     ]
+    },
+    {
+     "h": "Tek bankanın özeti neden bütün yılın değildir",
+     "p": [
+      "Bir bankanın ya da bir kartın hazırladığı özet yalnızca onunla yapılan ödemeleri görür. Çoğu kişi iki üç yerden öder: bir vadesiz hesap, bir iki kart, bazen nakit. Bunların bir kısmını dışarıda bırakan bir özet yanlış ayı ve yanlış kategoriyi en üste koyar.",
+      "Yılın tamamı ekstrelerinde duruyor. Bütün hesaplarının ekstrelerini bir araya getirdiğinde resim tamamlanır."
+     ]
+    },
+    {
+     "h": "Rakamlarını paylaşmadan paylaşmak",
+     "p": [
+      "Bir yılın harcaması kişiseldir. Paylaşmadan önce neyi göstereceğine karar ver."
+     ],
+     "list": [
+      "Tutarları gizle. Şekiller hangi ayın ve hangi kategorinin öne geçtiğini yine gösterir.",
+      "Kendine saklamak istediğin sayfaları çıkar, örneğin geliri ya da bankalara ödediklerini.",
+      "Ekrandaki adlara bak. Mağazaları sayan bir sayfa, kategorileri gösteren bir sayfadan daha çok şey anlatır."
+     ]
+    }
+   ],
+   "steps_title": "Kendi özetini Spendry'de nasıl çıkarırsın",
+   "steps": [
+    "Yılın ekstrelerini her bankadan ve karttan PDF, Excel ya da CSV dosyası olarak indir.",
+    "Spendry'de Ana Sayfa'yı aç, Ekstreden Ekle'ye dokun ve dosyaları seç. Dosyalar cihazında okunur.",
+    "Ana Sayfa'daki kartından Spendry Recap'i aç. Aralık ve ocak dışında Recap'i Ayarlar'da bulursun.",
+    "İzle, renklerini seç, istersen Tutarları gizle'yi aç ve göstermek istemediğin sayfayı çıkar.",
+    "Video olarak kaydet ya da doğrudan uygulamadan paylaş."
+   ],
+   "example_title": "Bir örnek",
+   "example": "Diyelim iki hesap ve bir kart yıl için 1.410.000 TL tutuyor. Temmuz 176.000 TL ile başı çekiyor. Ev yılın yüzde 38'ini, market yüzde 17'sini alıyor. Kartın faizi ve hesap masrafları 15.400 TL ediyor, yani dört günlük harcama kadar. Pahalı gün cumartesi, 61 günde ise hiç harcama yok.",
+   "tip": "Özeti aralığın son günlerinde ya da ocağın ilk günlerinde, yılın son ekstresi çıkınca hazırla. Daha erken yaparsan en pahalı haftalar eksik kalır.",
+   "faq": [
+    {
+     "q": "Harcama wrapped nedir?",
+     "a": "Kendi harcamalarının yıl özetidir. Müzik ve spor uygulamalarının hazırladığı yıl özetleri tarzında toplamı, öne çıkan ayları, kategorileri ve yerleri kısa bir video ya da birkaç sayfa olarak gösterir."
+    },
+    {
+     "q": "Tek özet bütün hesaplarımı kapsayabilir mi?",
+     "a": "Evet, ekstrelerinden hazırlandığında. Spendry her bankanın ve kartın ekstresini cihazında okur ve hepsinden tek bir Recap çıkarır."
+    },
+    {
+     "q": "Bankamı bağlamam gerekiyor mu?",
+     "a": "Hayır. Spendry banka giriş bilgilerini asla istemez. Ekstreleri sen indirir, dosyaları sen eklersin."
+    },
+    {
+     "q": "Ücretsiz mi?",
+     "a": "Örnek Recap'i izlemek ücretsizdir. Kendi yılını izlemek ve kaydetmek, bir haftalık ücretsiz denemeyle başlayan Spendry Premium'a dahildir."
+    },
+    {
+     "q": "Geçen yıl için de hazırlayabilir miyim?",
+     "a": "Evet. Ocaktan kasıma kadar Spendry Recap biten yılı gösterir, yani o yılın ekstrelerini eklemen yeterli."
+    }
+   ]
   }
  ],
  "guides_index": {
@@ -4973,6 +5056,22 @@
    "h": "Spendry Recap 2026",
    "p": "Bir yıllık harcamaların tek bir videoda: toplam, en çok harcadığın ay ve kategoriler, bankaya giden ve elinde kalan. Cihazında hazırlanır, kaydetmeye ve paylaşmaya hazırdır.",
    "link": "Recap'te neler var"
+  },
+  "watch": {
+   "slug": "spendry-recap-videosu",
+   "nav": "Film",
+   "link": "Filmi sesli izle",
+   "title": "Spendry Recap 2026 Videosu: 40 Saniyede Bir Yılın Harcaması",
+   "description": "Spendry Recap örnek filmini sesli izle: toplamdan en pahalı aya, bankalara gidenden elde kalana, 40 saniyede bir yılın harcaması.",
+   "h1": "Spendry Recap'i izle: 40 saniyede bir yılın harcaması",
+   "lead": "Bu, uygulamanın kendi çizdiği ve müziğe göre kurgulanan örnek Recap. Seninki de iPhone'unda, kendi yılından aynı şekilde hazırlanır.",
+   "moments_title": "Bu videoda",
+   "about_title": "Bu film hakkında",
+   "about": [
+    "Her kareyi Spendry cihazda, saniyede 60 kez, 486 ödemelik uydurma bir yıldan çizer. İçinde hazır görüntü yok. Her şekil bir rakamı gösterir ve her sayfa bir öncekinin içinden açılır.",
+    "Senin Recap'in örnek yıl yerine kendi kayıtlarını ya da banka ekstrelerini kullanır. Onu 60 fps video olarak kaydedebilir, paylaşmadan önce tutarları gizleyebilir ve istemediğin sayfaları çıkarabilirsin."
+   ],
+   "more": "Recap'in gösterdiği her şey"
   }
  }
 }

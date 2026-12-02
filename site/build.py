@@ -716,6 +716,7 @@ RECAP_COVER = 18.5
 # When each language's film went up (the VideoObject's uploadDate, a time with its zone).
 RECAP_UPLOADED = dict.fromkeys("en tr".split(), "2026-12-02T00:30:00+03:00")
 RECAP_UPLOADED.update(dict.fromkeys("es es-MX de fr pt-BR it".split(), "2026-12-02T01:00:00+03:00"))
+RECAP_UPLOADED.update(dict.fromkeys("ja ko zh-Hans zh-Hant th ru hi vi id".split(), "2026-12-02T03:30:00+03:00"))
 
 
 def recap_ready(lang, c):
@@ -797,7 +798,7 @@ def recap_page(lang, c, languages, paths):
 <section class="tool-hero guide-hero recap-hero" data-theme="dark">
 <div class="wrap guide-top recap-top"><div class="guide-copy"><nav class="crumbs" aria-label="breadcrumb"><a href="{home}">Spendry</a>{icon('arrow')}<span>{e(R['nav'])}</span></nav>
 <h1 class="title title-lg" data-split>{e(R['h1'])}</h1><p class="sub" data-rise="now">{e(R['lead'])}</p>
-<div class="app-cta" data-rise="now">{store_button(c, lang, 'recap')}<p>{e(R['free'])}</p></div></div>
+<div class="app-cta" data-rise="now">{store_button(c, lang, 'recap')}<p>{e(R['free'])}</p></div>{recap_watch_link(lang, c)}</div>
 {recap_film_html(lang, c)}</div>
 </section>
 <section class="recap-shows" data-theme="light"><div class="wrap">
@@ -824,6 +825,82 @@ def recap_page(lang, c, languages, paths):
     preload = f'<link rel="preload" as="image" href="/assets/video/recap-{lang}.webp?v={v}" fetchpriority="high">\n'
     return page(lang, c, path, R["title"], R["description"], body, ld, languages, "page-tool page-guide page-app page-recap",
                 paths=paths, preload=preload, og_image=f"assets/og/recap-{lang}.jpg", og_alt_text=R["og_alt"])
+
+
+# The film with its music, on a page of its own. A search engine shows a video in its results only from a page whose
+# main thing is that video (a "watch page"), and the Recap page is about much more than its film. So the film cut to
+# music (the app's repository, Tools/Recap/social.py --full: the same sample year, every page opening on a bar) has
+# a page in the languages that have the words for it ("watch" inside the recap block) and the files:
+# assets/video/recap-watch-<lang>.mp4 and .webp (its cover). The player has controls and sound and plays only when
+# asked; the list of what is in it jumps to each page (?t=16 does the same, which is what the Clip data points at).
+RECAP_WATCH_MOMENTS = (0, 3, 7, 11, 16, 20, 26, 32)   # the second each of the film's eight pages opens at
+RECAP_WATCH_LASTS = 39
+RECAP_WATCH_UPLOADED = dict.fromkeys("en tr".split(), "2026-12-02T04:00:00+03:00")
+
+
+def recap_watch_ready(lang, c):
+    return (recap_ready(lang, c) and "watch" in c["recap"] and lang in RECAP_WATCH_UPLOADED
+            and all(os.path.exists(os.path.join(ROOT, f"assets/video/recap-watch-{lang}.{x}")) for x in ("mp4", "webp")))
+
+
+def recap_watch_paths(languages):
+    return {x: CONTENT[x]["recap"]["watch"]["slug"] + "/" for x in languages if recap_watch_ready(x, CONTENT[x])}
+
+
+def recap_watch_link(lang, c):
+    """The way from the Recap page to the film with its sound."""
+    if not recap_watch_ready(lang, c):
+        return ""
+    W = c["recap"]["watch"]
+    return f'<p class="more-link recap-watch-link" data-rise="now"><a class="link-arrow" href="{home_url(lang)}{W["slug"]}/">{e(W["link"])}{icon("arrow")}</a></p>'
+
+
+def recap_watch_page(lang, c, languages, paths):
+    R = c["recap"]
+    W = R["watch"]
+    home = home_url(lang)
+    path = W["slug"] + "/"
+    url = f"{BASE_URL}/{prefix(lang)}{path}"
+    v = version(f"assets/video/recap-watch-{lang}.mp4")
+    src = f"/assets/video/recap-watch-{lang}"
+    clock = lambda t: f"{t // 60}:{t % 60:02d}"
+    names = [x["h"] for x in R["shows"]]
+    moments = "".join(f'<li><a href="?t={t}" data-t="{t}"><span>{clock(t)}</span>{e(n)}</a></li>' for t, n in zip(RECAP_WATCH_MOMENTS, names))
+    about = "".join(f"<p>{e(x)}</p>" for x in W["about"])
+    body = f"""
+<section class="tool-hero guide-hero recap-hero recap-watch" data-theme="dark">
+<div class="wrap guide-top recap-top"><div class="guide-copy"><nav class="crumbs" aria-label="breadcrumb"><a href="{home}">Spendry</a>{icon('arrow')}<a href="{home}{R['slug']}/">{e(R['nav'])}</a>{icon('arrow')}<span>{e(W['nav'])}</span></nav>
+<h1 class="title title-lg" data-split>{e(W['h1'])}</h1><p class="sub" data-rise="now">{e(W['lead'])}</p></div>
+<div class="recap-film recap-player" data-rise="now">
+<video class="recap-v" controls playsinline preload="metadata" poster="{src}.webp?v={v}" src="{src}.mp4?v={v}" width="1080" height="1920" aria-label="{e(W['h1'])}"></video>
+</div>
+<div class="app-cta recap-watch-cta" data-rise="now">{store_button(c, lang, 'recap-watch')}<p>{e(R['free'])}</p></div></div>
+</section>
+<section class="guide-body recap-body" data-theme="light"><div class="wrap">
+<article class="prose guide app-page">
+<h2 data-rise>{e(W['moments_title'])}</h2>
+<ol class="recap-moments">{moments}</ol>
+<h2 data-rise>{e(W['about_title'])}</h2>
+{about}
+<p class="more-link"><a class="link-arrow" href="{home}{R['slug']}/">{e(W['more'])}{icon('arrow')}</a></p>
+<h2 data-rise>{e(c['guide_labels']['faq'])}</h2>
+<div class="qas">{qa_list(R['faq'][:4])}</div>
+</article></div></section>
+<script>(function(){{var v=document.querySelector(".recap-player video");if(!v)return;var go=function(t,play){{var set=function(){{v.currentTime=t;if(play){{var p=v.play();if(p&&p.catch)p.catch(function(){{}})}}}};if(v.readyState>0)set();else{{v.addEventListener("loadedmetadata",set,{{once:true}});v.load()}}}};var t=parseFloat(new URLSearchParams(location.search).get("t"));if(t>0)go(t,false);[].forEach.call(document.querySelectorAll(".recap-moments a"),function(a){{a.addEventListener("click",function(x){{x.preventDefault();go(parseFloat(a.dataset.t),true);v.scrollIntoView({{block:"center",behavior:"smooth"}})}})}})}})()</script>
+{cta_html(lang, c, R['cta'], "01", 'recap-watch-final')}"""
+    ends = RECAP_WATCH_MOMENTS[1:] + (RECAP_WATCH_LASTS,)
+    video = {"@context": "https://schema.org", "@type": "VideoObject", "name": W["h1"], "description": W["description"],
+             "thumbnailUrl": f"{BASE_URL}{src}.webp", "contentUrl": f"{BASE_URL}{src}.mp4", "uploadDate": RECAP_WATCH_UPLOADED[lang],
+             "duration": f"PT{RECAP_WATCH_LASTS}S", "inLanguage": lang, "width": 1080, "height": 1920,
+             "publisher": {"@type": "Organization", "name": "Spendry", "url": f"{BASE_URL}/"},
+             "hasPart": [{"@type": "Clip", "name": n, "startOffset": a, "endOffset": b, "url": f"{url}?t={a}"}
+                         for n, a, b in zip(names, RECAP_WATCH_MOMENTS, ends)]}
+    ld = [video, crumbs_ld([("Spendry", f"{BASE_URL}/{prefix(lang)}"), (R["nav"], f"{BASE_URL}/{prefix(lang)}{R['slug']}/"), (W["nav"], url)])]
+    head = (f'<link rel="preload" as="image" href="{src}.webp?v={v}" fetchpriority="high">\n'
+            f'<meta property="og:video" content="{BASE_URL}{src}.mp4">\n<meta property="og:video:type" content="video/mp4">\n'
+            f'<meta property="og:video:width" content="1080">\n<meta property="og:video:height" content="1920">\n')
+    return page(lang, c, path, W["title"], W["description"], body, ld, languages, "page-tool page-guide page-app page-recap",
+                paths=paths, preload=head, og_type="video.other", og_image=f"assets/og/recap-{lang}.jpg", og_alt_text=R["og_alt"])
 
 
 def recap_hero_shot(lang, c, name, alt):
@@ -2367,7 +2444,11 @@ def llms_txt(content):
         if not recap_ready(lang, c):
             return ""
         R = c["recap"]
-        return (R["llms"] + "\n" if lang == "en" else "") + f"- [{R['nav']}]({BASE_URL}/{prefix(lang)}{R['slug']}/): {R['description']}"
+        rows = (R["llms"] + "\n" if lang == "en" else "") + f"- [{R['nav']}]({BASE_URL}/{prefix(lang)}{R['slug']}/): {R['description']}"
+        if recap_watch_ready(lang, c):
+            W = R["watch"]
+            rows += f"\n- [{W['h1']}]({BASE_URL}/{prefix(lang)}{W['slug']}/): {W['description']}"
+        return rows
     def notes(lang, c):
         if "notes" not in c:
             return ""
@@ -2566,6 +2647,8 @@ def main():
             write(f"{prefix(lang)}{a['slug']}/index.html", app_page(lang, c, languages, a, app_page_paths(languages, a["key"])))
         if recap_ready(lang, c):
             write(f"{prefix(lang)}{c['recap']['slug']}/index.html", recap_page(lang, c, languages, recap_paths(languages)))
+        if recap_watch_ready(lang, c):
+            write(f"{prefix(lang)}{c['recap']['watch']['slug']}/index.html", recap_watch_page(lang, c, languages, recap_watch_paths(languages)))
         if "notes" in c:
             for n in c["notes"]["pages"]:
                 write(f"{prefix(lang)}{n['slug']}/index.html", notes_page(lang, c, languages, n, notes_page_paths(languages, n["key"])))
@@ -2611,6 +2694,12 @@ def main():
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{rp[x]}"/>' for x in rp)
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}/{rp["en"]}"/>'
             urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{rp[lang]}</loc><lastmod>{BUILD_DATE}</lastmod>{alts}</url>")
+        if recap_watch_ready(lang, content[lang]):
+            wp = recap_watch_paths(languages)
+            alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{wp[x]}"/>' for x in wp)
+            if "en" in wp:
+                alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}/{wp["en"]}"/>'
+            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{wp[lang]}</loc><lastmod>{BUILD_DATE}</lastmod>{alts}</url>")
         if "notes" in content[lang]:
             pages = [(n["slug"], notes_page_paths(languages, n["key"])) for n in content[lang]["notes"]["pages"]]
             pages.append((content[lang]["notes"]["bundle"]["slug"], bundle_paths(languages)))

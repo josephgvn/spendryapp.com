@@ -3384,5 +3384,133 @@
    ],
    "cta": "Tải Spendry và Spendry Notes cùng lúc chỉ với một chạm."
   }
+ },
+ "recap": {
+  "slug": "spendry-recap",
+  "nav": "Spendry Recap",
+  "title": "Spendry Recap: một năm chi tiêu của bạn trong một video",
+  "description": "Tổng kết chi tiêu cả năm trong một video của riêng bạn: tổng chi, tháng tiêu nhiều nhất, danh mục, lãi và phí ngân hàng. Tạo ngay trên iPhone, không tải lên đâu cả.",
+  "og_alt": "Ba trang của Spendry Recap: danh mục chi nhiều nhất, năm 2026 và tháng chi tiêu nhiều nhất",
+  "h1": "Một năm chi tiêu của bạn, trong một video",
+  "lead": "Spendry Recap biến các bản ghi cả năm của bạn thành một video của riêng bạn. Video cho biết bạn đã chi bao nhiêu, tháng nào và ngày nào trong tuần bạn chi nhiều nhất, tiền đã đi đâu, bạn đã trả cho ngân hàng bao nhiêu lãi và phí, và bạn còn lại bao nhiêu. Video được tạo trên thiết bị của bạn, từ chính các bản ghi hoặc sao kê ngân hàng của bạn.",
+  "free": "Bạn có thể xem Recap mẫu miễn phí. Năm của riêng bạn thuộc gói Premium, bắt đầu bằng một tuần dùng thử miễn phí.",
+  "film": "Spendry Recap: một năm mẫu trong 40 giây",
+  "shows_title": "Recap cho bạn thấy gì",
+  "shows_lead": "Mỗi trang được vẽ từ chính số liệu của bạn và mỗi hình đều đại diện cho một con số. Các trang dưới đây lấy từ năm mẫu.",
+  "shows": [
+   {
+    "shot": "intro",
+    "h": "Năm của bạn, theo từng tháng",
+    "p": "Mở đầu, cả năm hiện ra như một vòng mười hai hạt, mỗi tháng một hạt, dài bằng tỷ trọng chi tiêu của tháng đó."
+   },
+   {
+    "shot": "total",
+    "h": "Tổng chi tiêu",
+    "p": "Cả năm trong một con số, kèm số giao dịch và mức trung bình mỗi tháng, mỗi ngày."
+   },
+   {
+    "shot": "months",
+    "h": "Tháng chi tiêu nhiều nhất",
+    "p": "Mười hai tháng đặt cạnh nhau, và tháng bạn chi nhiều nhất được làm nổi bật."
+   },
+   {
+    "shot": "categories",
+    "h": "Tiền đã đi đâu",
+    "p": "Các danh mục hàng đầu hiện thành những hình tròn có kích thước bằng tỷ trọng của chúng trong năm, kèm số tiền của từng danh mục."
+   },
+   {
+    "shot": "bank",
+    "h": "Số tiền bạn trả cho ngân hàng",
+    "p": "Lãi và phí bạn đã trả trong năm, và con số đó tương đương bao nhiêu ngày chi tiêu."
+   },
+   {
+    "shot": "weekdays",
+    "h": "Các ngày trong tuần của bạn",
+    "p": "Ngày trong tuần bạn chi nhiều nhất, số ngày bạn không chi gì, và từng ngày trong năm dưới dạng một chấm."
+   },
+   {
+    "shot": "net",
+    "h": "Số tiền còn lại",
+    "p": "Thu nhập đặt cạnh chi tiêu, và số tiền còn lại vào cuối năm."
+   },
+   {
+    "shot": "summary",
+    "h": "Cả năm trên một trang",
+    "p": "Kết thúc bằng các con số của cả năm gom lại một chỗ, sẵn sàng để lưu hoặc chia sẻ."
+   }
+  ],
+  "points": [
+   {
+    "h": "Trên thiết bị của bạn, từ chính bản ghi của bạn",
+    "p": "Recap được tạo ngay trên iPhone hoặc iPad của bạn. Không có gì được tải lên để tạo video, không cần tạo tài khoản, và Spendry không bao giờ hỏi thông tin đăng nhập ngân hàng của bạn."
+   },
+   {
+    "h": "Cả năm từ sao kê ngân hàng",
+    "p": "Bạn không cần phải ghi lại mọi khoản mua. Hãy tải sao kê cả năm từ ngân hàng dưới dạng PDF, Excel hoặc CSV rồi thêm vào. Spendry đọc chúng ngay trên thiết bị và Recap sẽ sẵn sàng sau vài phút."
+   },
+   {
+    "h": "Lưu thành video, chỉ chia sẻ những gì bạn muốn",
+    "p": "Lưu Recap thành video dọc 60 khung hình mỗi giây hoặc chia sẻ ngay từ ứng dụng. Trước khi chia sẻ, bạn có thể ẩn số tiền, bỏ những trang không muốn cho xem và chọn màu."
+   },
+   {
+    "h": "Thêm trang khi năm của bạn có dữ liệu",
+    "p": "Nơi bạn thanh toán nhiều nhất, khoản mua lớn nhất, tỷ lệ thanh toán bằng thẻ và các gói đăng ký sẽ có trang riêng khi chúng có trong bản ghi của bạn."
+   }
+  ],
+  "steps_title": "Cách xem Recap của bạn",
+  "steps": [
+   "Cập nhật Spendry lên phiên bản 4.2 trở lên.",
+   "Mở \"Trang chủ\" và chạm vào thẻ Spendry Recap. Thẻ này hiện vào tháng 12 và tháng 1. Thời gian còn lại trong năm, bạn có thể tìm Recap trong \"Cài đặt\".",
+   "Nếu năm đó có quá ít bản ghi, hãy chạm vào \"Thêm sao kê\" và chọn sao kê ngân hàng của cả năm. Trong lúc đó bạn có thể xem bản mẫu.",
+   "Xem Recap của bạn, chọn màu, rồi lưu thành video hoặc chia sẻ."
+  ],
+  "facts_title": "Điều nên biết",
+  "facts": [
+   "Có trên iPhone và iPad, trong Spendry 4.2 trở lên.",
+   "Recap mẫu miễn phí. Xem và lưu năm của riêng bạn thuộc gói Premium.",
+   "Cần ít nhất năm khoản chi được ghi trong năm.",
+   "Vào tháng 12, Recap tổng kết năm sắp kết thúc. Từ tháng 1 đến tháng 11, Recap tổng kết năm vừa qua.",
+   "Hỗ trợ 44 ngôn ngữ và đơn vị tiền tệ của bạn."
+  ],
+  "guides": [
+   "download-bank-statement",
+   "bank-statement-to-monthly-budget"
+  ],
+  "faq": [
+   {
+    "q": "Spendry Recap là gì?",
+    "a": "Đó là video của riêng bạn về chi tiêu trong năm: tổng chi, tháng và danh mục chi nhiều nhất, các ngày trong tuần của bạn, lãi và phí trả cho ngân hàng, và số tiền còn lại. Spendry tạo video này trên thiết bị của bạn từ chính các bản ghi của bạn."
+   },
+   {
+    "q": "Spendry Recap có miễn phí không?",
+    "a": "Bạn có thể xem Recap mẫu miễn phí. Xem và lưu năm của riêng bạn thuộc gói Spendry Premium, bắt đầu bằng một tuần dùng thử miễn phí."
+   },
+   {
+    "q": "Tôi không ghi chi tiêu suốt cả năm. Tôi vẫn có Recap được chứ?",
+    "a": "Được. Hãy tải sao kê cả năm từ ngân hàng dưới dạng PDF, Excel hoặc CSV rồi thêm vào Spendry. Chúng được đọc ngay trên thiết bị của bạn và Recap được tạo từ đó."
+   },
+   {
+    "q": "Dữ liệu của tôi có bị tải lên để tạo video không?",
+    "a": "Không. Video được tạo trên thiết bị của bạn và không được gửi đi đâu cả. Spendry không có tài khoản người dùng và không bao giờ hỏi thông tin đăng nhập ngân hàng của bạn."
+   },
+   {
+    "q": "Tôi có thể chia sẻ Recap mà không để lộ số tiền không?",
+    "a": "Có. Hãy bật \"Ẩn số tiền\" trước khi lưu hoặc chia sẻ. Video vẫn giữ các hình và tên, nhưng không hiện con số."
+   },
+   {
+    "q": "Khi nào tôi xem được?",
+    "a": "Thẻ Recap nằm ở \"Trang chủ\" trong tháng 12 và tháng 1. Bạn có thể mở Recap từ \"Cài đặt\" quanh năm, và từ tháng 1 đến tháng 11 Recap tổng kết năm vừa qua."
+   },
+   {
+    "q": "Spendry Recap có giống Spotify Wrapped cho chi tiêu không?",
+    "a": "Ý tưởng giống nhau: nhìn lại một năm của bạn. Nhưng ở đây là chuyện tiền bạc: bạn đã chi bao nhiêu, ở đâu và khi nào. Và khác với hầu hết các bản tổng kết cuối năm, Recap được tạo ngay trên thiết bị của bạn, từ những bản ghi chỉ mình bạn có."
+   }
+  ],
+  "cta": "Tải Spendry và xem năm của bạn.",
+  "home": {
+   "h": "Spendry Recap 2026",
+   "p": "Một năm chi tiêu của bạn trong một video: tổng chi, tháng và danh mục chi nhiều nhất, số tiền trả cho ngân hàng và số tiền còn lại. Được tạo trên thiết bị của bạn, sẵn sàng để lưu và chia sẻ.",
+   "link": "Xem Recap cho bạn thấy gì"
+  }
  }
 }
