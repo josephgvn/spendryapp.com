@@ -2616,7 +2616,8 @@ def write(path, text):
 
 def sitemap(name, urls):
     write(name, '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-          'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(urls) + "\n</urlset>\n")
+          'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n'
+          + "\n".join(urls) + "\n</urlset>\n")
 
 
 def main():
@@ -2699,7 +2700,14 @@ def main():
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{wp[x]}"/>' for x in wp)
             if "en" in wp:
                 alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}/{wp["en"]}"/>'
-            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{wp[lang]}</loc><lastmod>{BUILD_DATE}</lastmod>{alts}</url>")
+            # The film itself, named in the sitemap as well (a video sitemap entry: where it plays, its picture and its file).
+            W = content[lang]["recap"]["watch"]
+            film = (f"<video:video><video:thumbnail_loc>{BASE_URL}/assets/video/recap-watch-{lang}.webp</video:thumbnail_loc>"
+                    f"<video:title>{e(W['h1'])}</video:title><video:description>{e(W['description'])}</video:description>"
+                    f"<video:content_loc>{BASE_URL}/assets/video/recap-watch-{lang}.mp4</video:content_loc>"
+                    f"<video:duration>{RECAP_WATCH_LASTS}</video:duration>"
+                    f"<video:publication_date>{RECAP_WATCH_UPLOADED[lang]}</video:publication_date></video:video>")
+            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{wp[lang]}</loc><lastmod>{BUILD_DATE}</lastmod>{alts}{film}</url>")
         if "notes" in content[lang]:
             pages = [(n["slug"], notes_page_paths(languages, n["key"])) for n in content[lang]["notes"]["pages"]]
             pages.append((content[lang]["notes"]["bundle"]["slug"], bundle_paths(languages)))
