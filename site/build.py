@@ -570,7 +570,7 @@ def app_ld(lang, c, url):
         "@context": "https://schema.org",
         "@type": "MobileApplication",
         "name": "Spendry",
-        "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
+        "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later, macOS 14.0 or later",
         "applicationCategory": "FinanceApplication",
         "description": c["meta"]["description"],
         "url": url,
