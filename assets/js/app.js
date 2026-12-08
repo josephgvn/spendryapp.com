@@ -655,6 +655,23 @@
   root.classList.add("ready");
   requestAnimationFrame(() => setTimeout(() => idle(work), 0));
 })();
+
+// A visitor who arrives from a launch page (Product Hunt adds ?ref=producthunt, Hacker News sends its referrer) keeps
+// that source on the App Store links for the rest of the visit, so installs from a launch are counted under it.
+(function () {
+  var src = null;
+  try {
+    var ref = (new URLSearchParams(location.search).get("ref") || "").toLowerCase();
+    var from = (document.referrer || "").toLowerCase();
+    if (ref.indexOf("producthunt") === 0 || from.indexOf("producthunt.com") !== -1) src = "producthunt";
+    else if (ref === "hn" || from.indexOf("news.ycombinator.com") !== -1) src = "hn";
+    if (src) sessionStorage.setItem("spendry-source", src); else src = sessionStorage.getItem("spendry-source");
+  } catch (err) {}
+  if (src !== "producthunt" && src !== "hn") return;
+  [].forEach.call(document.querySelectorAll('a[href*="apps.apple.com"]'), function (a) {
+    a.href = a.href.replace(/([?&]ct=)[^&]*/, "$1" + src);
+  });
+})();
 ;
 /* Free calculators on spendryapp.com. Everything runs in the browser; nothing is sent anywhere. */
 (() => {
