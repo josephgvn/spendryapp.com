@@ -10,8 +10,9 @@ Only what changed is sent, a few hundred at most at a time. Sending every page o
 addresses for a site of about 2.7K, in sends of 7.1K, 2.6K and 5.2K, Oct-Nov 2026) is what Bing Webmaster Tools flags
 as "IndexNow batch mode" and warns may slow indexing down: Bing then served almost none of the site (10 Dec 2026).
 
-What counts as a change is the page's own HTML without the dates every build writes again (dateModified, lastmod),
-kept per address in site/indexnow-state.json. The first run only writes that file down and sends nothing.
+What counts as a change is the page's own HTML without its dates (dateModified, lastmod), asset versions (?v=, which
+change on every page when a stylesheet or script does) and footer year, kept per address in site/indexnow-state.json.
+The first run only writes that file down and sends nothing.
 
 The key is the name of the <key>.txt file at the site root (public by design: it only proves the site is ours)."""
 import glob
@@ -41,7 +42,7 @@ def file_of(url):
     return os.path.join(ROOT, path)
 
 
-DATES = re.compile(r'"dateModified"\s*:\s*"[^"]*"|<lastmod>[^<]*</lastmod>|"uploadDate"\s*:\s*"[^"]*"')
+DATES = re.compile(r'"dateModified"\s*:\s*"[^"]*"|<lastmod>[^<]*</lastmod>|"uploadDate"\s*:\s*"[^"]*"|\?v=[0-9a-f]{10}|© \d{4} ')
 
 
 def fingerprint(url):

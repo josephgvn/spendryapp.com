@@ -30,7 +30,9 @@ BUNDLE_ID = "6828348787"
 PROVIDER = "128270734"
 SUPPORT_EMAIL = "support@spendryapp.com"
 YEAR = datetime.date.today().year
-BUILD_DATE = datetime.date.today().isoformat()
+# The day a page that is new or changed in this build is dated with (SITE_DATE=YYYY-MM-DD dates it otherwise). A page that
+# did not change keeps the date it already had: see "dates" below.
+BUILD_DATE = os.environ.get("SITE_DATE") or datetime.date.today().isoformat()
 
 # code: (native name, Open Graph locale, direction, Intl locale, currency, rate against the dollar)
 # The locale and currency are the ones the app's own screenshots use for that language.
@@ -1480,7 +1482,7 @@ def guide_page(lang, c, i, languages, paths):
     org = {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"}
     ld = [{"@context": "https://schema.org", "@type": "TechArticle", "headline": g["h1"], "description": g["description"],
            "inLanguage": lang, "url": url, "mainEntityOfPage": url, "image": shot, "datePublished": g.get("published", GUIDES_PUBLISHED),
-           "dateModified": BUILD_DATE, "author": org, "publisher": organization_ld()},
+           "dateModified": DATE_MARK, "author": org, "publisher": organization_ld()},
           {"@context": "https://schema.org", "@type": "HowTo", "name": g["steps_title"], "inLanguage": lang, "image": shot,
            "step": [{"@type": "HowToStep", "position": n + 1, "text": s} for n, s in enumerate(g["steps"])]},
           faq_ld(g["faq"]),
@@ -1799,7 +1801,7 @@ def payoff_hub_page(lang, c, languages):
 </article></div></section>
 {cta_html(lang, c, c['guide_labels']['cta'], "06", "payoff")}"""
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": H["h1"], "description": H["description"], "inLanguage": lang,
-           "url": url, "mainEntityOfPage": url, "dateModified": BUILD_DATE, "author": {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"},
+           "url": url, "mainEntityOfPage": url, "dateModified": DATE_MARK, "author": {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"},
            "publisher": organization_ld()}, faq_ld(faq),
           crumbs_ld([("Spendry", f"{BASE_URL}/{prefix(lang)}"), (cc_h1, f"{BASE_URL}/{prefix(lang)}{cc_path}"), (H["h1"], url)])]
     return page(lang, c, path, short_title(H["title"]), H["description"], body, ld, languages, "page-tool page-guide page-payoff",
@@ -1860,7 +1862,7 @@ def payoff_amount_page(lang, c, languages, amount):
 </article></div></section>
 {cta_html(lang, c, c['guide_labels']['cta'], "06", "payoff")}"""
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": fill(A["h1"]), "description": fill(A["description"]),
-           "inLanguage": lang, "url": url, "mainEntityOfPage": url, "dateModified": BUILD_DATE,
+           "inLanguage": lang, "url": url, "mainEntityOfPage": url, "dateModified": DATE_MARK,
            "author": {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"}, "publisher": organization_ld()},
           faq_ld(faq),
           crumbs_ld([("Spendry", f"{BASE_URL}/{prefix(lang)}"), (P["hub"]["h1"], f"{BASE_URL}/{prefix(lang)}{P['slug']}/"),
@@ -2010,7 +2012,7 @@ def loan_hub_page(lang, c, languages, F):
 </article></div></section>
 {cta_html(lang, c, c['guide_labels']['cta'], "06", "loans")}"""
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": H["h1"], "description": H["description"], "inLanguage": lang,
-           "url": url, "mainEntityOfPage": url, "dateModified": BUILD_DATE, "author": {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"},
+           "url": url, "mainEntityOfPage": url, "dateModified": DATE_MARK, "author": {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"},
            "publisher": organization_ld()}, faq_ld(faq),
           crumbs_ld([("Spendry", f"{BASE_URL}/{prefix(lang)}"), (lh, f"{BASE_URL}/{prefix(lang)}{lp}"), (H["h1"], url)])]
     return page(lang, c, path, short_title(H["title"]), H["description"], body, ld, languages, "page-tool page-guide page-payoff",
@@ -2061,7 +2063,7 @@ def loan_amount_page(lang, c, languages, F, amount):
 </article></div></section>
 {cta_html(lang, c, c['guide_labels']['cta'], "06", "loans")}"""
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": fill(A["h1"]), "description": fill(A["description"]),
-           "inLanguage": lang, "url": url, "mainEntityOfPage": url, "dateModified": BUILD_DATE,
+           "inLanguage": lang, "url": url, "mainEntityOfPage": url, "dateModified": DATE_MARK,
            "author": {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"}, "publisher": organization_ld()},
           faq_ld(faq),
           crumbs_ld([("Spendry", f"{BASE_URL}/{prefix(lang)}"), (F["hub"]["h1"], f"{BASE_URL}/{prefix(lang)}{F['slug']}/"),
@@ -2390,7 +2392,7 @@ def save_hub_page(lang, c, languages):
 <h2>{e(c['guide_labels']['faq'])}</h2><div class="qas">{qa_list(faq)}</div>"""
     body = save_page_body(lang, c, S, H["h1"], H["lead"], f'<a href="{home}{sp}">{e(sh)}</a>', article, "save")
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": H["h1"], "description": H["description"], "inLanguage": lang,
-           "url": url, "mainEntityOfPage": url, "dateModified": BUILD_DATE, "author": {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"},
+           "url": url, "mainEntityOfPage": url, "dateModified": DATE_MARK, "author": {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"},
            "publisher": organization_ld()}, faq_ld(faq),
           crumbs_ld([("Spendry", f"{BASE_URL}/{prefix(lang)}"), (sh, f"{BASE_URL}/{prefix(lang)}{sp}"), (H["h1"], url)])]
     return page(lang, c, path, short_title(H["title"]), H["description"], body, ld, languages, "page-tool page-guide page-payoff",
@@ -2424,7 +2426,7 @@ def save_amount_page(lang, c, languages, amount):
 <p class="note">{e(A['notes'])}</p>"""
     body = save_page_body(lang, c, S, fill(A["h1"]), fill(A["lead"]), f'<a href="{home}{S["slug"]}/">{e(S["hub"]["h1"])}</a>', article, "save")
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": fill(A["h1"]), "description": fill(A["description"]),
-           "inLanguage": lang, "url": url, "mainEntityOfPage": url, "dateModified": BUILD_DATE,
+           "inLanguage": lang, "url": url, "mainEntityOfPage": url, "dateModified": DATE_MARK,
            "author": {"@type": "Organization", "name": "Spendry", "url": BASE_URL + "/"}, "publisher": organization_ld()}, faq_ld(faq),
           crumbs_ld([("Spendry", f"{BASE_URL}/{prefix(lang)}"), (S["hub"]["h1"], f"{BASE_URL}/{prefix(lang)}{S['slug']}/"), (n["amount"], url)])]
     return page(lang, c, path, short_title(fill(A["title"])), fill(A["description"]), body, ld, languages,
@@ -2600,8 +2602,54 @@ def bundle():
         f.write(";\n".join(parts))
 
 
+# ---------------------------------------------------------------- dates
+# A page is dated by its last real change, not by the build. Every build used to date all ~2,700 pages again, so the
+# sitemaps said everything changed every time and their lastmod told search engines nothing (Google only uses lastmod
+# when it is consistently right). Pages are written with DATE_MARK where their date goes; the page without its dates,
+# asset versions (?v=) and footer year is fingerprinted, and keeps the date recorded in site/lastmod-state.json for as
+# long as the fingerprint stays the same. A page that is new or changed gets BUILD_DATE. The sitemaps date each address
+# by its page, and the sitemap index each sitemap by the same rule.
+DATE_MARK = "@@DATE_MODIFIED@@"
+DATES_FILE = os.path.join(SITE, "lastmod-state.json")
+DATES = {}
+WRITTEN = set()
+UNSTABLE = re.compile(r"\?v=[0-9a-f]{10}|© \d{4} ")
+
+
+def load_dates():
+    if os.path.exists(DATES_FILE):
+        with open(DATES_FILE, encoding="utf-8") as f:
+            DATES.update(json.load(f))
+
+
+def dated(path, text):
+    """The text with its date filled in: the recorded date while the page is the same, else BUILD_DATE."""
+    mark = hashlib.sha256(UNSTABLE.sub("", text).encode()).hexdigest()[:20]
+    known = DATES.get(path)
+    if not known or known[0] != mark:
+        known = DATES[path] = [mark, BUILD_DATE]
+    WRITTEN.add(path)
+    return text.replace(DATE_MARK, known[1])
+
+
+def modified(path):
+    """The date recorded for a written file (its path from the site root), for the sitemaps."""
+    known = DATES.get(path)
+    return known[1] if known else BUILD_DATE
+
+
+def save_dates(everything):
+    """Writes the record down; after a build of every language, files no longer built are dropped from it."""
+    kept = {k: v for k, v in DATES.items() if k in WRITTEN} if everything else DATES
+    with open(DATES_FILE, "w", encoding="utf-8") as f:
+        json.dump(kept, f, indent=0, sort_keys=True, ensure_ascii=False)
+        f.write("\n")
+
+
 def write(path, text):
     """iCloud can time out on a file it is still fetching: wait and try again a few times before giving up."""
+    if path.endswith((".html", ".xml")):
+        text = dated(path, text)
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     for attempt in range(5):
@@ -2622,6 +2670,7 @@ def sitemap(name, urls):
 
 
 def main():
+    load_dates()
     bundle()
     content = load_content()
     CONTENT.update(content)
@@ -2673,7 +2722,9 @@ def main():
         if lang == "tr":
             moved_pages(c)
     write("404.html", not_found_page(content["en"], languages))
-    # Sitemaps: one per language, every page with its language versions, under one index.
+    # Sitemaps: one per language, every page with its language versions, under one index. Each address is dated by
+    # its page (see "dates").
+    lastmod = lambda folder: f"<lastmod>{modified(folder + 'index.html')}</lastmod>"
     files = []
     for lang in languages:
         urls = []
@@ -2682,20 +2733,20 @@ def main():
                 continue
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{P[k][x]}"/>' for x in languages if x in P[k])
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}/{P[k]["en"]}"/>'
-            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{P[k][lang]}</loc><lastmod>{BUILD_DATE}</lastmod>{alts}</url>")
+            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{P[k][lang]}</loc>{lastmod(prefix(lang) + P[k][lang])}{alts}</url>")
         if lang in SAVE_LANGS:
             Sa = content[lang]["save_amounts"]
-            urls += [f"<url><loc>{BASE_URL}/{prefix(lang)}{x}</loc><lastmod>{BUILD_DATE}</lastmod></url>"
+            urls += [f"<url><loc>{BASE_URL}/{prefix(lang)}{x}</loc>{lastmod(prefix(lang) + x)}</url>"
                      for x in [Sa["slug"] + "/"] + [save_path(Sa, a) for a in Sa["amounts"]]]
         for a in content[lang].get("apps", []):
             ap = app_page_paths(languages, a["key"])
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{ap[x]}"/>' for x in ap)
-            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{a['slug']}/</loc><lastmod>{BUILD_DATE}</lastmod>{alts}</url>")
+            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{a['slug']}/</loc>{lastmod(prefix(lang) + a['slug'] + '/')}{alts}</url>")
         if recap_ready(lang, content[lang]):
             rp = recap_paths(languages)
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{rp[x]}"/>' for x in rp)
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}/{rp["en"]}"/>'
-            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{rp[lang]}</loc><lastmod>{BUILD_DATE}</lastmod>{alts}</url>")
+            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{rp[lang]}</loc>{lastmod(prefix(lang) + rp[lang])}{alts}</url>")
         if recap_watch_ready(lang, content[lang]):
             wp = recap_watch_paths(languages)
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{wp[x]}"/>' for x in wp)
@@ -2708,7 +2759,7 @@ def main():
                     f"<video:content_loc>{BASE_URL}/assets/video/recap-watch-{lang}.mp4</video:content_loc>"
                     f"<video:duration>{RECAP_WATCH_LASTS}</video:duration>"
                     f"<video:publication_date>{RECAP_WATCH_UPLOADED[lang]}</video:publication_date></video:video>")
-            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{wp[lang]}</loc><lastmod>{BUILD_DATE}</lastmod>{alts}{film}</url>")
+            urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{wp[lang]}</loc>{lastmod(prefix(lang) + wp[lang])}{alts}{film}</url>")
         if "notes" in content[lang]:
             pages = [(n["slug"], notes_page_paths(languages, n["key"])) for n in content[lang]["notes"]["pages"]]
             pages.append((content[lang]["notes"]["bundle"]["slug"], bundle_paths(languages)))
@@ -2716,23 +2767,24 @@ def main():
                 alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE_URL}/{prefix(x)}{ap[x]}"/>' for x in ap)
                 if "en" in ap:
                     alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}/{ap["en"]}"/>'
-                urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{slug}/</loc><lastmod>{BUILD_DATE}</lastmod>{alts}</url>")
+                urls.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{slug}/</loc>{lastmod(prefix(lang) + slug + '/')}{alts}</url>")
         if lang in LOAN_LANGS:
             for F in content[lang]["loan_amounts"]["families"]:
-                urls += [f"<url><loc>{BASE_URL}/{prefix(lang)}{x}</loc><lastmod>{BUILD_DATE}</lastmod></url>"
+                urls += [f"<url><loc>{BASE_URL}/{prefix(lang)}{x}</loc>{lastmod(prefix(lang) + x)}</url>"
                          for x in [F["slug"] + "/"] + [loan_path(F, a) for a in F["amounts"]]]
         if lang in PAYOFF_LANGS:
             Pa = content[lang]["payoff_amounts"]
-            urls += [f"<url><loc>{BASE_URL}/{prefix(lang)}{x}</loc><lastmod>{BUILD_DATE}</lastmod></url>"
+            urls += [f"<url><loc>{BASE_URL}/{prefix(lang)}{x}</loc>{lastmod(prefix(lang) + x)}</url>"
                      for x in [Pa["slug"] + "/"] + [amount_path(Pa, a) for a in Pa["amounts"]]]
         if lang == "en":
             urls += [f"<url><loc>{BASE_URL}/{x}</loc></url>" for x in ("privacy-policy.html", "terms-of-service.html")]
         files.append(f"sitemaps/{lang.lower()}.xml")
         sitemap(files[-1], urls)
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-          "\n".join(f"<sitemap><loc>{BASE_URL}/{f}</loc><lastmod>{BUILD_DATE}</lastmod></sitemap>" for f in files) + "\n</sitemapindex>\n")
+          "\n".join(f"<sitemap><loc>{BASE_URL}/{f}</loc><lastmod>{modified(f)}</lastmod></sitemap>" for f in files) + "\n</sitemapindex>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /site/\n\nSitemap: {BASE_URL}/sitemap.xml\n")
     write("llms.txt", llms_txt(content))
+    save_dates(everything=not only)
     print("built", len(build), "languages,", len(keys), "pages each")
 
 
