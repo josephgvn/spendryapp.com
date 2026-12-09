@@ -239,7 +239,7 @@
     const make = (n) => {
       const li = document.createElement("li");
       li.className = "note-card";
-      li.innerHTML = `<img src="/assets/brand/icon-96.webp" alt="" width="40" height="40"><div><div class="nt"><b></b><time></time></div><p></p></div>`;
+      li.innerHTML = `<img src="/assets/brand/icon-96.webp" alt="Spendry" width="40" height="40"><div><div class="nt"><b></b><time></time></div><p></p></div>`;
       q("b", li).textContent = n.title || "Spendry";
       q("time", li).textContent = n.when;
       q("p", li).textContent = n.b;
