@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Walklight: Help</title>
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--ground:#f4f3f7;--card:#fff;--ink:#0d0d14;--soft:#61616d;--line:#dcdbe3;--light:#d9710f;--glow:255,150,50;--fade:1}
+@media (prefers-color-scheme:dark){:root{--ground:#101118;--card:#1b1c25;--ink:#f5f4f8;--soft:#a3a3b0;--line:#30313c;--light:#ff9f45;--glow:255,140,40;--fade:.34}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--ground)}
+body{margin:0;color:var(--ink);background:var(--ground);font:400 18px/1.58 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Hiragino Sans","Apple SD Gothic Neo","PingFang SC",sans-serif}
+.city{position:relative;height:clamp(230px,38vw,430px);margin-top:-14px;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 24%,#000 56%,transparent);mask-image:linear-gradient(transparent,#000 24%,#000 56%,transparent)}
+.city img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;opacity:var(--fade)}
+.city::after{content:"";position:absolute;left:50%;bottom:-150px;width:760px;height:420px;margin-left:-380px;border-radius:50%;background:radial-gradient(closest-side,rgba(var(--glow),.42),rgba(var(--glow),.16) 55%,rgba(var(--glow),0));animation:rise 1.5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:scale(.12);opacity:0}}
+@media (prefers-reduced-motion:reduce){.city::after{animation:none}}
+main{max-width:680px;margin:0 auto;padding:0 24px 72px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:680px;margin:0 auto;padding:22px 24px 0;position:relative;z-index:1}
+nav a,nav label{font:inherit;font-size:16px;font-weight:600;color:var(--ink);padding:12px 0;min-height:44px;text-decoration:none}
+nav label{position:relative;cursor:pointer}nav label b{font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:5px;text-decoration-thickness:2px}
+nav select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+nav a:focus-visible,nav label:focus-within,main a:focus-visible,summary:focus-visible{outline:3px solid var(--light);outline-offset:4px;border-radius:6px}
+h1{font-size:clamp(42px,9vw,68px);line-height:1.04;letter-spacing:-.035em;margin:10px 0 18px;font-weight:750;text-wrap:balance}
+.lead{font-size:clamp(20px,3.4vw,24px);line-height:1.42;letter-spacing:-.012em;margin:0 0 46px;color:var(--ink)}
+h2{font-size:25px;line-height:1.22;letter-spacing:-.022em;margin:44px 0 10px;font-weight:700;text-wrap:balance}
+p{margin:0 0 14px;color:var(--soft)}
+a{color:var(--ink);text-decoration-color:var(--light);text-decoration-thickness:2px;text-underline-offset:4px}
+dl{margin:22px 0 0;border-top:1px solid var(--line)}
+dl>div{padding:16px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:650;letter-spacing:-.01em}
+dd{margin:3px 0 0;color:var(--soft)}
+code{display:block;direction:ltr;text-align:left;overflow-x:auto;padding:16px 18px;margin:4px 0 0;border-radius:16px;background:var(--card);color:var(--ink);font:500 15px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:19px 0;padding-inline-end:40px;font-size:20px;font-weight:650;letter-spacing:-.015em;line-height:1.3;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;inset-inline-end:6px;top:50%;width:10px;height:10px;margin-top:-8px;border:solid var(--light);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .25s}
+details[open] summary::after{transform:translateY(5px) rotate(225deg)}
+details p{padding:0 0 8px;padding-inline-end:40px}
+footer{margin-top:56px;font-size:15px;color:var(--soft)}
+html:lang(ar) h1,html:lang(he) h1,html:lang(ur) h1,html:lang(hi) h1,html:lang(mr) h1,html:lang(bn) h1,html:lang(gu) h1,html:lang(pa) h1,html:lang(or) h1,html:lang(ta) h1,html:lang(te) h1,html:lang(kn) h1,html:lang(ml) h1,html:lang(th) h1,html:lang(ar) h2,html:lang(he) h2,html:lang(ur) h2,html:lang(hi) h2,html:lang(mr) h2,html:lang(bn) h2,html:lang(gu) h2,html:lang(pa) h2,html:lang(or) h2,html:lang(ta) h2,html:lang(te) h2,html:lang(kn) h2,html:lang(ml) h2,html:lang(th) h2,html:lang(ar) .lead,html:lang(he) .lead,html:lang(ur) .lead,html:lang(hi) .lead,html:lang(mr) .lead,html:lang(bn) .lead,html:lang(gu) .lead,html:lang(pa) .lead,html:lang(or) .lead,html:lang(ta) .lead,html:lang(te) .lead,html:lang(kn) .lead,html:lang(ml) .lead,html:lang(th) .lead,html:lang(ar) dt,html:lang(he) dt,html:lang(ur) dt,html:lang(hi) dt,html:lang(mr) dt,html:lang(bn) dt,html:lang(gu) dt,html:lang(pa) dt,html:lang(or) dt,html:lang(ta) dt,html:lang(te) dt,html:lang(kn) dt,html:lang(ml) dt,html:lang(th) dt,html:lang(ar) summary,html:lang(he) summary,html:lang(ur) summary,html:lang(hi) summary,html:lang(mr) summary,html:lang(bn) summary,html:lang(gu) summary,html:lang(pa) summary,html:lang(or) summary,html:lang(ta) summary,html:lang(te) summary,html:lang(kn) summary,html:lang(ml) summary,html:lang(th) summary{letter-spacing:0}
+html:lang(ar) h1,html:lang(he) h1,html:lang(ur) h1,html:lang(hi) h1,html:lang(mr) h1,html:lang(bn) h1,html:lang(gu) h1,html:lang(pa) h1,html:lang(or) h1,html:lang(ta) h1,html:lang(te) h1,html:lang(kn) h1,html:lang(ml) h1,html:lang(th) h1{font-size:clamp(36px,7.6vw,58px);line-height:1.3}
+html:lang(ar) p,html:lang(he) p,html:lang(ur) p,html:lang(hi) p,html:lang(mr) p,html:lang(bn) p,html:lang(gu) p,html:lang(pa) p,html:lang(or) p,html:lang(ta) p,html:lang(te) p,html:lang(kn) p,html:lang(ml) p,html:lang(th) p,html:lang(ar) dd,html:lang(he) dd,html:lang(ur) dd,html:lang(hi) dd,html:lang(mr) dd,html:lang(bn) dd,html:lang(gu) dd,html:lang(pa) dd,html:lang(or) dd,html:lang(ta) dd,html:lang(te) dd,html:lang(kn) dd,html:lang(ml) dd,html:lang(th) dd{line-height:1.75}
+html:lang(ur) h1{line-height:1.9}html:lang(ur) h2,html:lang(ur) .lead,html:lang(ur) summary,html:lang(ur) p,html:lang(ur) dt,html:lang(ur) dd{line-height:2.15}
+[data-l]{display:none}
+html:lang(en) [data-l=en],html:lang(tr) [data-l=tr],html:lang(de) [data-l=de],html:lang(fr) [data-l=fr],html:lang(es) [data-l=es],html:lang(it) [data-l=it],html:lang(pt-BR) [data-l=pt-BR],html:lang(ja) [data-l=ja],html:lang(ko) [data-l=ko],html:lang(zh-Hans) [data-l=zh-Hans],html:lang(nl) [data-l=nl],html:lang(da) [data-l=da],html:lang(sv) [data-l=sv],html:lang(nb) [data-l=nb],html:lang(fi) [data-l=fi],html:lang(pt-PT) [data-l=pt-PT],html:lang(ca) [data-l=ca],html:lang(ro) [data-l=ro],html:lang(hr) [data-l=hr],html:lang(cs) [data-l=cs],html:lang(sk) [data-l=sk],html:lang(sl) [data-l=sl],html:lang(pl) [data-l=pl],html:lang(hu) [data-l=hu],html:lang(ru) [data-l=ru],html:lang(uk) [data-l=uk],html:lang(el) [data-l=el],html:lang(he) [data-l=he],html:lang(ar) [data-l=ar],html:lang(hi) [data-l=hi],html:lang(zh-Hant) [data-l=zh-Hant],html:lang(id) [data-l=id],html:lang(ms) [data-l=ms],html:lang(vi) [data-l=vi],html:lang(th) [data-l=th],html:lang(ur) [data-l=ur],html:lang(bn) [data-l=bn],html:lang(mr) [data-l=mr],html:lang(gu) [data-l=gu],html:lang(pa) [data-l=pa],html:lang(or) [data-l=or],html:lang(ta) [data-l=ta],html:lang(te) [data-l=te],html:lang(kn) [data-l=kn],html:lang(ml) [data-l=ml]{display:block}
+</style>
+<script>
+(function(){var L=["en", "tr", "de", "fr", "es", "it", "pt-BR", "ja", "ko", "zh-Hans", "nl", "da", "sv", "nb", "fi", "pt-PT", "ca", "ro", "hr", "cs", "sk", "sl", "pl", "hu", "ru", "uk", "el", "he", "ar", "hi", "zh-Hant", "id", "ms", "vi", "th", "ur", "bn", "mr", "gu", "pa", "or", "ta", "te", "kn", "ml"],T={"en": "Walklight: Help", "tr": "Walklight: Yardım", "de": "Walklight: Hilfe", "fr": "Walklight: Aide", "es": "Walklight: Ayuda", "it": "Walklight: Aiuto", "pt-BR": "Walklight: Ajuda", "ja": "Walklight: ヘルプ", "ko": "Walklight: 도움말", "zh-Hans": "Walklight: 帮助", "nl": "Walklight: Hulp", "da": "Walklight: Hjælp", "sv": "Walklight: Hjälp", "nb": "Walklight: Hjelp", "fi": "Walklight: Apua", "pt-PT": "Walklight: Ajuda", "ca": "Walklight: Ajuda", "ro": "Walklight: Ajutor", "hr": "Walklight: Pomoć", "cs": "Walklight: Nápověda", "sk": "Walklight: Pomoc", "sl": "Walklight: Pomoč", "pl": "Walklight: Pomoc", "hu": "Walklight: Súgó", "ru": "Walklight: Помощь", "uk": "Walklight: Допомога", "el": "Walklight: Βοήθεια", "he": "Walklight: עזרה", "ar": "Walklight: المساعدة", "hi": "Walklight: मदद", "zh-Hant": "Walklight: 說明", "id": "Walklight: Bantuan", "ms": "Walklight: Bantuan", "vi": "Walklight: Trợ giúp", "th": "Walklight: ช่วยเหลือ", "ur": "Walklight: مدد", "bn": "Walklight: সাহায্য", "mr": "Walklight: मदत", "gu": "Walklight: મદદ", "pa": "Walklight: ਮਦਦ", "or": "Walklight: ସହାୟତା", "ta": "Walklight: உதவி", "te": "Walklight: సహాయం", "kn": "Walklight: ಸಹಾಯ", "ml": "Walklight: സഹായം"},R=["ar", "he", "ur"],q=new URLSearchParams(location.search).get("lang")||location.hash.slice(1)||"",n=[q].concat(navigator.languages||[navigator.language||"en"]);
+function pick(x){x=x.toLowerCase().replace("_","-");if(!x)return null;var b=x.split("-")[0];if(b=="zh")return/hant|tw|hk|mo/.test(x)?"zh-Hant":"zh-Hans";if(b=="pt")return x=="pt"||/br/.test(x)?"pt-BR":"pt-PT";b={no:"nb",nn:"nb",iw:"he","in":"id"}[b]||b;return L.indexOf(b)<0?null:b}
+function set(l){var h=document.documentElement;h.lang=l;h.dir=R.indexOf(l)<0?"ltr":"rtl";document.title=T[l];var s=document.querySelectorAll("nav select");for(var i=0;i<s.length;i++){s[i].value=l;s[i].previousSibling.textContent=s[i].selectedOptions[0].text}var a=document.querySelectorAll("nav a");for(i=0;i<a.length;i++)a[i].href=a[i].href.split("#")[0]+"#"+l}
+var l="en";for(var i=0;i<n.length;i++){var p=pick(n[i]);if(p){l=p;break}}
+document.addEventListener("DOMContentLoaded",function(){set(l);var s=document.querySelector("nav select");s.addEventListener("change",function(){set(s.value);history.replaceState(null,"","#"+s.value)})})})();
+</script>
+</head>
+<body>
+<nav><a href="walklight-privacy-policy.html"><span data-l="en">Privacy</span><span data-l="tr">Gizlilik</span><span data-l="de">Datenschutz</span><span data-l="fr">Confidentialité</span><span data-l="es">Privacidad</span><span data-l="it">Privacy</span><span data-l="pt-BR">Privacidade</span><span data-l="ja">プライバシー</span><span data-l="ko">개인정보 보호</span><span data-l="zh-Hans">隐私</span><span data-l="nl">Privacy</span><span data-l="da">Privatliv</span><span data-l="sv">Integritet</span><span data-l="nb">Personvern</span><span data-l="fi">Tietosuoja</span><span data-l="pt-PT">Privacidade</span><span data-l="ca">Privadesa</span><span data-l="ro">Confidențialitate</span><span data-l="hr">Privatnost</span><span data-l="cs">Soukromí</span><span data-l="sk">Súkromie</span><span data-l="sl">Zasebnost</span><span data-l="pl">Prywatność</span><span data-l="hu">Adatvédelem</span><span data-l="ru">Конфиденциальность</span><span data-l="uk">Приватність</span><span data-l="el">Απόρρητο</span><span data-l="he">פרטיות</span><span data-l="ar">الخصوصية</span><span data-l="hi">गोपनीयता</span><span data-l="zh-Hant">隱私權</span><span data-l="id">Privasi</span><span data-l="ms">Privasi</span><span data-l="vi">Quyền riêng tư</span><span data-l="th">ความเป็นส่วนตัว</span><span data-l="ur">رازداری</span><span data-l="bn">গোপনীয়তা</span><span data-l="mr">गोपनीयता</span><span data-l="gu">ગોપનીયતા</span><span data-l="pa">ਪਰਦੇਦਾਰੀ</span><span data-l="or">ଗୋପନୀୟତା</span><span data-l="ta">தனியுரிமை</span><span data-l="te">గోప్యత</span><span data-l="kn">ಗೌಪ್ಯತೆ</span><span data-l="ml">സ്വകാര്യത</span></a><label><b></b><select aria-label="Language"><option value="en">English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="pt-BR">Português (Brasil)</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh-Hans">简体中文</option><option value="nl">Nederlands</option><option value="da">Dansk</option><option value="sv">Svenska</option><option value="nb">Norsk</option><option value="fi">Suomi</option><option value="pt-PT">Português (Portugal)</option><option value="ca">Català</option><option value="ro">Română</option><option value="hr">Hrvatski</option><option value="cs">Čeština</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="pl">Polski</option><option value="hu">Magyar</option><option value="ru">Русский</option><option value="uk">Українська</option><option value="el">Ελληνικά</option><option value="he">עברית</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh-Hant">繁體中文</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="vi">Tiếng Việt</option><option value="th">ไทย</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="mr">मराठी</option><option value="gu">ગુજરાતી</option><option value="pa">ਪੰਜਾਬੀ</option><option value="or">ଓଡ଼ିଆ</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="kn">ಕನ್ನಡ</option><option value="ml">മലയാളം</option></select></label></nav>
+<div class="city"><img src="walklight-city.jpg" alt=""></div><main>
+<article data-l="en" lang="en" dir="ltr">
+<h1>Help</h1><p class="lead">A question, an idea or something that does not work? Write to us: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>How do I change the time?</summary><p>Tap the clock at the bottom of the screen, then slide your finger. Another way can be chosen in Settings, under Map.</p></details>
+<details><summary>How do I start somewhere else?</summary><p>Press on the map and hold. Or tap the name under the title and search for a city or an address.</p></details>
+<details><summary>Does it work without internet?</summary><p>Yes, in every city you have already opened. Only the search for addresses needs a connection.</p></details>
+<details><summary>A place is missing or wrong. What now?</summary><p>The places come from OpenStreetMap and Wikidata. Anyone can correct them there. The app gets the correction after a while.</p></details>
+<details><summary>How exact are the times?</summary><p>They are estimates. By car the app assumes daytime traffic, by public transit a usual wait at every stop. Timetables are not included.</p></details>
+<details><summary>How do I cancel Walklight Plus?</summary><p>On your iPhone: Settings, your name, Subscriptions. You keep Plus until the end of the time you have paid for.</p></details>
+<details><summary>I have a new iPhone. Where is my Plus?</summary><p>Open Walklight Plus in the settings of the app and tap “Restore”.</p></details>
+<details><summary>How do I delete everything?</summary><p>Delete the app. Your trips, photos and settings go with it.</p></details>
+<footer>Published by Muhammed Yusuf Güven. Last changed on 25 December 2026.</footer></article>
+<article data-l="tr" lang="tr" dir="ltr">
+<h1>Yardım</h1><p class="lead">Aklına takılan, önermek istediğin ya da çalışmayan bir şey varsa bize yaz: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Süreyi nasıl değiştiririm?</summary><p>Ekranın altındaki saate dokun, sonra parmağını kaydır. Ayarlar’da, Harita başlığından başka bir yol seçebilirsin.</p></details>
+<details><summary>Başka bir yerden nasıl başlarım?</summary><p>Haritada istediğin yere basılı tut. Ya da başlığın altındaki yer adına dokunup bir şehir ya da adres ara.</p></details>
+<details><summary>İnternetsiz çalışır mı?</summary><p>Evet, daha önce açtığın her şehirde. Yalnızca adres aramak için internet gerekir.</p></details>
+<details><summary>Bir yer eksik ya da yanlış. Ne yapabilirim?</summary><p>Yerler OpenStreetMap’ten ve Wikidata’dan gelir. Orada herkes düzeltebilir. Düzeltme bir süre sonra uygulamaya da gelir.</p></details>
+<details><summary>Süreler ne kadar doğru?</summary><p>Hepsi tahmindir. Arabada gündüz trafiği, toplu taşımada her durakta olağan bir bekleme varsayılır. Sefer saatleri dahil değildir.</p></details>
+<details><summary>Walklight Plus’ı nasıl iptal ederim?</summary><p>iPhone’unda Ayarlar’ı aç, adına dokun, Abonelikler’e gir. Ödediğin sürenin sonuna kadar Plus sende kalır.</p></details>
+<details><summary>Yeni bir iPhone aldım. Plus’ım nerede?</summary><p>Uygulamanın ayarlarında Walklight Plus’ı aç ve “Geri yükle”ye dokun.</p></details>
+<details><summary>Her şeyi nasıl silerim?</summary><p>Uygulamayı sil. Gezilerin, fotoğrafların ve ayarların da onunla birlikte silinir.</p></details>
+<footer>Yayınlayan: Muhammed Yusuf Güven. Son değişiklik: 25 Aralık 2026.</footer></article>
+<article data-l="de" lang="de" dir="ltr">
+<h1>Hilfe</h1><p class="lead">Eine Frage, eine Idee oder etwas funktioniert nicht? Schreib uns: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Wie ändere ich die Zeit?</summary><p>Tipp unten auf die Uhr und schieb dann den Finger. In den Einstellungen kannst du unter „Karte“ eine andere Art wählen.</p></details>
+<details><summary>Wie starte ich woanders?</summary><p>Halte einen Finger auf die Karte. Oder tipp auf den Namen unter der Überschrift und such nach einer Stadt oder Adresse.</p></details>
+<details><summary>Geht es ohne Internet?</summary><p>Ja, in jeder Stadt, die du schon geöffnet hast. Nur die Adresssuche braucht eine Verbindung.</p></details>
+<details><summary>Ein Ort fehlt oder ist falsch. Was nun?</summary><p>Die Orte kommen aus OpenStreetMap und Wikidata. Dort kann sie jeder verbessern. Nach einer Weile kommt die Änderung auch in der App an.</p></details>
+<details><summary>Wie genau sind die Zeiten?</summary><p>Es sind Schätzungen. Beim Auto wird Verkehr am Tag angenommen, bei Bus und Bahn eine übliche Wartezeit an jeder Haltestelle. Fahrpläne sind nicht berücksichtigt.</p></details>
+<details><summary>Wie kündige ich Walklight Plus?</summary><p>Auf deinem iPhone: Einstellungen, dein Name, Abonnements. Plus bleibt dir bis zum Ende der bezahlten Zeit.</p></details>
+<details><summary>Ich habe ein neues iPhone. Wo ist mein Plus?</summary><p>Öffne Walklight Plus in den Einstellungen der App und tipp auf „Wiederherstellen“.</p></details>
+<details><summary>Wie lösche ich alles?</summary><p>Lösche die App. Deine Ausflüge, Fotos und Einstellungen verschwinden mit ihr.</p></details>
+<footer>Herausgegeben von Muhammed Yusuf Güven. Zuletzt geändert am 25. Dezember 2026.</footer></article>
+<article data-l="fr" lang="fr" dir="ltr">
+<h1>Aide</h1><p class="lead">Une question, une idée ou quelque chose qui ne marche pas ? Écrivez-nous : <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Comment changer le temps ?</summary><p>Touchez l’horloge en bas de l’écran, puis faites glisser le doigt. Vous pouvez choisir une autre façon dans les réglages, sous « Carte ».</p></details>
+<details><summary>Comment partir d’ailleurs ?</summary><p>Gardez le doigt appuyé sur la carte. Ou touchez le nom sous le titre et cherchez une ville ou une adresse.</p></details>
+<details><summary>Est-ce que ça marche sans internet ?</summary><p>Oui, dans toutes les villes que vous avez déjà ouvertes. Seule la recherche d’adresses a besoin d’une connexion.</p></details>
+<details><summary>Un lieu manque ou est faux. Que faire ?</summary><p>Les lieux viennent d’OpenStreetMap et de Wikidata. Chacun peut les corriger là-bas. La correction arrive dans l’app après un moment.</p></details>
+<details><summary>Les durées sont-elles exactes ?</summary><p>Ce sont des estimations. En voiture, l’app suppose le trafic de la journée ; en transports en commun, une attente habituelle à chaque arrêt. Les horaires de passage ne sont pas pris en compte.</p></details>
+<details><summary>Comment résilier Walklight Plus ?</summary><p>Sur votre iPhone : Réglages, votre nom, Abonnements. Vous gardez Plus jusqu’à la fin de la période payée.</p></details>
+<details><summary>J’ai un nouvel iPhone. Où est mon Plus ?</summary><p>Ouvrez Walklight Plus dans les réglages de l’app et touchez « Restaurer ».</p></details>
+<details><summary>Comment tout supprimer ?</summary><p>Supprimez l’app. Vos sorties, vos photos et vos réglages partent avec elle.</p></details>
+<footer>Publié par Muhammed Yusuf Güven. Dernière modification : 25 décembre 2026.</footer></article>
+<article data-l="es" lang="es" dir="ltr">
+<h1>Ayuda</h1><p class="lead">¿Una pregunta, una idea o algo que no funciona? Escríbenos: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>¿Cómo cambio el tiempo?</summary><p>Toca el reloj en la parte de abajo y desliza el dedo. Puedes elegir otra forma en los ajustes, en «Mapa».</p></details>
+<details><summary>¿Cómo empiezo en otro sitio?</summary><p>Mantén el dedo sobre el mapa. O toca el nombre bajo el título y busca una ciudad o una dirección.</p></details>
+<details><summary>¿Funciona sin internet?</summary><p>Sí, en todas las ciudades que ya has abierto. Solo la búsqueda de direcciones necesita conexión.</p></details>
+<details><summary>Falta un lugar o está mal. ¿Qué hago?</summary><p>Los lugares vienen de OpenStreetMap y Wikidata. Cualquiera puede corregirlos allí. La corrección llega a la app al cabo de un tiempo.</p></details>
+<details><summary>¿Son exactos los tiempos?</summary><p>Son estimaciones. En coche se supone el tráfico diurno; en transporte público, una espera habitual en cada parada. No se tienen en cuenta los horarios de paso.</p></details>
+<details><summary>¿Cómo cancelo Walklight Plus?</summary><p>En tu iPhone: Ajustes (en Latinoamérica, Configuración), tu nombre, Suscripciones. Conservas Plus hasta el final del periodo pagado.</p></details>
+<details><summary>Tengo un iPhone nuevo. ¿Dónde está mi Plus?</summary><p>Abre Walklight Plus en los ajustes de la app y toca «Restaurar».</p></details>
+<details><summary>¿Cómo lo borro todo?</summary><p>Borra la app. Tus viajes, fotos y ajustes se van con ella.</p></details>
+<footer>Publicado por Muhammed Yusuf Güven. Último cambio: 25 de diciembre de 2026.</footer></article>
+<article data-l="it" lang="it" dir="ltr">
+<h1>Aiuto</h1><p class="lead">Una domanda, un’idea o qualcosa che non funziona? Scrivici: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Come cambio il tempo?</summary><p>Tocca l’orologio in basso, poi fai scorrere il dito. Puoi scegliere un altro modo nelle impostazioni, in «Mappa».</p></details>
+<details><summary>Come parto da un altro posto?</summary><p>Tieni premuto sulla mappa. Oppure tocca il nome sotto il titolo e cerca una città o un indirizzo.</p></details>
+<details><summary>Funziona senza internet?</summary><p>Sì, in ogni città che hai già aperto. Solo la ricerca di indirizzi ha bisogno di una connessione.</p></details>
+<details><summary>Un luogo manca o è sbagliato. Che faccio?</summary><p>I luoghi vengono da OpenStreetMap e Wikidata. Lì chiunque può correggerli. La correzione arriva nell’app dopo un po’.</p></details>
+<details><summary>Quanto sono precisi i tempi?</summary><p>Sono stime. In auto si presume il traffico diurno, con i mezzi pubblici un’attesa normale a ogni fermata. Gli orari delle corse non sono inclusi.</p></details>
+<details><summary>Come disdico Walklight Plus?</summary><p>Sul tuo iPhone: Impostazioni, il tuo nome, Abbonamenti. Tieni Plus fino alla fine del periodo pagato.</p></details>
+<details><summary>Ho un nuovo iPhone. Dov’è il mio Plus?</summary><p>Apri Walklight Plus nelle impostazioni dell’app e tocca «Ripristina».</p></details>
+<details><summary>Come elimino tutto?</summary><p>Elimina l’app. Le tue gite, foto e impostazioni se ne vanno con lei.</p></details>
+<footer>Pubblicato da Muhammed Yusuf Güven. Ultima modifica: 25 dicembre 2026.</footer></article>
+<article data-l="pt-BR" lang="pt-BR" dir="ltr">
+<h1>Ajuda</h1><p class="lead">Uma pergunta, uma ideia ou algo que não funciona? Escreva para nós: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Como mudo o tempo?</summary><p>Toque no relógio na parte de baixo e deslize o dedo. Você pode escolher outro jeito nos ajustes, em “Mapa”.</p></details>
+<details><summary>Como começo em outro lugar?</summary><p>Mantenha o dedo no mapa. Ou toque no nome abaixo do título e busque uma cidade ou um endereço.</p></details>
+<details><summary>Funciona sem internet?</summary><p>Sim, em todas as cidades que você já abriu. Só a busca de endereços precisa de conexão.</p></details>
+<details><summary>Um lugar está faltando ou errado. E agora?</summary><p>Os lugares vêm do OpenStreetMap e do Wikidata. Qualquer pessoa pode corrigi-los lá. A correção chega ao app depois de um tempo.</p></details>
+<details><summary>Os tempos são exatos?</summary><p>São estimativas. De carro, supõem o trânsito durante o dia; de transporte público, uma espera comum em cada parada. Os horários das linhas não são considerados.</p></details>
+<details><summary>Como cancelo o Walklight Plus?</summary><p>No seu iPhone: Ajustes, seu nome, Assinaturas. Você continua com o Plus até o fim do período pago.</p></details>
+<details><summary>Tenho um iPhone novo. Cadê o meu Plus?</summary><p>Abra o Walklight Plus nos ajustes do app e toque em “Restaurar”.</p></details>
+<details><summary>Como apago tudo?</summary><p>Apague o app. Seus passeios, fotos e ajustes vão junto.</p></details>
+<footer>Publicado por Muhammed Yusuf Güven. Última alteração: 25 de dezembro de 2026.</footer></article>
+<article data-l="ja" lang="ja" dir="ltr">
+<h1>ヘルプ</h1><p class="lead">ご質問、ご意見、うまく動かないことがあれば、ご連絡ください：<a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>時間はどうやって変えますか？</summary><p>画面の下にある時計をタップして、指をスライドします。設定の「地図」で別の方法も選べます。</p></details>
+<details><summary>別の場所から始めるには？</summary><p>地図を長押しします。または、見出しの下の地名をタップして、街や住所を検索します。</p></details>
+<details><summary>インターネットなしでも使えますか？</summary><p>はい、一度開いた街なら使えます。接続が必要なのは住所の検索だけです。</p></details>
+<details><summary>場所が足りない、間違っているときは？</summary><p>場所の情報はOpenStreetMapとWikidataから来ています。どなたでも修正でき、しばらくするとアプリにも反映されます。</p></details>
+<details><summary>時間はどのくらい正確ですか？</summary><p>すべて目安です。車は日中の交通量、公共交通機関は各停留所での一般的な待ち時間をもとにしています。時刻表は含まれません。</p></details>
+<details><summary>Walklight Plusを解約するには？</summary><p>iPhoneの「設定」で自分の名前をタップし、「サブスクリプション」を開きます。支払い済みの期間が終わるまでPlusを使えます。</p></details>
+<details><summary>iPhoneを新しくしました。Plusはどこですか？</summary><p>アプリの設定でWalklight Plusを開き、「復元」をタップしてください。</p></details>
+<details><summary>すべて削除するには？</summary><p>アプリを削除してください。記録、写真、設定も一緒に消えます。</p></details>
+<footer>公開元：Muhammed Yusuf Güven。最終更新：2026年12月25日。</footer></article>
+<article data-l="ko" lang="ko" dir="ltr">
+<h1>도움말</h1><p class="lead">궁금한 점, 제안, 작동하지 않는 것이 있으면 연락해 주세요: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>시간은 어떻게 바꾸나요?</summary><p>화면 아래의 시계를 누른 뒤 손가락으로 밀어 보세요. 설정의 ‘지도’에서 다른 방법을 고를 수 있습니다.</p></details>
+<details><summary>다른 곳에서 시작하려면?</summary><p>지도를 길게 누르세요. 또는 제목 아래의 장소 이름을 눌러 도시나 주소를 검색하세요.</p></details>
+<details><summary>인터넷 없이도 되나요?</summary><p>네, 이미 열어 본 도시라면 됩니다. 주소 검색에만 연결이 필요합니다.</p></details>
+<details><summary>장소가 없거나 틀렸어요. 어떻게 하나요?</summary><p>장소 정보는 OpenStreetMap과 Wikidata에서 옵니다. 그곳에서 누구나 고칠 수 있고, 얼마 뒤 앱에도 반영됩니다.</p></details>
+<details><summary>시간은 얼마나 정확한가요?</summary><p>모두 추정치입니다. 자동차는 낮 시간의 교통량을, 대중교통은 정류장마다 보통의 대기 시간을 가정합니다. 시간표는 반영되지 않습니다.</p></details>
+<details><summary>Walklight Plus는 어떻게 해지하나요?</summary><p>iPhone의 설정에서 본인 이름을 누르고 ‘구독’을 여세요. 결제한 기간이 끝날 때까지 Plus를 쓸 수 있습니다.</p></details>
+<details><summary>iPhone을 새로 샀어요. Plus는 어디 있나요?</summary><p>앱 설정에서 Walklight Plus를 열고 ‘복원’을 누르세요.</p></details>
+<details><summary>모두 삭제하려면?</summary><p>앱을 삭제하세요. 여행, 사진, 설정도 함께 사라집니다.</p></details>
+<footer>게시자: Muhammed Yusuf Güven. 마지막 변경: 2026년 12월 25일.</footer></article>
+<article data-l="zh-Hans" lang="zh-Hans" dir="ltr">
+<h1>帮助</h1><p class="lead">有问题、有想法，或者哪里不能用？请联系我们：<a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>怎样更改时间？</summary><p>点按屏幕底部的时钟，然后滑动手指。也可以在设置的“地图”中选择其他方式。</p></details>
+<details><summary>怎样从别的地方出发？</summary><p>在地图上长按。或者点按标题下面的地名，搜索城市或地址。</p></details>
+<details><summary>没有网络能用吗？</summary><p>可以，所有打开过的城市都能用。只有搜索地址需要网络连接。</p></details>
+<details><summary>有地点缺失或有误，怎么办？</summary><p>地点来自 OpenStreetMap 和 Wikidata。任何人都可以在那里更正，过一段时间 App 里也会更新。</p></details>
+<details><summary>时间有多准确？</summary><p>都是估算。开车按白天路况计算，公共交通按每站的正常等候时间计算，不含时刻表。</p></details>
+<details><summary>怎样取消 Walklight Plus？</summary><p>在 iPhone 上打开“设置”，点按你的姓名，再点按“订阅”。在已付费的期限结束前，你仍可使用 Plus。</p></details>
+<details><summary>换了新 iPhone，我的 Plus 在哪里？</summary><p>在 App 的设置中打开 Walklight Plus，然后点按“恢复购买”。</p></details>
+<details><summary>怎样删除所有内容？</summary><p>删除 App。你的足迹、照片和设置会随之删除。</p></details>
+<footer>发布者：Muhammed Yusuf Güven。最后更改：2026年12月25日。</footer></article>
+<article data-l="nl" lang="nl" dir="ltr">
+<h1>Hulp</h1><p class="lead">Een vraag, een idee of werkt er iets niet? Schrijf ons: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Hoe verander ik de tijd?</summary><p>Tik op de klok onder in het scherm en schuif dan met je vinger. In de instellingen kun je onder “Kaart” een andere manier kiezen.</p></details>
+<details><summary>Hoe begin ik ergens anders?</summary><p>Houd je vinger op de kaart. Of tik op de naam onder de titel en zoek een stad of adres.</p></details>
+<details><summary>Werkt het zonder internet?</summary><p>Ja, in elke stad die je al eens hebt geopend. Alleen voor het zoeken van adressen is een verbinding nodig.</p></details>
+<details><summary>Er ontbreekt een plek of er klopt iets niet. Wat nu?</summary><p>De plekken komen uit OpenStreetMap en Wikidata. Iedereen kan ze daar verbeteren. Na een tijdje staat de verbetering ook in de app.</p></details>
+<details><summary>Hoe precies zijn de tijden?</summary><p>Het zijn schattingen. Voor de auto rekent de app met verkeer overdag, voor het openbaar vervoer met een gewone wachttijd bij elke halte. Dienstregelingen zitten er niet in.</p></details>
+<details><summary>Hoe zeg ik Walklight Plus op?</summary><p>Op je iPhone: Instellingen, je naam, Abonnementen. Je houdt Plus tot het einde van de periode waarvoor je hebt betaald.</p></details>
+<details><summary>Ik heb een nieuwe iPhone. Waar is mijn Plus?</summary><p>Open Walklight Plus in de instellingen van de app en tik op “Herstel”.</p></details>
+<details><summary>Hoe verwijder ik alles?</summary><p>Verwijder de app. Je uitstapjes, foto’s en instellingen verdwijnen mee.</p></details>
+<footer>Uitgegeven door Muhammed Yusuf Güven. Laatst gewijzigd op 25 december 2026.</footer></article>
+<article data-l="da" lang="da" dir="ltr">
+<h1>Hjælp</h1><p class="lead">Et spørgsmål, en idé eller noget, der ikke virker? Skriv til os: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Hvordan ændrer jeg tiden?</summary><p>Tryk på uret nederst på skærmen, og lad så fingeren glide. Du kan vælge en anden måde i indstillingerne under “Kort”.</p></details>
+<details><summary>Hvordan starter jeg et andet sted?</summary><p>Hold fingeren på kortet. Eller tryk på navnet under overskriften, og søg efter en by eller adresse.</p></details>
+<details><summary>Virker det uden internet?</summary><p>Ja, i alle byer, du allerede har åbnet. Kun søgning efter adresser kræver forbindelse.</p></details>
+<details><summary>Et sted mangler eller er forkert. Hvad gør jeg?</summary><p>Stederne kommer fra OpenStreetMap og Wikidata. Alle kan rette dem der. Efter et stykke tid er rettelsen også i appen.</p></details>
+<details><summary>Hvor præcise er tiderne?</summary><p>Det er skøn. I bil regner appen med trafik om dagen, og med offentlig transport med en almindelig ventetid ved hvert stoppested. Køreplaner er ikke med.</p></details>
+<details><summary>Hvordan opsiger jeg Walklight Plus?</summary><p>På din iPhone: Indstillinger, dit navn, Abonnementer. Du beholder Plus, til den periode, du har betalt for, er slut.</p></details>
+<details><summary>Jeg har fået ny iPhone. Hvor er min Plus?</summary><p>Åbn Walklight Plus i appens indstillinger, og tryk på “Gendan”.</p></details>
+<details><summary>Hvordan sletter jeg alt?</summary><p>Slet appen. Dine ture, fotos og indstillinger forsvinder med den.</p></details>
+<footer>Udgivet af Muhammed Yusuf Güven. Sidst ændret 25. december 2026.</footer></article>
+<article data-l="sv" lang="sv" dir="ltr">
+<h1>Hjälp</h1><p class="lead">En fråga, en idé eller något som inte fungerar? Skriv till oss: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Hur ändrar jag tiden?</summary><p>Tryck på klockan längst ned på skärmen och låt sedan fingret glida. Du kan välja ett annat sätt i inställningarna under ”Karta”.</p></details>
+<details><summary>Hur börjar jag någon annanstans?</summary><p>Håll fingret på kartan. Eller tryck på namnet under rubriken och sök efter en stad eller adress.</p></details>
+<details><summary>Fungerar det utan internet?</summary><p>Ja, i alla städer du redan har öppnat. Bara adressökningen behöver en anslutning.</p></details>
+<details><summary>En plats saknas eller är fel. Vad gör jag?</summary><p>Platserna kommer från OpenStreetMap och Wikidata. Där kan vem som helst rätta dem. Efter ett tag finns rättelsen också i appen.</p></details>
+<details><summary>Hur exakta är tiderna?</summary><p>De är uppskattningar. Med bil räknar appen med trafik på dagen och med kollektivtrafik med en vanlig väntetid vid varje hållplats. Tidtabeller ingår inte.</p></details>
+<details><summary>Hur säger jag upp Walklight Plus?</summary><p>På din iPhone: Inställningar, ditt namn, Prenumerationer. Du har kvar Plus tills den tid du betalat för är slut.</p></details>
+<details><summary>Jag har en ny iPhone. Var är mitt Plus?</summary><p>Öppna Walklight Plus i appens inställningar och tryck på ”Återställ”.</p></details>
+<details><summary>Hur raderar jag allt?</summary><p>Radera appen. Dina utflykter, bilder och inställningar försvinner med den.</p></details>
+<footer>Utgiven av Muhammed Yusuf Güven. Senast ändrad 25 december 2026.</footer></article>
+<article data-l="nb" lang="nb" dir="ltr">
+<h1>Hjelp</h1><p class="lead">Et spørsmål, en idé eller noe som ikke virker? Skriv til oss: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Hvordan endrer jeg tiden?</summary><p>Trykk på klokken nederst på skjermen, og la så fingeren gli. Du kan velge en annen måte i innstillingene under «Kart».</p></details>
+<details><summary>Hvordan starter jeg et annet sted?</summary><p>Hold fingeren på kartet. Eller trykk på navnet under overskriften og søk etter en by eller adresse.</p></details>
+<details><summary>Virker det uten internett?</summary><p>Ja, i alle byer du allerede har åpnet. Bare adressesøket trenger forbindelse.</p></details>
+<details><summary>Et sted mangler eller er feil. Hva gjør jeg?</summary><p>Stedene kommer fra OpenStreetMap og Wikidata. Der kan alle rette dem. Etter en stund er rettelsen også i appen.</p></details>
+<details><summary>Hvor nøyaktige er tidene?</summary><p>De er anslag. Med bil regner appen med trafikk på dagtid, og med kollektivtransport med vanlig ventetid ved hvert stopp. Rutetabeller er ikke med.</p></details>
+<details><summary>Hvordan sier jeg opp Walklight Plus?</summary><p>På iPhonen: Innstillinger, navnet ditt, Abonnementer. Du beholder Plus til tiden du har betalt for, er ute.</p></details>
+<details><summary>Jeg har fått ny iPhone. Hvor er Plus?</summary><p>Åpne Walklight Plus i innstillingene i appen og trykk på «Gjenopprett».</p></details>
+<details><summary>Hvordan sletter jeg alt?</summary><p>Slett appen. Turene, bildene og innstillingene dine forsvinner med den.</p></details>
+<footer>Utgitt av Muhammed Yusuf Güven. Sist endret 25. desember 2026.</footer></article>
+<article data-l="fi" lang="fi" dir="ltr">
+<h1>Apua</h1><p class="lead">Kysymys, idea tai jokin ei toimi? Kirjoita meille: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Miten vaihdan aikaa?</summary><p>Napauta näytön alareunan kelloa ja liu’uta sitten sormea. Voit valita toisen tavan asetuksista kohdasta ”Kartta”.</p></details>
+<details><summary>Miten aloitan jostain muualta?</summary><p>Pidä sormea kartalla. Tai napauta nimeä otsikon alla ja hae kaupunki tai osoite.</p></details>
+<details><summary>Toimiiko se ilman nettiä?</summary><p>Kyllä, jokaisessa kaupungissa, jonka olet jo avannut. Vain osoitteiden haku tarvitsee yhteyden.</p></details>
+<details><summary>Paikka puuttuu tai on väärin. Mitä teen?</summary><p>Paikat tulevat OpenStreetMapista ja Wikidatasta. Siellä kuka tahansa voi korjata ne. Korjaus tulee sovellukseen jonkin ajan kuluttua.</p></details>
+<details><summary>Kuinka tarkkoja ajat ovat?</summary><p>Ne ovat arvioita. Autolla sovellus olettaa päiväliikenteen ja joukkoliikenteessä tavallisen odotuksen joka pysäkillä. Aikatauluja se ei tunne.</p></details>
+<details><summary>Miten perun Walklight Plus -tilauksen?</summary><p>iPhonessasi: Asetukset, oma nimesi, Tilaukset. Plus on käytössäsi maksamasi ajan loppuun asti.</p></details>
+<details><summary>Minulla on uusi iPhone. Missä Plus on?</summary><p>Avaa Walklight Plus sovelluksen asetuksista ja napauta ”Palauta”.</p></details>
+<details><summary>Miten poistan kaiken?</summary><p>Poista sovellus. Retket, kuvat ja asetukset poistuvat sen mukana.</p></details>
+<footer>Julkaisija: Muhammed Yusuf Güven. Viimeksi muutettu 25. joulukuuta 2026.</footer></article>
+<article data-l="pt-PT" lang="pt-PT" dir="ltr">
+<h1>Ajuda</h1><p class="lead">Uma pergunta, uma ideia ou algo que não funciona? Escreva-nos: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Como mudo o tempo?</summary><p>Toque no relógio na parte de baixo do ecrã e depois deslize o dedo. Pode escolher outra forma nas definições, em “Mapa”.</p></details>
+<details><summary>Como começo noutro sítio?</summary><p>Mantenha o dedo no mapa. Ou toque no nome por baixo do título e procure uma cidade ou morada.</p></details>
+<details><summary>Funciona sem internet?</summary><p>Sim, em todas as cidades que já abriu. Só a pesquisa de moradas precisa de ligação.</p></details>
+<details><summary>Falta um lugar ou está errado. E agora?</summary><p>Os lugares vêm do OpenStreetMap e da Wikidata. Qualquer pessoa os pode corrigir lá. Passado algum tempo, a correção chega à app.</p></details>
+<details><summary>Os tempos são exatos?</summary><p>São estimativas. De carro, a app conta com o trânsito do dia; nos transportes públicos, com uma espera normal em cada paragem. Os horários não estão incluídos.</p></details>
+<details><summary>Como cancelo o Walklight Plus?</summary><p>No seu iPhone: Definições, o seu nome, Assinaturas. Fica com o Plus até ao fim do período que pagou.</p></details>
+<details><summary>Tenho um iPhone novo. Onde está o meu Plus?</summary><p>Abra Walklight Plus nas definições da app e toque em “Restaurar”.</p></details>
+<details><summary>Como apago tudo?</summary><p>Apague a app. Os seus passeios, fotografias e definições desaparecem com ela.</p></details>
+<footer>Publicado por Muhammed Yusuf Güven. Última alteração em 25 de dezembro de 2026.</footer></article>
+<article data-l="ca" lang="ca" dir="ltr">
+<h1>Ajuda</h1><p class="lead">Una pregunta, una idea o alguna cosa que no funciona? Escriu-nos: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Com canvio el temps?</summary><p>Toca el rellotge de la part de baix de la pantalla i després llisca el dit. Pots triar una altra manera a la configuració, a «Mapa».</p></details>
+<details><summary>Com començo en un altre lloc?</summary><p>Mantén el dit sobre el mapa. O toca el nom de sota el títol i cerca una ciutat o una adreça.</p></details>
+<details><summary>Funciona sense internet?</summary><p>Sí, a totes les ciutats que ja has obert. Només la cerca d’adreces necessita connexió.</p></details>
+<details><summary>Falta un lloc o està malament. Què faig?</summary><p>Els llocs venen d’OpenStreetMap i Wikidata. Allà tothom els pot corregir. Al cap d’un temps, la correcció arriba a l’app.</p></details>
+<details><summary>Són exactes els temps?</summary><p>Són estimacions. Amb cotxe, l’app compta amb el trànsit del dia; amb transport públic, amb una espera normal a cada parada. Els horaris no hi són inclosos.</p></details>
+<details><summary>Com cancel·lo Walklight Plus?</summary><p>Al teu iPhone: Configuració, el teu nom, Subscripcions. Conserves Plus fins al final del període que has pagat.</p></details>
+<details><summary>Tinc un iPhone nou. On és el meu Plus?</summary><p>Obre Walklight Plus a la configuració de l’app i toca «Restaura».</p></details>
+<details><summary>Com ho esborro tot?</summary><p>Esborra l’app. Les teves sortides, fotos i configuració desapareixen amb ella.</p></details>
+<footer>Publicat per Muhammed Yusuf Güven. Última modificació: 25 de desembre del 2026.</footer></article>
+<article data-l="ro" lang="ro" dir="ltr">
+<h1>Ajutor</h1><p class="lead">O întrebare, o idee sau ceva care nu merge? Scrie-ne: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Cum schimb timpul?</summary><p>Atinge ceasul din partea de jos a ecranului, apoi glisează cu degetul. Poți alege alt mod în configurări, la „Hartă”.</p></details>
+<details><summary>Cum pornesc din alt loc?</summary><p>Ține degetul pe hartă. Sau atinge numele de sub titlu și caută un oraș ori o adresă.</p></details>
+<details><summary>Merge fără internet?</summary><p>Da, în fiecare oraș pe care l-ai deschis deja. Doar căutarea adreselor are nevoie de conexiune.</p></details>
+<details><summary>Un loc lipsește sau este greșit. Ce fac?</summary><p>Locurile vin din OpenStreetMap și Wikidata. Oricine le poate corecta acolo. După o vreme, corectura ajunge și în aplicație.</p></details>
+<details><summary>Cât de exacte sunt duratele?</summary><p>Sunt estimări. Cu mașina, aplicația ia în calcul traficul de zi, iar cu transportul public o așteptare obișnuită la fiecare stație. Orarele nu sunt incluse.</p></details>
+<details><summary>Cum anulez Walklight Plus?</summary><p>Pe iPhone: Configurări, numele tău, Abonamente. Păstrezi Plus până la sfârșitul perioadei plătite.</p></details>
+<details><summary>Am un iPhone nou. Unde este Plus?</summary><p>Deschide Walklight Plus în configurările aplicației și atinge „Restaurează”.</p></details>
+<details><summary>Cum șterg totul?</summary><p>Șterge aplicația. Excursiile, fotografiile și configurările dispar odată cu ea.</p></details>
+<footer>Publicat de Muhammed Yusuf Güven. Ultima modificare: 25 decembrie 2026.</footer></article>
+<article data-l="hr" lang="hr" dir="ltr">
+<h1>Pomoć</h1><p class="lead">Pitanje, ideja ili nešto ne radi? Piši nam: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Kako mijenjam vrijeme?</summary><p>Dodirni sat na dnu zaslona, a zatim povuci prstom. Drugi način možeš odabrati u postavkama, pod „Karta”.</p></details>
+<details><summary>Kako krećem s nekog drugog mjesta?</summary><p>Zadrži prst na karti. Ili dodirni ime ispod naslova i potraži grad ili adresu.</p></details>
+<details><summary>Radi li bez interneta?</summary><p>Da, u svakom gradu koji već imaš otvoren. Samo pretraga adresa treba vezu.</p></details>
+<details><summary>Neko mjesto nedostaje ili je pogrešno. Što sad?</summary><p>Mjesta dolaze iz OpenStreetMapa i Wikidate. Ondje ih svatko može ispraviti. Ispravak nakon nekog vremena stiže i u aplikaciju.</p></details>
+<details><summary>Koliko su vremena točna?</summary><p>To su procjene. Za auto aplikacija računa s dnevnim prometom, a za javni prijevoz s uobičajenim čekanjem na svakoj stanici. Vozni redovi nisu uključeni.</p></details>
+<details><summary>Kako otkazujem Walklight Plus?</summary><p>Na iPhoneu: Postavke, tvoje ime, Pretplate. Plus ti ostaje do kraja plaćenog razdoblja.</p></details>
+<details><summary>Imam novi iPhone. Gdje je moj Plus?</summary><p>Otvori Walklight Plus u postavkama aplikacije i dodirni „Vrati kupnju”.</p></details>
+<details><summary>Kako brišem sve?</summary><p>Obriši aplikaciju. Izleti, fotografije i postavke nestaju s njom.</p></details>
+<footer>Izdavač: Muhammed Yusuf Güven. Zadnja izmjena: 25. prosinca 2026.</footer></article>
+<article data-l="cs" lang="cs" dir="ltr">
+<h1>Nápověda</h1><p class="lead">Máte dotaz, nápad nebo něco nefunguje? Napište nám: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Jak změním čas?</summary><p>Klepněte na hodiny dole na displeji a pak posuňte prst. Jiný způsob si můžete vybrat v nastavení, v části „Mapa“.</p></details>
+<details><summary>Jak začnu jinde?</summary><p>Podržte prst na mapě. Nebo klepněte na název pod nadpisem a vyhledejte město nebo adresu.</p></details>
+<details><summary>Funguje to bez internetu?</summary><p>Ano, v každém městě, které jste už otevřeli. Připojení potřebuje jen hledání adres.</p></details>
+<details><summary>Nějaké místo chybí nebo je špatně. Co teď?</summary><p>Místa pocházejí z OpenStreetMap a Wikidat. Opravit je tam může každý. Oprava se po čase objeví i v aplikaci.</p></details>
+<details><summary>Jak přesné jsou časy?</summary><p>Jsou to odhady. U auta aplikace počítá s denním provozem, u veřejné dopravy s běžným čekáním na každé zastávce. Jízdní řády v ní nejsou.</p></details>
+<details><summary>Jak zruším Walklight Plus?</summary><p>V iPhonu: Nastavení, vaše jméno, Předplatná. Plus vám zůstane do konce zaplaceného období.</p></details>
+<details><summary>Mám nový iPhone. Kde je moje Plus?</summary><p>Otevřete Walklight Plus v nastavení aplikace a klepněte na „Obnovit nákup“.</p></details>
+<details><summary>Jak všechno smažu?</summary><p>Smažte aplikaci. Výlety, fotky a nastavení zmizí s ní.</p></details>
+<footer>Vydavatel: Muhammed Yusuf Güven. Poslední změna: 25. prosince 2026.</footer></article>
+<article data-l="sk" lang="sk" dir="ltr">
+<h1>Pomoc</h1><p class="lead">Máte otázku, nápad alebo niečo nefunguje? Napíšte nám: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Ako zmením čas?</summary><p>Ťuknite na hodiny dole na displeji a potom posuňte prst. Iný spôsob si môžete vybrať v nastaveniach, v časti „Mapa“.</p></details>
+<details><summary>Ako začnem inde?</summary><p>Podržte prst na mape. Alebo ťuknite na názov pod nadpisom a vyhľadajte mesto alebo adresu.</p></details>
+<details><summary>Funguje to bez internetu?</summary><p>Áno, v každom meste, ktoré ste už otvorili. Pripojenie potrebuje iba hľadanie adries.</p></details>
+<details><summary>Niektoré miesto chýba alebo je nesprávne. Čo teraz?</summary><p>Miesta pochádzajú z OpenStreetMap a Wikidata. Opraviť ich tam môže každý. Oprava sa po čase objaví aj v aplikácii.</p></details>
+<details><summary>Aké presné sú časy?</summary><p>Sú to odhady. Pri aute aplikácia ráta s dennou premávkou, pri verejnej doprave s bežným čakaním na každej zastávke. Cestovné poriadky v nej nie sú.</p></details>
+<details><summary>Ako zruším Walklight Plus?</summary><p>V iPhone: Nastavenia, vaše meno, Predplatné. Plus vám zostane do konca zaplateného obdobia.</p></details>
+<details><summary>Mám nový iPhone. Kde je moje Plus?</summary><p>Otvorte Walklight Plus v nastaveniach aplikácie a ťuknite na „Obnoviť nákup“.</p></details>
+<details><summary>Ako všetko vymažem?</summary><p>Vymažte aplikáciu. Výlety, fotky a nastavenia zmiznú s ňou.</p></details>
+<footer>Vydavateľ: Muhammed Yusuf Güven. Posledná zmena: 25. decembra 2026.</footer></article>
+<article data-l="sl" lang="sl" dir="ltr">
+<h1>Pomoč</h1><p class="lead">Vprašanje, ideja ali nekaj ne deluje? Pišite nam: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Kako spremenim čas?</summary><p>Tapnite uro na dnu zaslona in nato povlecite prst. Drug način lahko izberete v nastavitvah pod »Zemljevid«.</p></details>
+<details><summary>Kako začnem drugje?</summary><p>Zadržite prst na zemljevidu. Ali pa tapnite ime pod naslovom in poiščite mesto ali naslov.</p></details>
+<details><summary>Ali deluje brez interneta?</summary><p>Da, v vsakem mestu, ki ste ga že odprli. Povezavo potrebuje samo iskanje naslovov.</p></details>
+<details><summary>Kakšen kraj manjka ali je napačen. Kaj zdaj?</summary><p>Kraji so iz OpenStreetMapa in Wikidata. Tam jih lahko popravi vsakdo. Popravek čez nekaj časa pride tudi v aplikacijo.</p></details>
+<details><summary>Kako točni so časi?</summary><p>So ocene. Pri avtu aplikacija upošteva dnevni promet, pri javnem prevozu pa običajno čakanje na vsaki postaji. Vozni redi niso vključeni.</p></details>
+<details><summary>Kako prekličem Walklight Plus?</summary><p>Na iPhonu: Nastavitve, vaše ime, Naročnine. Plus vam ostane do konca plačanega obdobja.</p></details>
+<details><summary>Imam nov iPhone. Kje je moj Plus?</summary><p>V nastavitvah aplikacije odprite Walklight Plus in tapnite »Obnovi nakup«.</p></details>
+<details><summary>Kako izbrišem vse?</summary><p>Izbrišite aplikacijo. Izleti, fotografije in nastavitve izginejo z njo.</p></details>
+<footer>Izdajatelj: Muhammed Yusuf Güven. Zadnja sprememba: 25. december 2026.</footer></article>
+<article data-l="pl" lang="pl" dir="ltr">
+<h1>Pomoc</h1><p class="lead">Pytanie, pomysł albo coś nie działa? Napisz do nas: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Jak zmienić czas?</summary><p>Stuknij zegar na dole ekranu, a potem przesuń palcem. Inny sposób możesz wybrać w ustawieniach, w części „Mapa”.</p></details>
+<details><summary>Jak zacząć gdzie indziej?</summary><p>Przytrzymaj palec na mapie. Albo stuknij nazwę pod tytułem i wyszukaj miasto lub adres.</p></details>
+<details><summary>Czy działa bez internetu?</summary><p>Tak, w każdym mieście otwartym już wcześniej. Tylko wyszukiwanie adresów wymaga połączenia.</p></details>
+<details><summary>Brakuje jakiegoś miejsca albo jest błędne. Co robić?</summary><p>Miejsca pochodzą z OpenStreetMap i Wikidanych. Każdy może je tam poprawić. Po pewnym czasie poprawka trafia do aplikacji.</p></details>
+<details><summary>Jak dokładne są czasy?</summary><p>To szacunki. Dla auta aplikacja przyjmuje ruch w ciągu dnia, dla komunikacji miejskiej zwykłe czekanie na każdym przystanku. Rozkłady jazdy nie są uwzględnione.</p></details>
+<details><summary>Jak anulować Walklight Plus?</summary><p>Na iPhonie: Ustawienia, Twoje nazwisko, Subskrypcje. Plus zostaje do końca opłaconego okresu.</p></details>
+<details><summary>Mam nowego iPhone’a. Gdzie jest mój Plus?</summary><p>Otwórz Walklight Plus w ustawieniach aplikacji i stuknij „Przywróć zakup”.</p></details>
+<details><summary>Jak usunąć wszystko?</summary><p>Usuń aplikację. Wycieczki, zdjęcia i ustawienia znikną razem z nią.</p></details>
+<footer>Wydawca: Muhammed Yusuf Güven. Ostatnia zmiana: 25 grudnia 2026.</footer></article>
+<article data-l="hu" lang="hu" dir="ltr">
+<h1>Súgó</h1><p class="lead">Kérdésed vagy ötleted van, vagy valami nem működik? Írj nekünk: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Hogyan állítom át az időt?</summary><p>Koppints a képernyő alján az órára, majd húzd az ujjad. Más módot is választhatsz a beállításokban, a „Térkép” részben.</p></details>
+<details><summary>Hogyan indulok máshonnan?</summary><p>Tartsd az ujjad a térképen. Vagy koppints a cím alatti névre, és keress rá egy városra vagy címre.</p></details>
+<details><summary>Működik internet nélkül?</summary><p>Igen, minden városban, amelyet már megnyitottál. Csak a címek kereséséhez kell kapcsolat.</p></details>
+<details><summary>Egy hely hiányzik vagy hibás. Mit tegyek?</summary><p>A helyek az OpenStreetMapből és a Wikidatából származnak. Ott bárki kijavíthatja őket. A javítás egy idő után az appba is megérkezik.</p></details>
+<details><summary>Mennyire pontosak az idők?</summary><p>Ezek becslések. Autónál az app nappali forgalommal, tömegközlekedésnél minden megállóban szokásos várakozással számol. A menetrendek nincsenek benne.</p></details>
+<details><summary>Hogyan mondom le a Plus előfizetést?</summary><p>Az iPhone-odon: Beállítások, a neved, Előfizetések. A Plus a kifizetett időszak végéig megmarad.</p></details>
+<details><summary>Új iPhone-om van. Hol a Plus?</summary><p>Nyisd meg a Walklight Plus részt az app beállításaiban, és koppints a „Visszaállítás” gombra.</p></details>
+<details><summary>Hogyan törlök mindent?</summary><p>Töröld az appot. A kirándulásaid, fotóid és beállításaid vele együtt eltűnnek.</p></details>
+<footer>Kiadó: Muhammed Yusuf Güven. Utolsó módosítás: 2026. december 25.</footer></article>
+<article data-l="ru" lang="ru" dir="ltr">
+<h1>Помощь</h1><p class="lead">Есть вопрос, идея или что-то не работает? Напишите нам: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Как изменить время?</summary><p>Коснитесь часов внизу экрана, а затем проведите пальцем. Другой способ можно выбрать в настройках, в разделе «Карта».</p></details>
+<details><summary>Как начать из другого места?</summary><p>Удерживайте палец на карте. Или коснитесь названия под заголовком и найдите город или адрес.</p></details>
+<details><summary>Работает ли без интернета?</summary><p>Да, в каждом городе, который вы уже открывали. Подключение нужно только для поиска адресов.</p></details>
+<details><summary>Какого-то места нет или оно указано неверно. Что делать?</summary><p>Места берутся из OpenStreetMap и Wikidata. Там их может исправить каждый. Через некоторое время исправление появится и в приложении.</p></details>
+<details><summary>Насколько точно время?</summary><p>Это оценка. Для машины приложение учитывает дневное движение, для транспорта обычное ожидание на каждой остановке. Расписания не учитываются.</p></details>
+<details><summary>Как отменить Walklight Plus?</summary><p>На iPhone: Настройки, ваше имя, Подписки. Plus останется у вас до конца оплаченного срока.</p></details>
+<details><summary>У меня новый iPhone. Где мой Plus?</summary><p>Откройте Walklight Plus в настройках приложения и коснитесь «Восстановить».</p></details>
+<details><summary>Как удалить всё?</summary><p>Удалите приложение. Прогулки, фотографии и настройки исчезнут вместе с ним.</p></details>
+<footer>Издатель: Muhammed Yusuf Güven. Последнее изменение: 25 декабря 2026 г.</footer></article>
+<article data-l="uk" lang="uk" dir="ltr">
+<h1>Допомога</h1><p class="lead">Маєте запитання, ідею або щось не працює? Напишіть нам: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Як змінити час?</summary><p>Торкніться годинника внизу екрана, а потім проведіть пальцем. Інший спосіб можна вибрати в параметрах, у розділі «Карта».</p></details>
+<details><summary>Як почати з іншого місця?</summary><p>Утримуйте палець на карті. Або торкніться назви під заголовком і знайдіть місто чи адресу.</p></details>
+<details><summary>Чи працює без інтернету?</summary><p>Так, у кожному місті, яке ви вже відкривали. З’єднання потрібне лише для пошуку адрес.</p></details>
+<details><summary>Якогось місця немає або воно вказане неправильно. Що робити?</summary><p>Місця беруться з OpenStreetMap і Wikidata. Там їх може виправити кожен. Згодом виправлення з’явиться і в застосунку.</p></details>
+<details><summary>Наскільки точний час?</summary><p>Це оцінка. Для авто застосунок враховує денний рух, для громадського транспорту звичайне очікування на кожній зупинці. Розклади не враховано.</p></details>
+<details><summary>Як скасувати Walklight Plus?</summary><p>На iPhone: Параметри, ваше ім’я, Підписки. Plus залишиться у вас до кінця оплаченого періоду.</p></details>
+<details><summary>У мене новий iPhone. Де мій Plus?</summary><p>Відкрийте Walklight Plus у параметрах застосунку й торкніться «Відновити».</p></details>
+<details><summary>Як видалити все?</summary><p>Видаліть застосунок. Прогулянки, фото й параметри зникнуть разом із ним.</p></details>
+<footer>Видавець: Muhammed Yusuf Güven. Остання зміна: 25 грудня 2026 р.</footer></article>
+<article data-l="el" lang="el" dir="ltr">
+<h1>Βοήθεια</h1><p class="lead">Μια ερώτηση, μια ιδέα ή κάτι που δεν λειτουργεί; Γράψτε μας: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Πώς αλλάζω τον χρόνο;</summary><p>Πατήστε το ρολόι στο κάτω μέρος της οθόνης και μετά σύρετε το δάχτυλό σας. Μπορείτε να διαλέξετε άλλον τρόπο στις ρυθμίσεις, στο «Χάρτης».</p></details>
+<details><summary>Πώς ξεκινώ από αλλού;</summary><p>Κρατήστε το δάχτυλο πάνω στον χάρτη. Ή πατήστε το όνομα κάτω από τον τίτλο και αναζητήστε μια πόλη ή διεύθυνση.</p></details>
+<details><summary>Λειτουργεί χωρίς ίντερνετ;</summary><p>Ναι, σε κάθε πόλη που έχετε ήδη ανοίξει. Μόνο η αναζήτηση διευθύνσεων χρειάζεται σύνδεση.</p></details>
+<details><summary>Ένα μέρος λείπει ή είναι λάθος. Τι κάνω;</summary><p>Τα μέρη προέρχονται από το OpenStreetMap και το Wikidata. Εκεί μπορεί να τα διορθώσει ο καθένας. Μετά από λίγο καιρό η διόρθωση φτάνει και στην εφαρμογή.</p></details>
+<details><summary>Πόσο ακριβείς είναι οι χρόνοι;</summary><p>Είναι εκτιμήσεις. Με το αυτοκίνητο η εφαρμογή υπολογίζει κίνηση ημέρας και με τις συγκοινωνίες μια συνηθισμένη αναμονή σε κάθε στάση. Τα δρομολόγια δεν περιλαμβάνονται.</p></details>
+<details><summary>Πώς ακυρώνω το Walklight Plus;</summary><p>Στο iPhone σας: Ρυθμίσεις, το όνομά σας, Συνδρομές. Κρατάτε το Plus μέχρι το τέλος της περιόδου που πληρώσατε.</p></details>
+<details><summary>Έχω νέο iPhone. Πού είναι το Plus μου;</summary><p>Ανοίξτε το Walklight Plus στις ρυθμίσεις της εφαρμογής και πατήστε «Επαναφορά».</p></details>
+<details><summary>Πώς διαγράφω τα πάντα;</summary><p>Διαγράψτε την εφαρμογή. Οι εκδρομές, οι φωτογραφίες και οι ρυθμίσεις φεύγουν μαζί της.</p></details>
+<footer>Εκδότης: Muhammed Yusuf Güven. Τελευταία αλλαγή: 25 Δεκεμβρίου 2026.</footer></article>
+<article data-l="he" lang="he" dir="rtl">
+<h1>עזרה</h1><p class="lead">יש שאלה, רעיון או משהו שלא עובד? כתבו לנו: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>איך משנים את הזמן?</summary><p>הקישו על השעון בתחתית המסך ואז החליקו את האצבע. אפשר לבחור דרך אחרת בהגדרות, תחת ”מפה“.</p></details>
+<details><summary>איך מתחילים ממקום אחר?</summary><p>החזיקו אצבע על המפה. או הקישו על השם שמתחת לכותרת וחפשו עיר או כתובת.</p></details>
+<details><summary>זה עובד בלי אינטרנט?</summary><p>כן, בכל עיר שכבר פתחתם. רק חיפוש כתובות דורש חיבור.</p></details>
+<details><summary>מקום חסר או שגוי. מה עושים?</summary><p>המקומות מגיעים מ־OpenStreetMap ומ־Wikidata. שם כל אחד יכול לתקן אותם. אחרי זמן מה התיקון מגיע גם לאפליקציה.</p></details>
+<details><summary>כמה מדויקים הזמנים?</summary><p>אלה הערכות. ברכב האפליקציה מחשבת תנועה של שעות היום, ובתחבורה ציבורית המתנה רגילה בכל תחנה. לוחות זמנים לא כלולים.</p></details>
+<details><summary>איך מבטלים את Walklight Plus?</summary><p>ב־iPhone: הגדרות, השם שלכם, מינויים. Plus נשאר אצלכם עד סוף התקופה ששילמתם עליה.</p></details>
+<details><summary>יש לי iPhone חדש. איפה ה־Plus שלי?</summary><p>פתחו את Walklight Plus בהגדרות האפליקציה והקישו על ”שחזור“.</p></details>
+<details><summary>איך מוחקים הכול?</summary><p>מחקו את האפליקציה. הטיולים, התמונות וההגדרות יימחקו איתה.</p></details>
+<footer>מפרסם: Muhammed Yusuf Güven. שינוי אחרון: 25 בדצמבר 2026.</footer></article>
+<article data-l="ar" lang="ar" dir="rtl">
+<h1>المساعدة</h1><p class="lead">هل لديك سؤال أو فكرة أو شيء لا يعمل؟ اكتب إلينا: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>كيف أغيّر الوقت؟</summary><p>اضغط على الساعة أسفل الشاشة ثم حرّك إصبعك. يمكنك اختيار طريقة أخرى في الإعدادات، ضمن «الخريطة».</p></details>
+<details><summary>كيف أبدأ من مكان آخر؟</summary><p>اضغط مطولًا على الخريطة. أو اضغط على الاسم تحت العنوان وابحث عن مدينة أو عنوان.</p></details>
+<details><summary>هل يعمل بلا إنترنت؟</summary><p>نعم، في كل مدينة سبق أن فتحتها. البحث عن العناوين وحده يحتاج إلى اتصال.</p></details>
+<details><summary>مكان ناقص أو غير صحيح. ماذا أفعل؟</summary><p>تأتي الأماكن من OpenStreetMap وWikidata. يمكن لأي شخص تصحيحها هناك. بعد مدة يصل التصحيح إلى التطبيق أيضًا.</p></details>
+<details><summary>ما مدى دقة الأوقات؟</summary><p>هي تقديرات. للسيارة يحسب التطبيق حركة المرور في النهار، وللنقل العام انتظارًا معتادًا في كل محطة. جداول المواعيد غير مشمولة.</p></details>
+<details><summary>كيف ألغي Walklight Plus؟</summary><p>على iPhone: الإعدادات، اسمك، الاشتراكات. يبقى Plus لديك حتى نهاية المدة المدفوعة.</p></details>
+<details><summary>لدي iPhone جديد. أين Plus الخاص بي؟</summary><p>افتح Walklight Plus في إعدادات التطبيق واضغط على «استعادة».</p></details>
+<details><summary>كيف أحذف كل شيء؟</summary><p>احذف التطبيق. تُحذف معه نزهاتك وصورك وإعداداتك.</p></details>
+<footer>الناشر: Muhammed Yusuf Güven. آخر تعديل: 25 ديسمبر، 2026.</footer></article>
+<article data-l="hi" lang="hi" dir="ltr">
+<h1>मदद</h1><p class="lead">कोई सवाल, सुझाव या कुछ काम नहीं कर रहा? हमें लिखें: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>समय कैसे बदलूँ?</summary><p>स्क्रीन के नीचे घड़ी पर टैप करें, फिर उँगली खिसकाएँ। दूसरा तरीक़ा सेटिंग्ज़ में “नक़्शा” के अंदर चुना जा सकता है।</p></details>
+<details><summary>कहीं और से कैसे शुरू करूँ?</summary><p>नक़्शे पर उँगली दबाए रखें। या शीर्षक के नीचे लिखे नाम पर टैप करके कोई शहर या पता खोजें।</p></details>
+<details><summary>क्या यह बिना इंटरनेट के चलता है?</summary><p>हाँ, हर उस शहर में जिसे आप पहले खोल चुके हैं। सिर्फ़ पता खोजने के लिए कनेक्शन चाहिए।</p></details>
+<details><summary>कोई जगह नहीं है या ग़लत है। अब क्या?</summary><p>जगहें OpenStreetMap और Wikidata से आती हैं। वहाँ कोई भी उन्हें ठीक कर सकता है। कुछ समय बाद सुधार ऐप में भी आ जाता है।</p></details>
+<details><summary>समय कितना सटीक है?</summary><p>यह अनुमान है। कार के लिए ऐप दिन का ट्रैफ़िक मानता है, सार्वजनिक परिवहन के लिए हर स्टॉप पर सामान्य इंतज़ार। समय-सारणी शामिल नहीं है।</p></details>
+<details><summary>Walklight Plus कैसे रद्द करूँ?</summary><p>अपने iPhone पर: सेटिंग्ज़, आपका नाम, सब्सक्रिप्शन। जितने समय का भुगतान किया है, उतने समय तक Plus आपके पास रहता है।</p></details>
+<details><summary>मेरे पास नया iPhone है। मेरा Plus कहाँ है?</summary><p>ऐप की सेटिंग्ज़ में Walklight Plus खोलें और “बहाल करें” पर टैप करें।</p></details>
+<details><summary>सब कुछ कैसे मिटाऊँ?</summary><p>ऐप मिटा दें। आपकी सैर, फ़ोटो और सेटिंग्ज़ भी उसके साथ मिट जाती हैं।</p></details>
+<footer>प्रकाशक: Muhammed Yusuf Güven। आख़िरी बदलाव: 25 दिसंबर 2026।</footer></article>
+<article data-l="zh-Hant" lang="zh-Hant" dir="ltr">
+<h1>說明</h1><p class="lead">有問題、有想法，或哪裡不能用？寫信給我們：<a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>如何更改時間？</summary><p>點一下螢幕下方的時鐘，然後滑動手指。你可以在設定的「地圖」中選擇其他方式。</p></details>
+<details><summary>如何從別的地方出發？</summary><p>在地圖上按住不放。或點一下標題下方的地名，搜尋城市或地址。</p></details>
+<details><summary>沒有網路也能用嗎？</summary><p>可以，只要是你開啟過的城市都行。只有搜尋地址需要連線。</p></details>
+<details><summary>有地點缺少或錯誤，怎麼辦？</summary><p>地點來自 OpenStreetMap 和 Wikidata。任何人都可以在那裡修正。過一段時間，修正也會出現在 App 裡。</p></details>
+<details><summary>時間有多準確？</summary><p>這些是估計值。開車以白天的車流計算，大眾運輸以每站的一般等候時間計算。不包含時刻表。</p></details>
+<details><summary>如何取消 Walklight Plus？</summary><p>在 iPhone 上：設定、你的姓名、訂閱項目。付費期間結束前，Plus 都可以繼續使用。</p></details>
+<details><summary>我換了新 iPhone，我的 Plus 在哪裡？</summary><p>在 App 的設定中開啟 Walklight Plus，然後點一下「回復購買」。</p></details>
+<details><summary>如何刪除全部資料？</summary><p>刪除 App。你的足跡、照片和設定都會一起刪除。</p></details>
+<footer>發行者：Muhammed Yusuf Güven。最後更新：2026年12月25日。</footer></article>
+<article data-l="id" lang="id" dir="ltr">
+<h1>Bantuan</h1><p class="lead">Ada pertanyaan, ide, atau sesuatu yang tidak berfungsi? Tulis kepada kami: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Bagaimana cara mengubah waktu?</summary><p>Ketuk jam di bagian bawah layar, lalu geser jari Anda. Cara lain bisa dipilih di pengaturan, di bagian “Peta”.</p></details>
+<details><summary>Bagaimana cara mulai dari tempat lain?</summary><p>Tahan jari Anda di peta. Atau ketuk nama di bawah judul, lalu cari kota atau alamat.</p></details>
+<details><summary>Apakah bisa tanpa internet?</summary><p>Bisa, di setiap kota yang pernah Anda buka. Hanya pencarian alamat yang memerlukan koneksi.</p></details>
+<details><summary>Ada tempat yang tidak ada atau salah. Bagaimana?</summary><p>Tempat-tempat berasal dari OpenStreetMap dan Wikidata. Siapa pun bisa memperbaikinya di sana. Setelah beberapa waktu, perbaikan itu juga muncul di aplikasi.</p></details>
+<details><summary>Seberapa tepat waktunya?</summary><p>Waktunya berupa perkiraan. Untuk mobil, aplikasi memperhitungkan lalu lintas siang hari; untuk transportasi umum, waktu tunggu biasa di setiap halte. Jadwal tidak disertakan.</p></details>
+<details><summary>Bagaimana cara membatalkan Walklight Plus?</summary><p>Di iPhone Anda: Pengaturan, nama Anda, Langganan. Plus tetap berlaku sampai akhir masa yang sudah Anda bayar.</p></details>
+<details><summary>iPhone saya baru. Di mana Plus saya?</summary><p>Buka Walklight Plus di pengaturan aplikasi, lalu ketuk “Pulihkan”.</p></details>
+<details><summary>Bagaimana cara menghapus semuanya?</summary><p>Hapus aplikasi. Perjalanan, foto, dan pengaturan Anda ikut terhapus.</p></details>
+<footer>Diterbitkan oleh Muhammed Yusuf Güven. Terakhir diubah pada 25 Desember 2026.</footer></article>
+<article data-l="ms" lang="ms" dir="ltr">
+<h1>Bantuan</h1><p class="lead">Ada soalan, idea atau sesuatu yang tidak berfungsi? Tulis kepada kami: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Bagaimana hendak menukar masa?</summary><p>Ketik jam di bahagian bawah skrin, kemudian leret jari anda. Cara lain boleh dipilih dalam seting, di bawah “Peta”.</p></details>
+<details><summary>Bagaimana hendak bermula di tempat lain?</summary><p>Tahan jari anda pada peta. Atau ketik nama di bawah tajuk dan cari bandar atau alamat.</p></details>
+<details><summary>Adakah ia berfungsi tanpa internet?</summary><p>Ya, di setiap bandar yang pernah anda buka. Hanya carian alamat memerlukan sambungan.</p></details>
+<details><summary>Ada tempat yang tiada atau salah. Bagaimana?</summary><p>Tempat datang daripada OpenStreetMap dan Wikidata. Sesiapa sahaja boleh membetulkannya di sana. Selepas beberapa lama, pembetulan itu turut sampai ke app.</p></details>
+<details><summary>Sejauh mana tepatnya masa?</summary><p>Ini anggaran. Untuk kereta, app mengira trafik waktu siang; untuk pengangkutan awam, masa menunggu biasa di setiap hentian. Jadual waktu tidak disertakan.</p></details>
+<details><summary>Bagaimana hendak membatalkan Walklight Plus?</summary><p>Pada iPhone anda: Seting, nama anda, Langganan. Plus kekal sehingga akhir tempoh yang telah anda bayar.</p></details>
+<details><summary>Saya ada iPhone baharu. Di mana Plus saya?</summary><p>Buka Walklight Plus dalam seting app dan ketik “Pulihkan”.</p></details>
+<details><summary>Bagaimana hendak memadam semuanya?</summary><p>Padam app. Perjalanan, foto dan seting anda turut dipadam.</p></details>
+<footer>Diterbitkan oleh Muhammed Yusuf Güven. Kali terakhir diubah pada 25 Disember 2026.</footer></article>
+<article data-l="vi" lang="vi" dir="ltr">
+<h1>Trợ giúp</h1><p class="lead">Bạn có câu hỏi, ý tưởng hay gặp lỗi? Viết cho chúng tôi: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>Làm sao để đổi thời gian?</summary><p>Chạm vào đồng hồ ở cuối màn hình, rồi lướt ngón tay. Bạn có thể chọn cách khác trong phần cài đặt, mục “Bản đồ”.</p></details>
+<details><summary>Làm sao để bắt đầu từ nơi khác?</summary><p>Nhấn giữ trên bản đồ. Hoặc chạm vào tên bên dưới tiêu đề rồi tìm một thành phố hay địa chỉ.</p></details>
+<details><summary>Có dùng được khi không có internet không?</summary><p>Có, ở mọi thành phố bạn đã từng mở. Chỉ tìm địa chỉ mới cần kết nối.</p></details>
+<details><summary>Một địa điểm bị thiếu hoặc sai. Phải làm sao?</summary><p>Các địa điểm lấy từ OpenStreetMap và Wikidata. Ai cũng có thể sửa ở đó. Sau một thời gian, phần sửa cũng có trong ứng dụng.</p></details>
+<details><summary>Thời gian chính xác đến đâu?</summary><p>Đó là ước tính. Với ô tô, ứng dụng tính theo giao thông ban ngày; với phương tiện công cộng, tính thời gian chờ thông thường ở mỗi trạm. Không bao gồm lịch chạy.</p></details>
+<details><summary>Làm sao để hủy Walklight Plus?</summary><p>Trên iPhone: Cài đặt, tên của bạn, Đăng ký. Bạn vẫn có Plus đến hết thời gian đã trả tiền.</p></details>
+<details><summary>Tôi có iPhone mới. Plus của tôi ở đâu?</summary><p>Mở Walklight Plus trong phần cài đặt của ứng dụng và chạm vào “Khôi phục”.</p></details>
+<details><summary>Làm sao để xóa mọi thứ?</summary><p>Xóa ứng dụng. Các chuyến đi, ảnh và cài đặt của bạn cũng mất theo.</p></details>
+<footer>Phát hành bởi Muhammed Yusuf Güven. Sửa lần cuối: ngày 25 tháng 12, 2026.</footer></article>
+<article data-l="th" lang="th" dir="ltr">
+<h1>ช่วยเหลือ</h1><p class="lead">มีคำถาม ไอเดีย หรือมีอะไรใช้งานไม่ได้ เขียนถึงเรา: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>เปลี่ยนเวลาอย่างไร</summary><p>แตะนาฬิกาที่ด้านล่างของหน้าจอ แล้วเลื่อนนิ้ว เลือกวิธีอื่นได้ในการตั้งค่า ที่ “แผนที่”</p></details>
+<details><summary>เริ่มจากที่อื่นอย่างไร</summary><p>แตะค้างบนแผนที่ หรือแตะชื่อใต้หัวข้อ แล้วค้นหาเมืองหรือที่อยู่</p></details>
+<details><summary>ใช้ได้โดยไม่มีอินเทอร์เน็ตไหม</summary><p>ได้ ในทุกเมืองที่คุณเคยเปิดแล้ว มีเพียงการค้นหาที่อยู่ที่ต้องใช้การเชื่อมต่อ</p></details>
+<details><summary>สถานที่หายไปหรือไม่ถูกต้อง ทำอย่างไร</summary><p>สถานที่มาจาก OpenStreetMap และ Wikidata ใครก็แก้ไขได้ที่นั่น หลังจากนั้นไม่นาน การแก้ไขก็จะมาถึงแอปด้วย</p></details>
+<details><summary>เวลาแม่นยำแค่ไหน</summary><p>เป็นค่าประมาณ สำหรับรถยนต์แอปคิดตามการจราจรช่วงกลางวัน สำหรับขนส่งสาธารณะคิดเวลารอปกติที่ทุกป้าย ไม่รวมตารางเวลา</p></details>
+<details><summary>ยกเลิก Walklight Plus อย่างไร</summary><p>บน iPhone ของคุณ: การตั้งค่า ชื่อของคุณ การสมัครรับ คุณยังใช้ Plus ได้จนสิ้นสุดช่วงที่ชำระเงินไว้</p></details>
+<details><summary>ฉันมี iPhone เครื่องใหม่ Plus ของฉันอยู่ไหน</summary><p>เปิด Walklight Plus ในการตั้งค่าของแอป แล้วแตะ “กู้คืน”</p></details>
+<details><summary>ลบทุกอย่างอย่างไร</summary><p>ลบแอป ทริป รูปภาพ และการตั้งค่าของคุณจะหายไปด้วย</p></details>
+<footer>เผยแพร่โดย Muhammed Yusuf Güven แก้ไขล่าสุด 25 ธันวาคม ค.ศ. 2026</footer></article>
+<article data-l="ur" lang="ur" dir="rtl">
+<h1>مدد</h1><p class="lead">کوئی سوال، خیال یا کچھ کام نہیں کر رہا؟ ہمیں لکھیں: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>وقت کیسے بدلوں؟</summary><p>اسکرین کے نیچے گھڑی پر ٹیپ کریں، پھر انگلی سرکائیں۔ دوسرا طریقہ ترتیبات میں ”نقشہ“ کے تحت چنا جا سکتا ہے۔</p></details>
+<details><summary>کسی اور جگہ سے کیسے شروع کروں؟</summary><p>نقشے پر انگلی دبائے رکھیں۔ یا عنوان کے نیچے نام پر ٹیپ کر کے کوئی شہر یا پتہ تلاش کریں۔</p></details>
+<details><summary>کیا یہ انٹرنیٹ کے بغیر چلتی ہے؟</summary><p>جی ہاں، ہر اس شہر میں جو آپ پہلے کھول چکے ہیں۔ صرف پتے کی تلاش کے لیے کنکشن چاہیے۔</p></details>
+<details><summary>کوئی جگہ موجود نہیں یا غلط ہے۔ اب کیا کروں؟</summary><p>جگہیں OpenStreetMap اور Wikidata سے آتی ہیں۔ وہاں کوئی بھی انہیں درست کر سکتا ہے۔ کچھ عرصے بعد درستی ایپ میں بھی آ جاتی ہے۔</p></details>
+<details><summary>اوقات کتنے درست ہیں؟</summary><p>یہ اندازے ہیں۔ کار کے لیے ایپ دن کی ٹریفک فرض کرتی ہے، اور عوامی ٹرانسپورٹ کے لیے ہر اسٹاپ پر عام انتظار۔ ٹائم ٹیبل شامل نہیں۔</p></details>
+<details><summary>Walklight Plus کیسے منسوخ کروں؟</summary><p>اپنے iPhone پر: ترتیبات، آپ کا نام، سبسکرپشنز۔ جتنے عرصے کی ادائیگی کی ہے، Plus اس کے آخر تک آپ کے پاس رہتا ہے۔</p></details>
+<details><summary>میرے پاس نیا iPhone ہے۔ میرا Plus کہاں ہے؟</summary><p>ایپ کی ترتیبات میں Walklight Plus کھولیں اور ”بحال کریں“ پر ٹیپ کریں۔</p></details>
+<details><summary>سب کچھ کیسے حذف کروں؟</summary><p>ایپ حذف کریں۔ آپ کی سیریں، تصاویر اور ترتیبات بھی ساتھ حذف ہو جاتی ہیں۔</p></details>
+<footer>ناشر: Muhammed Yusuf Güven۔ آخری تبدیلی: 25 دسمبر، 2026۔</footer></article>
+<article data-l="bn" lang="bn" dir="ltr">
+<h1>সাহায্য</h1><p class="lead">কোনো প্রশ্ন, ভাবনা বা কিছু কাজ করছে না? আমাদের লিখুন: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>সময় কীভাবে বদলাব?</summary><p>স্ক্রিনের নিচে ঘড়িতে ট্যাপ করুন, তারপর আঙুল সরান। সেটিংসে “মানচিত্র”-এর নিচে অন্য উপায় বেছে নেওয়া যায়।</p></details>
+<details><summary>অন্য জায়গা থেকে কীভাবে শুরু করব?</summary><p>মানচিত্রে আঙুল চেপে ধরে রাখুন। অথবা শিরোনামের নিচের নামে ট্যাপ করে কোনো শহর বা ঠিকানা খুঁজুন।</p></details>
+<details><summary>ইন্টারনেট ছাড়া চলে?</summary><p>হ্যাঁ, আগে খোলা প্রতিটি শহরে চলে। শুধু ঠিকানা খুঁজতে সংযোগ লাগে।</p></details>
+<details><summary>কোনো জায়গা নেই বা ভুল আছে। কী করব?</summary><p>জায়গাগুলো আসে OpenStreetMap আর Wikidata থেকে। সেখানে যে কেউ ঠিক করতে পারেন। কিছুদিন পর সংশোধন অ্যাপেও চলে আসে।</p></details>
+<details><summary>সময় কতটা সঠিক?</summary><p>এগুলো আনুমানিক। গাড়ির জন্য অ্যাপ দিনের যানজট ধরে, গণপরিবহনের জন্য প্রতিটি স্টপে সাধারণ অপেক্ষা। সময়সূচি এতে নেই।</p></details>
+<details><summary>Walklight Plus কীভাবে বাতিল করব?</summary><p>আপনার iPhone-এ: সেটিংস, আপনার নাম, সাবস্ক্রিপশন। যত দিনের টাকা দিয়েছেন, তত দিন Plus থাকবে।</p></details>
+<details><summary>আমার নতুন iPhone। আমার Plus কোথায়?</summary><p>অ্যাপের সেটিংসে Walklight Plus খুলে “পুনরুদ্ধার করুন”-এ ট্যাপ করুন।</p></details>
+<details><summary>সব কীভাবে মুছব?</summary><p>অ্যাপটি মুছে ফেলুন। আপনার ভ্রমণ, ছবি আর সেটিংসও সঙ্গে মুছে যাবে।</p></details>
+<footer>প্রকাশক: Muhammed Yusuf Güven। শেষ পরিবর্তন: 25 ডিসেম্বর, 2026।</footer></article>
+<article data-l="mr" lang="mr" dir="ltr">
+<h1>मदत</h1><p class="lead">काही प्रश्न, कल्पना आहे किंवा काही चालत नाही? आम्हाला लिहा: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>वेळ कशी बदलू?</summary><p>स्क्रीनच्या खालच्या बाजूला घड्याळावर टॅप करा, मग बोट सरकवा. दुसरी पद्धत सेटिंग्जमध्ये “नकाशा” खाली निवडता येते.</p></details>
+<details><summary>दुसरीकडून कशी सुरुवात करू?</summary><p>नकाशावर बोट दाबून ठेवा. किंवा शीर्षकाखालच्या नावावर टॅप करून शहर किंवा पत्ता शोधा.</p></details>
+<details><summary>इंटरनेटशिवाय चालते का?</summary><p>हो, तुम्ही आधी उघडलेल्या प्रत्येक शहरात. फक्त पत्ता शोधण्यासाठी कनेक्शन लागते.</p></details>
+<details><summary>एखादे ठिकाण नाही किंवा चुकीचे आहे. काय करू?</summary><p>ठिकाणे OpenStreetMap आणि Wikidata मधून येतात. तिथे कोणीही ती दुरुस्त करू शकते. काही काळाने दुरुस्ती ॲपमध्येही येते.</p></details>
+<details><summary>वेळा किती अचूक आहेत?</summary><p>त्या अंदाजे आहेत. कारसाठी ॲप दिवसाची वाहतूक धरते, सार्वजनिक वाहतुकीसाठी प्रत्येक थांब्यावर नेहमीची प्रतीक्षा. वेळापत्रक समाविष्ट नाही.</p></details>
+<details><summary>Walklight Plus कसे रद्द करू?</summary><p>तुमच्या iPhone वर: सेटिंग्ज, तुमचे नाव, सबस्क्रिप्शन. पैसे भरलेला कालावधी संपेपर्यंत Plus तुमच्याकडे राहते.</p></details>
+<details><summary>माझ्याकडे नवीन iPhone आहे. माझे Plus कुठे आहे?</summary><p>ॲपच्या सेटिंग्जमध्ये Walklight Plus उघडा आणि “पुनर्स्थापित करा” वर टॅप करा.</p></details>
+<details><summary>सगळे कसे हटवू?</summary><p>ॲप हटवा. तुमच्या सहली, फोटो आणि सेटिंग्जही त्यासोबत हटतात.</p></details>
+<footer>प्रकाशक: Muhammed Yusuf Güven. शेवटचा बदल: 25 डिसेंबर, 2026.</footer></article>
+<article data-l="gu" lang="gu" dir="ltr">
+<h1>મદદ</h1><p class="lead">કોઈ પ્રશ્ન, વિચાર કે કંઈ કામ નથી કરતું? અમને લખો: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>સમય કેવી રીતે બદલું?</summary><p>સ્ક્રીનની નીચે ઘડિયાળ પર ટૅપ કરો, પછી આંગળી સરકાવો. બીજી રીત સેટિંગ્સમાં “નકશો” હેઠળ પસંદ કરી શકાય છે.</p></details>
+<details><summary>બીજી જગ્યાએથી કેવી રીતે શરૂ કરું?</summary><p>નકશા પર આંગળી દબાવી રાખો. અથવા શીર્ષક નીચેના નામ પર ટૅપ કરીને શહેર કે સરનામું શોધો.</p></details>
+<details><summary>ઇન્ટરનેટ વગર ચાલે છે?</summary><p>હા, તમે પહેલાં ખોલેલા દરેક શહેરમાં. ફક્ત સરનામું શોધવા કનેક્શન જોઈએ.</p></details>
+<details><summary>કોઈ સ્થળ નથી અથવા ખોટું છે. શું કરું?</summary><p>સ્થળો OpenStreetMap અને Wikidataમાંથી આવે છે. ત્યાં કોઈ પણ તેને સુધારી શકે છે. થોડા સમય પછી સુધારો ઍપમાં પણ આવે છે.</p></details>
+<details><summary>સમય કેટલો ચોક્કસ છે?</summary><p>તે અંદાજ છે. કાર માટે ઍપ દિવસનો ટ્રાફિક ધારે છે, જાહેર પરિવહન માટે દરેક સ્ટૉપ પર સામાન્ય રાહ. સમયપત્રક સામેલ નથી.</p></details>
+<details><summary>Walklight Plus કેવી રીતે રદ કરું?</summary><p>તમારા iPhone પર: સેટિંગ્સ, તમારું નામ, સબ્સ્ક્રિપ્શન. જેટલા સમયની ચુકવણી કરી છે તેના અંત સુધી Plus તમારી પાસે રહે છે.</p></details>
+<details><summary>મારી પાસે નવો iPhone છે. મારું Plus ક્યાં છે?</summary><p>ઍપના સેટિંગ્સમાં Walklight Plus ખોલો અને “પુનઃસ્થાપિત કરો” પર ટૅપ કરો.</p></details>
+<details><summary>બધું કેવી રીતે કાઢી નાખું?</summary><p>ઍપ કાઢી નાખો. તમારી સફર, ફોટા અને સેટિંગ્સ પણ સાથે નીકળી જાય છે.</p></details>
+<footer>પ્રકાશક: Muhammed Yusuf Güven. છેલ્લો ફેરફાર: 25 ડિસેમ્બર, 2026.</footer></article>
+<article data-l="pa" lang="pa" dir="ltr">
+<h1>ਮਦਦ</h1><p class="lead">ਕੋਈ ਸਵਾਲ, ਵਿਚਾਰ ਜਾਂ ਕੁਝ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ? ਸਾਨੂੰ ਲਿਖੋ: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>ਸਮਾਂ ਕਿਵੇਂ ਬਦਲਾਂ?</summary><p>ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਾਂ ਘੜੀ ’ਤੇ ਟੈਪ ਕਰੋ, ਫਿਰ ਉਂਗਲ ਸਰਕਾਓ। ਦੂਜਾ ਤਰੀਕਾ ਸੈਟਿੰਗਾਂ ਵਿੱਚ “ਨਕਸ਼ਾ” ਹੇਠਾਂ ਚੁਣਿਆ ਜਾ ਸਕਦਾ ਹੈ।</p></details>
+<details><summary>ਕਿਸੇ ਹੋਰ ਥਾਂ ਤੋਂ ਕਿਵੇਂ ਸ਼ੁਰੂ ਕਰਾਂ?</summary><p>ਨਕਸ਼ੇ ’ਤੇ ਉਂਗਲ ਦਬਾ ਕੇ ਰੱਖੋ। ਜਾਂ ਸਿਰਲੇਖ ਹੇਠਲੇ ਨਾਂ ’ਤੇ ਟੈਪ ਕਰਕੇ ਕੋਈ ਸ਼ਹਿਰ ਜਾਂ ਪਤਾ ਖੋਜੋ।</p></details>
+<details><summary>ਕੀ ਇਹ ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਚੱਲਦੀ ਹੈ?</summary><p>ਹਾਂ, ਹਰ ਉਸ ਸ਼ਹਿਰ ਵਿੱਚ ਜੋ ਤੁਸੀਂ ਪਹਿਲਾਂ ਖੋਲ੍ਹ ਚੁੱਕੇ ਹੋ। ਸਿਰਫ਼ ਪਤਾ ਖੋਜਣ ਲਈ ਕਨੈਕਸ਼ਨ ਚਾਹੀਦਾ ਹੈ।</p></details>
+<details><summary>ਕੋਈ ਥਾਂ ਨਹੀਂ ਹੈ ਜਾਂ ਗਲਤ ਹੈ। ਹੁਣ ਕੀ ਕਰਾਂ?</summary><p>ਥਾਵਾਂ OpenStreetMap ਅਤੇ Wikidata ਤੋਂ ਆਉਂਦੀਆਂ ਹਨ। ਉੱਥੇ ਕੋਈ ਵੀ ਇਨ੍ਹਾਂ ਨੂੰ ਠੀਕ ਕਰ ਸਕਦਾ ਹੈ। ਕੁਝ ਸਮੇਂ ਬਾਅਦ ਸੁਧਾਰ ਐਪ ਵਿੱਚ ਵੀ ਆ ਜਾਂਦਾ ਹੈ।</p></details>
+<details><summary>ਸਮਾਂ ਕਿੰਨਾ ਸਹੀ ਹੈ?</summary><p>ਇਹ ਅੰਦਾਜ਼ੇ ਹਨ। ਕਾਰ ਲਈ ਐਪ ਦਿਨ ਦਾ ਟ੍ਰੈਫ਼ਿਕ ਮੰਨਦੀ ਹੈ, ਜਨਤਕ ਆਵਾਜਾਈ ਲਈ ਹਰ ਸਟਾਪ ’ਤੇ ਆਮ ਉਡੀਕ। ਸਮਾਂ-ਸਾਰਣੀ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ।</p></details>
+<details><summary>Walklight Plus ਕਿਵੇਂ ਰੱਦ ਕਰਾਂ?</summary><p>ਆਪਣੇ iPhone ’ਤੇ: ਸੈਟਿੰਗਾਂ, ਤੁਹਾਡਾ ਨਾਂ, ਸਬਸਕ੍ਰਿਪਸ਼ਨਾਂ। ਜਿੰਨੇ ਸਮੇਂ ਦਾ ਭੁਗਤਾਨ ਕੀਤਾ ਹੈ, ਓਨੇ ਸਮੇਂ ਤੱਕ Plus ਤੁਹਾਡੇ ਕੋਲ ਰਹਿੰਦਾ ਹੈ।</p></details>
+<details><summary>ਮੇਰੇ ਕੋਲ ਨਵਾਂ iPhone ਹੈ। ਮੇਰਾ Plus ਕਿੱਥੇ ਹੈ?</summary><p>ਐਪ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ Walklight Plus ਖੋਲ੍ਹੋ ਅਤੇ “ਬਹਾਲ ਕਰੋ” ’ਤੇ ਟੈਪ ਕਰੋ।</p></details>
+<details><summary>ਸਭ ਕੁਝ ਕਿਵੇਂ ਮਿਟਾਵਾਂ?</summary><p>ਐਪ ਮਿਟਾ ਦਿਓ। ਤੁਹਾਡੀਆਂ ਸੈਰਾਂ, ਫ਼ੋਟੋਆਂ ਅਤੇ ਸੈਟਿੰਗਾਂ ਵੀ ਨਾਲ ਹੀ ਮਿਟ ਜਾਂਦੀਆਂ ਹਨ।</p></details>
+<footer>ਪ੍ਰਕਾਸ਼ਕ: Muhammed Yusuf Güven। ਆਖ਼ਰੀ ਤਬਦੀਲੀ: 25 ਦਸੰਬਰ 2026।</footer></article>
+<article data-l="or" lang="or" dir="ltr">
+<h1>ସହାୟତା</h1><p class="lead">କୌଣସି ପ୍ରଶ୍ନ, ଚିନ୍ତାଧାରା କିମ୍ବା କିଛି କାମ କରୁ ନାହିଁ? ଆମକୁ ଲେଖନ୍ତୁ: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>ସମୟ କିପରି ବଦଳାଇବି?</summary><p>ସ୍କ୍ରିନର ତଳେ ଥିବା ଘଣ୍ଟା ଉପରେ ଟାପ୍ କରନ୍ତୁ, ତାପରେ ଆଙ୍ଗୁଠି ଘୁଞ୍ଚାନ୍ତୁ। ଅନ୍ୟ ଉପାୟ ସେଟିଂସରେ “ମାନଚିତ୍ର” ତଳେ ବାଛିପାରିବେ।</p></details>
+<details><summary>ଅନ୍ୟ ସ୍ଥାନରୁ କିପରି ଆରମ୍ଭ କରିବି?</summary><p>ମାନଚିତ୍ର ଉପରେ ଆଙ୍ଗୁଠି ଦାବି ରଖନ୍ତୁ। କିମ୍ବା ଶୀର୍ଷକ ତଳେ ଥିବା ନାମ ଉପରେ ଟାପ୍ କରି ସହର କିମ୍ବା ଠିକଣା ଖୋଜନ୍ତୁ।</p></details>
+<details><summary>ଇଣ୍ଟରନେଟ୍ ବିନା ଚାଲେ କି?</summary><p>ହଁ, ଆପଣ ପୂର୍ବରୁ ଖୋଲିଥିବା ପ୍ରତ୍ୟେକ ସହରରେ। କେବଳ ଠିକଣା ଖୋଜିବା ପାଇଁ ସଂଯୋଗ ଦରକାର।</p></details>
+<details><summary>କୌଣସି ସ୍ଥାନ ନାହିଁ କିମ୍ବା ଭୁଲ୍ ଅଛି। କ’ଣ କରିବି?</summary><p>ସ୍ଥାନଗୁଡ଼ିକ OpenStreetMap ଏବଂ Wikidata ରୁ ଆସେ। ସେଠାରେ ଯେ କେହି ଏହାକୁ ଠିକ୍ କରିପାରିବେ। କିଛି ସମୟ ପରେ ସଂଶୋଧନ ଆପକୁ ମଧ୍ୟ ଆସେ।</p></details>
+<details><summary>ସମୟ କେତେ ସଠିକ୍?</summary><p>ଏହା ଆନୁମାନିକ। କାର୍ ପାଇଁ ଆପ୍ ଦିନର ଟ୍ରାଫିକ୍ ଧରେ, ସାଧାରଣ ପରିବହନ ପାଇଁ ପ୍ରତ୍ୟେକ ଷ୍ଟପରେ ସାଧାରଣ ଅପେକ୍ଷା। ସମୟ ସାରଣୀ ଅନ୍ତର୍ଭୁକ୍ତ ନୁହେଁ।</p></details>
+<details><summary>Walklight Plus କିପରି ବାତିଲ୍ କରିବି?</summary><p>ଆପଣଙ୍କ iPhone ରେ: ସେଟିଂସ୍, ଆପଣଙ୍କ ନାମ, ସବସ୍କ୍ରିପସନ୍। ଯେତେ ସମୟର ଦେୟ ଦେଇଛନ୍ତି, ତାହାର ଶେଷ ପର୍ଯ୍ୟନ୍ତ Plus ଆପଣଙ୍କ ପାଖରେ ରହେ।</p></details>
+<details><summary>ମୋ ପାଖରେ ନୂଆ iPhone ଅଛି। ମୋ Plus କେଉଁଠି?</summary><p>ଆପର ସେଟିଂସରେ Walklight Plus ଖୋଲନ୍ତୁ ଏବଂ “ପୁନଃସ୍ଥାପନ କରନ୍ତୁ” ଉପରେ ଟାପ୍ କରନ୍ତୁ।</p></details>
+<details><summary>ସବୁକିଛି କିପରି ଡିଲିଟ୍ କରିବି?</summary><p>ଆପ୍ ଡିଲିଟ୍ କରନ୍ତୁ। ଆପଣଙ୍କ ଯାତ୍ରା, ଫଟୋ ଏବଂ ସେଟିଂସ୍ ମଧ୍ୟ ତା ସହିତ ଚାଲିଯାଏ।</p></details>
+<footer>ପ୍ରକାଶକ: Muhammed Yusuf Güven। ଶେଷ ପରିବର୍ତ୍ତନ: 25 ଡିସେମ୍ବର 2026।</footer></article>
+<article data-l="ta" lang="ta" dir="ltr">
+<h1>உதவி</h1><p class="lead">கேள்வியா, யோசனையா, ஏதாவது வேலை செய்யவில்லையா? எங்களுக்கு எழுதுங்கள்: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>நேரத்தை எப்படி மாற்றுவது?</summary><p>திரையின் கீழே உள்ள கடிகாரத்தைத் தட்டவும், பிறகு விரலை நகர்த்தவும். வேறு முறையை அமைப்புகளில் “வரைபடம்” என்பதன் கீழ் தேர்ந்தெடுக்கலாம்.</p></details>
+<details><summary>வேறு இடத்திலிருந்து எப்படித் தொடங்குவது?</summary><p>வரைபடத்தில் விரலை அழுத்திப் பிடிக்கவும். அல்லது தலைப்பின் கீழுள்ள பெயரைத் தட்டி ஒரு நகரத்தையோ முகவரியையோ தேடவும்.</p></details>
+<details><summary>இணையம் இல்லாமல் வேலை செய்யுமா?</summary><p>ஆம், நீங்கள் ஏற்கனவே திறந்த எல்லா நகரங்களிலும். முகவரி தேட மட்டும் இணைப்பு தேவை.</p></details>
+<details><summary>ஓர் இடம் இல்லை அல்லது தவறாக உள்ளது. என்ன செய்வது?</summary><p>இடங்கள் OpenStreetMap, Wikidata ஆகியவற்றிலிருந்து வருகின்றன. அங்கே யார் வேண்டுமானாலும் அவற்றைத் திருத்தலாம். சிறிது காலத்துக்குப் பிறகு திருத்தம் ஆப்பிலும் வரும்.</p></details>
+<details><summary>நேரங்கள் எவ்வளவு துல்லியமானவை?</summary><p>அவை மதிப்பீடுகள். காருக்குப் பகல் நேரப் போக்குவரத்தையும், பொதுப் போக்குவரத்துக்கு ஒவ்வொரு நிறுத்தத்திலும் வழக்கமான காத்திருப்பையும் ஆப் கணக்கிடுகிறது. கால அட்டவணைகள் சேர்க்கப்படவில்லை.</p></details>
+<details><summary>Walklight Plus-ஐ எப்படி ரத்து செய்வது?</summary><p>உங்கள் iPhone-இல்: அமைப்புகள், உங்கள் பெயர், சந்தாக்கள். நீங்கள் கட்டணம் செலுத்திய காலம் முடியும் வரை Plus உங்களிடம் இருக்கும்.</p></details>
+<details><summary>என்னிடம் புதிய iPhone உள்ளது. என் Plus எங்கே?</summary><p>ஆப்பின் அமைப்புகளில் Walklight Plus-ஐத் திறந்து “மீட்டெடுக்கவும்” என்பதைத் தட்டவும்.</p></details>
+<details><summary>எல்லாவற்றையும் எப்படி நீக்குவது?</summary><p>ஆப்பை நீக்கவும். உங்கள் பயணங்கள், படங்கள், அமைப்புகள் அதனுடன் நீங்கிவிடும்.</p></details>
+<footer>வெளியீட்டாளர்: Muhammed Yusuf Güven. கடைசி மாற்றம்: 25 டிசம்பர், 2026.</footer></article>
+<article data-l="te" lang="te" dir="ltr">
+<h1>సహాయం</h1><p class="lead">ప్రశ్న, ఆలోచన, లేదా ఏదైనా పనిచేయడం లేదా? మాకు రాయండి: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>సమయాన్ని ఎలా మార్చాలి?</summary><p>తెర కింద ఉన్న గడియారంపై ట్యాప్ చేసి, వేలిని జరపండి. మరో పద్ధతిని సెట్టింగ్‌లలో “మ్యాప్” కింద ఎంచుకోవచ్చు.</p></details>
+<details><summary>మరో చోటి నుంచి ఎలా మొదలుపెట్టాలి?</summary><p>మ్యాప్‌పై వేలిని నొక్కి పట్టుకోండి. లేదా శీర్షిక కింద ఉన్న పేరుపై ట్యాప్ చేసి నగరాన్ని లేదా చిరునామాను వెతకండి.</p></details>
+<details><summary>ఇంటర్నెట్ లేకుండా పనిచేస్తుందా?</summary><p>అవును, మీరు ఇంతకుముందు తెరిచిన ప్రతి నగరంలో. చిరునామాలు వెతకడానికి మాత్రమే కనెక్షన్ కావాలి.</p></details>
+<details><summary>ఒక చోటు లేదు లేదా తప్పుగా ఉంది. ఏం చేయాలి?</summary><p>చోట్లు OpenStreetMap, Wikidata నుంచి వస్తాయి. అక్కడ ఎవరైనా వాటిని సరిచేయవచ్చు. కొంతకాలం తర్వాత ఆ సవరణ యాప్‌లోకి కూడా వస్తుంది.</p></details>
+<details><summary>సమయాలు ఎంత ఖచ్చితం?</summary><p>అవి అంచనాలు. కారుకు పగటి ట్రాఫిక్‌ను, ప్రజా రవాణాకు ప్రతి స్టాప్‌లో మామూలు నిరీక్షణను యాప్ లెక్కిస్తుంది. టైమ్‌టేబుల్‌లు ఇందులో లేవు.</p></details>
+<details><summary>Walklight Plusను ఎలా రద్దు చేయాలి?</summary><p>మీ iPhoneలో: సెట్టింగ్‌లు, మీ పేరు, సబ్‌స్క్రిప్షన్‌లు. మీరు చెల్లించిన కాలం ముగిసే వరకు Plus మీతోనే ఉంటుంది.</p></details>
+<details><summary>నా దగ్గర కొత్త iPhone ఉంది. నా Plus ఎక్కడ?</summary><p>యాప్ సెట్టింగ్‌లలో Walklight Plusను తెరిచి “పునరుద్ధరించండి” పై ట్యాప్ చేయండి.</p></details>
+<details><summary>అన్నీ ఎలా తొలగించాలి?</summary><p>యాప్‌ను తొలగించండి. మీ ట్రిప్‌లు, ఫోటోలు, సెట్టింగ్‌లు కూడా దానితో పాటు పోతాయి.</p></details>
+<footer>ప్రచురణ: Muhammed Yusuf Güven. చివరి మార్పు: 25 డిసెంబర్ 2026.</footer></article>
+<article data-l="kn" lang="kn" dir="ltr">
+<h1>ಸಹಾಯ</h1><p class="lead">ಪ್ರಶ್ನೆ, ಯೋಚನೆ ಇದೆಯೇ ಅಥವಾ ಏನಾದರೂ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲವೇ? ನಮಗೆ ಬರೆಯಿರಿ: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>ಸಮಯವನ್ನು ಹೇಗೆ ಬದಲಿಸುವುದು?</summary><p>ಪರದೆಯ ಕೆಳಗಿನ ಗಡಿಯಾರದ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ, ನಂತರ ಬೆರಳನ್ನು ಸರಿಸಿ. ಬೇರೆ ವಿಧಾನವನ್ನು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ “ನಕ್ಷೆ” ಅಡಿಯಲ್ಲಿ ಆರಿಸಬಹುದು.</p></details>
+<details><summary>ಬೇರೆ ಜಾಗದಿಂದ ಹೇಗೆ ಆರಂಭಿಸುವುದು?</summary><p>ನಕ್ಷೆಯ ಮೇಲೆ ಬೆರಳನ್ನು ಒತ್ತಿ ಹಿಡಿಯಿರಿ. ಅಥವಾ ಶೀರ್ಷಿಕೆಯ ಕೆಳಗಿನ ಹೆಸರಿನ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ ನಗರ ಅಥವಾ ವಿಳಾಸ ಹುಡುಕಿ.</p></details>
+<details><summary>ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆ ಕೆಲಸ ಮಾಡುತ್ತದೆಯೇ?</summary><p>ಹೌದು, ನೀವು ಈಗಾಗಲೇ ತೆರೆದಿರುವ ಪ್ರತಿ ನಗರದಲ್ಲಿ. ವಿಳಾಸ ಹುಡುಕಲು ಮಾತ್ರ ಸಂಪರ್ಕ ಬೇಕು.</p></details>
+<details><summary>ಒಂದು ಸ್ಥಳ ಇಲ್ಲ ಅಥವಾ ತಪ್ಪಾಗಿದೆ. ಏನು ಮಾಡಲಿ?</summary><p>ಸ್ಥಳಗಳು OpenStreetMap ಮತ್ತು Wikidata ದಿಂದ ಬರುತ್ತವೆ. ಅಲ್ಲಿ ಯಾರು ಬೇಕಾದರೂ ಸರಿಪಡಿಸಬಹುದು. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ತಿದ್ದುಪಡಿ ಆ್ಯಪ್‌ಗೂ ಬರುತ್ತದೆ.</p></details>
+<details><summary>ಸಮಯ ಎಷ್ಟು ನಿಖರ?</summary><p>ಅವು ಅಂದಾಜುಗಳು. ಕಾರಿಗೆ ಹಗಲಿನ ಸಂಚಾರವನ್ನು, ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆಗೆ ಪ್ರತಿ ನಿಲ್ದಾಣದಲ್ಲಿ ಸಾಮಾನ್ಯ ಕಾಯುವಿಕೆಯನ್ನು ಆ್ಯಪ್ ಲೆಕ್ಕಿಸುತ್ತದೆ. ವೇಳಾಪಟ್ಟಿಗಳು ಇದರಲ್ಲಿ ಇಲ್ಲ.</p></details>
+<details><summary>Walklight Plus ಅನ್ನು ಹೇಗೆ ರದ್ದು ಮಾಡುವುದು?</summary><p>ನಿಮ್ಮ iPhone ನಲ್ಲಿ: ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ನಿಮ್ಮ ಹೆಸರು, ಚಂದಾದಾರಿಕೆಗಳು. ನೀವು ಪಾವತಿಸಿದ ಅವಧಿ ಮುಗಿಯುವವರೆಗೆ Plus ನಿಮ್ಮಲ್ಲಿರುತ್ತದೆ.</p></details>
+<details><summary>ನನ್ನ ಬಳಿ ಹೊಸ iPhone ಇದೆ. ನನ್ನ Plus ಎಲ್ಲಿದೆ?</summary><p>ಆ್ಯಪ್‌ನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ Walklight Plus ತೆರೆದು “ಮರುಸ್ಥಾಪಿಸಿ” ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ.</p></details>
+<details><summary>ಎಲ್ಲವನ್ನೂ ಹೇಗೆ ಅಳಿಸುವುದು?</summary><p>ಆ್ಯಪ್ ಅಳಿಸಿ. ನಿಮ್ಮ ಪ್ರವಾಸಗಳು, ಫೋಟೋಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಅದರೊಂದಿಗೆ ಹೋಗುತ್ತವೆ.</p></details>
+<footer>ಪ್ರಕಾಶಕರು: Muhammed Yusuf Güven. ಕೊನೆಯ ಬದಲಾವಣೆ: 25 ಡಿಸೆಂಬರ್ 2026.</footer></article>
+<article data-l="ml" lang="ml" dir="ltr">
+<h1>സഹായം</h1><p class="lead">ചോദ്യമോ ആശയമോ ഉണ്ടോ, അതോ എന്തെങ്കിലും പ്രവർത്തിക്കുന്നില്ലേ? ഞങ്ങൾക്ക് എഴുതുക: <a href="mailto:support@spendryapp.com">support@spendryapp.com</a></p>
+<details><summary>സമയം എങ്ങനെ മാറ്റാം?</summary><p>സ്ക്രീനിന്റെ താഴെയുള്ള ക്ലോക്കിൽ ടാപ്പ് ചെയ്യുക, എന്നിട്ട് വിരൽ നീക്കുക. മറ്റൊരു രീതി ക്രമീകരണത്തിൽ “മാപ്പ്” എന്നതിന് കീഴിൽ തിരഞ്ഞെടുക്കാം.</p></details>
+<details><summary>മറ്റൊരിടത്തുനിന്ന് എങ്ങനെ തുടങ്ങാം?</summary><p>മാപ്പിൽ വിരൽ അമർത്തിപ്പിടിക്കുക. അല്ലെങ്കിൽ തലക്കെട്ടിന് താഴെയുള്ള പേരിൽ ടാപ്പ് ചെയ്ത് നഗരമോ വിലാസമോ തിരയുക.</p></details>
+<details><summary>ഇന്റർനെറ്റില്ലാതെ പ്രവർത്തിക്കുമോ?</summary><p>ഉവ്വ്, നിങ്ങൾ മുമ്പ് തുറന്ന എല്ലാ നഗരങ്ങളിലും. വിലാസം തിരയാൻ മാത്രമേ കണക്ഷൻ വേണ്ടൂ.</p></details>
+<details><summary>ഒരു സ്ഥലം ഇല്ല, അല്ലെങ്കിൽ തെറ്റാണ്. എന്തുചെയ്യും?</summary><p>സ്ഥലങ്ങൾ OpenStreetMap, Wikidata എന്നിവയിൽ നിന്നാണ് വരുന്നത്. അവിടെ ആർക്കും അവ തിരുത്താം. കുറച്ചുകാലത്തിന് ശേഷം തിരുത്തൽ ആപ്പിലും എത്തും.</p></details>
+<details><summary>സമയം എത്ര കൃത്യമാണ്?</summary><p>അവ ഏകദേശ കണക്കാണ്. കാറിന് പകൽസമയത്തെ ഗതാഗതവും പൊതുഗതാഗതത്തിന് ഓരോ സ്റ്റോപ്പിലും സാധാരണ കാത്തിരിപ്പും ആപ്പ് കണക്കാക്കുന്നു. സമയപ്പട്ടിക ഉൾപ്പെടുന്നില്ല.</p></details>
+<details><summary>Walklight Plus എങ്ങനെ റദ്ദാക്കാം?</summary><p>നിങ്ങളുടെ iPhone-ൽ: ക്രമീകരണം, നിങ്ങളുടെ പേര്, സബ്സ്ക്രിപ്ഷനുകൾ. പണം അടച്ച കാലാവധി തീരും വരെ Plus നിങ്ങൾക്കൊപ്പമുണ്ടാകും.</p></details>
+<details><summary>എനിക്ക് പുതിയ iPhone ഉണ്ട്. എന്റെ Plus എവിടെ?</summary><p>ആപ്പിന്റെ ക്രമീകരണത്തിൽ Walklight Plus തുറന്ന് “പുനഃസ്ഥാപിക്കുക” എന്നതിൽ ടാപ്പ് ചെയ്യുക.</p></details>
+<details><summary>എല്ലാം എങ്ങനെ ഇല്ലാതാക്കാം?</summary><p>ആപ്പ് ഇല്ലാതാക്കുക. നിങ്ങളുടെ യാത്രകളും ഫോട്ടോകളും ക്രമീകരണവും അതിനൊപ്പം പോകും.</p></details>
+<footer>പ്രസാധകർ: Muhammed Yusuf Güven. അവസാന മാറ്റം: 2026 ഡിസംബർ 25.</footer></article>
+</main>
+</body>
+</html>
