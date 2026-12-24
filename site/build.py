@@ -2477,9 +2477,10 @@ yourself, and your data stays on your devices and in your own iCloud. Since vers
 bank statements: you pick the PDF, Excel or CSV file downloaded from your bank, the file is read on the device and is
 never uploaded, each transaction gets a suggested category, entries already recorded are not added twice, and a credit
 card or an overdraft can be set up from its statement (limit, balance, minimum payment, due date, installments).
-Reading and reviewing a statement is free; adding its transactions is part of Premium. Categories can carry a picture
-from the user's own photos. The site's calculators are free, run in the browser
-and send nothing anywhere. The site is in 47 languages; English is at {BASE_URL}/ and Turkish at {BASE_URL}/tr/.
+Reading and reviewing a statement is free, and since version 5.1 so is adding the transactions of the first one; adding
+later statements is part of Premium. Categories can carry a picture from the user's own photos. The site's calculators
+are free, run in the browser and send nothing anywhere. The site is in 47 languages; English is at {BASE_URL}/ and
+Turkish at {BASE_URL}/tr/.
 
 ## Free calculators
 {tools('en', en)}

@@ -2704,7 +2704,7 @@
     },
     {
      "q": "Is importing a statement free?",
-     "a": "Reading a statement and reviewing its transactions is free. Adding them to your records is part of Premium, which starts with a free week."
+     "a": "Your first statement is free, including adding its transactions to your records. You can read and review later statements for free too. Adding their transactions is part of Premium, which starts with a free week."
     },
     {
      "q": "Will importing the same statement twice create duplicates?",
@@ -3616,7 +3616,7 @@
     },
     {
      "q": "Is adding a card from its statement free?",
-     "a": "Yes. Filling in the card from its statement is free. Adding the statement's transactions to your records is part of Premium, which starts with a free week."
+     "a": "Yes. Filling in the card from its statement is free. Adding the transactions of your first statement to your records is free as well. For later statements that is part of Premium, which starts with a free week."
     },
     {
      "q": "Is the statement sent to a server?",
@@ -3698,7 +3698,7 @@
     },
     {
      "q": "Is it free?",
-     "a": "Reading a PDF and reviewing its transactions is free. Adding them to your records is part of Premium, which starts with a free week."
+     "a": "Your first PDF is free, including adding its transactions to your records. You can read and review later ones for free too. Adding their transactions is part of Premium, which starts with a free week."
     }
    ]
   },
@@ -3768,7 +3768,7 @@
     },
     {
      "q": "Is CSV import free?",
-     "a": "Reading a file and reviewing its transactions is free. Adding them to your records is part of Premium, which starts with a free week."
+     "a": "Your first file is free, including adding its transactions to your records. You can read and review later files for free too. Adding their transactions is part of Premium, which starts with a free week."
     }
    ]
   },
@@ -3979,7 +3979,7 @@
     },
     {
      "q": "Is it free?",
-     "a": "Spendry is free to download and use. Adding a statement's transactions to your records and watching your own Recap are part of Premium, which starts with a free week."
+     "a": "Spendry is free to download and use, and so is your first statement. Adding later statements and watching your own Recap are part of Premium, which starts with a free week."
     },
     {
      "q": "Which devices does it work on?",

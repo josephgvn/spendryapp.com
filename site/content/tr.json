@@ -2765,7 +2765,7 @@
     },
     {
      "q": "Ekstre aktarmak ücretsiz mi?",
-     "a": "Ekstreyi okutmak ve hareketlerini incelemek ücretsiz. Hareketleri kayıtlarına eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+     "a": "İlk ekstren ücretsiz, hareketlerini kayıtlarına eklemek de buna dahil. Sonraki ekstreleri okutmak ve incelemek yine ücretsiz. Onların hareketlerini eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
     },
     {
      "q": "Aynı ekstreyi iki kez aktarırsam kayıtlar çiftlenir mi?",
@@ -3682,7 +3682,7 @@
     },
     {
      "q": "Kartı ekstresinden eklemek ücretsiz mi?",
-     "a": "Evet. Kartı ekstresinden doldurmak ücretsiz. Ekstredeki hareketleri kayıtlarına eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+     "a": "Evet. Kartı ekstresinden doldurmak ücretsiz. İlk ekstrenin hareketlerini kayıtlarına eklemek de ücretsiz. Sonraki ekstrelerde bu Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
     },
     {
      "q": "Ekstre bir sunucuya gönderiliyor mu?",
@@ -3764,7 +3764,7 @@
     },
     {
      "q": "Ücretsiz mi?",
-     "a": "PDF'i okutmak ve hareketlerini incelemek ücretsiz. Hareketleri kayıtlarına eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+     "a": "İlk PDF'in ücretsiz, hareketlerini kayıtlarına eklemek de buna dahil. Sonrakileri okutmak ve incelemek yine ücretsiz. Onların hareketlerini eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
     }
    ]
   },
@@ -3834,7 +3834,7 @@
     },
     {
      "q": "CSV aktarmak ücretsiz mi?",
-     "a": "Dosyayı okutmak ve hareketlerini incelemek ücretsiz. Hareketleri kayıtlarına eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+     "a": "İlk dosyan ücretsiz, hareketlerini kayıtlarına eklemek de buna dahil. Sonraki dosyaları okutmak ve incelemek yine ücretsiz. Onların hareketlerini eklemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
     }
    ]
   },
@@ -4045,7 +4045,7 @@
     },
     {
      "q": "Ücretsiz mi?",
-     "a": "Spendry'yi indirmek ve kullanmak ücretsiz. Ekstredeki hareketleri kayıtlarına eklemek ve kendi Recap'ini izlemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
+     "a": "Spendry'yi indirmek ve kullanmak ücretsiz, ilk ekstren de ücretsiz. Sonraki ekstreleri eklemek ve kendi Recap'ini izlemek Premium'a dahil, Premium bir haftalık ücretsiz denemeyle başlar."
     },
     {
      "q": "Hangi cihazlarda çalışır?",

@@ -488,8 +488,8 @@
 "2026-12-09"
 ],
 "budget-app-csv-import/index.html": [
-"5dcf0b983b9ddda5225a",
-"2026-12-09"
+"dca68336f5034e0ab297",
+"2026-12-25"
 ],
 "budget-app-custom-categories/index.html": [
 "978e96927b0b940022b0",
@@ -724,8 +724,8 @@
 "2026-12-09"
 ],
 "credit-card-statement-import/index.html": [
-"1c6900cc7769e764f568",
-"2026-12-09"
+"691ae7a463243c9d7d60",
+"2026-12-25"
 ],
 "credit-card-tracker-app/index.html": [
 "ea1981c3f84c7f145707",
@@ -1284,8 +1284,8 @@
 "2026-12-09"
 ],
 "de/import-bank-statement/index.html": [
-"e99d949314b46a1cfe3e",
-"2026-12-09"
+"b0c3a7134d58cefd2731",
+"2026-12-25"
 ],
 "de/index.html": [
 "19c3b04d892c6de8b9ad",
@@ -1732,8 +1732,8 @@
 "2026-12-09"
 ],
 "es-mx/import-bank-statement/index.html": [
-"f0227f93fad084203bec",
-"2026-12-09"
+"7dcb7c31d96f470d2cc2",
+"2026-12-25"
 ],
 "es-mx/index.html": [
 "c66d34782d595afc6311",
@@ -1960,8 +1960,8 @@
 "2026-12-09"
 ],
 "es/import-bank-statement/index.html": [
-"825d76c57afc2f56a8b4",
-"2026-12-09"
+"ce42897152599f0e97a4",
+"2026-12-25"
 ],
 "es/index.html": [
 "30ecd974fade9d5f1739",
@@ -2612,8 +2612,8 @@
 "2026-12-09"
 ],
 "fr/import-bank-statement/index.html": [
-"8b2d45fab54356a29539",
-"2026-12-09"
+"fbf61df717453a6d4af9",
+"2026-12-25"
 ],
 "fr/index.html": [
 "b5b72c00508eccc59380",
@@ -4212,8 +4212,8 @@
 "2026-12-09"
 ],
 "import-bank-statement/index.html": [
-"b6249ca7db8461e9ad28",
-"2026-12-09"
+"ab6ea7a1567fec8ab81d",
+"2026-12-25"
 ],
 "index.html": [
 "2d8f17b32f697c476732",
@@ -4348,8 +4348,8 @@
 "2026-12-09"
 ],
 "it/import-bank-statement/index.html": [
-"d4278f21668db65fe098",
-"2026-12-09"
+"8d96dc595e5cb45ed68a",
+"2026-12-25"
 ],
 "it/index.html": [
 "74c938067927959e3cd3",
@@ -6656,8 +6656,8 @@
 "2026-12-09"
 ],
 "pdf-bank-statement-to-expenses/index.html": [
-"726dc1c460132c2d1afa",
-"2026-12-09"
+"8cf26c04c369349b147e",
+"2026-12-25"
 ],
 "personal-loan-payment/1000/index.html": [
 "f160adeb1dd1739b40ad",
@@ -7056,8 +7056,8 @@
 "2026-12-09"
 ],
 "pt-br/import-bank-statement/index.html": [
-"04bdb6fd1bcad107bffc",
-"2026-12-09"
+"8fb6c7c6a0bad5005b62",
+"2026-12-25"
 ],
 "pt-br/index.html": [
 "61debce0c1747209a814",
@@ -7816,8 +7816,8 @@
 "2026-12-09"
 ],
 "sitemap.xml": [
-"f41d9fa7ddaf4da4a635",
-"2026-12-10"
+"9d08204a8bbd6c6a64da",
+"2026-12-25"
 ],
 "sitemaps/ar.xml": [
 "a02406118cedda300f60",
@@ -7840,24 +7840,24 @@
 "2026-12-09"
 ],
 "sitemaps/de.xml": [
-"18fece7efb436fabeb79",
-"2026-12-09"
+"9fff158f08e97f838736",
+"2026-12-25"
 ],
 "sitemaps/el.xml": [
 "ba7f272e52ebc5488a88",
 "2026-12-09"
 ],
 "sitemaps/en.xml": [
-"4777302cbe892ff0c37d",
-"2026-12-09"
+"bb1b5e067738d3b1f83b",
+"2026-12-25"
 ],
 "sitemaps/es-mx.xml": [
-"05d8dffd5ab9efb452e2",
-"2026-12-09"
+"1c7f3569ccba01c9c52b",
+"2026-12-25"
 ],
 "sitemaps/es.xml": [
-"0ce41feb17f3cd55ddfd",
-"2026-12-09"
+"29532793cc46cbf82e10",
+"2026-12-25"
 ],
 "sitemaps/fi.xml": [
 "9a1e7ce504164c9fe8e0",
@@ -7868,8 +7868,8 @@
 "2026-12-09"
 ],
 "sitemaps/fr.xml": [
-"0cf4edd277526837134e",
-"2026-12-09"
+"5b8c88d339675726d891",
+"2026-12-25"
 ],
 "sitemaps/gu.xml": [
 "fcb76c29b242ef4b255c",
@@ -7896,8 +7896,8 @@
 "2026-12-09"
 ],
 "sitemaps/it.xml": [
-"722fc2916fb00d5dce45",
-"2026-12-09"
+"4940a8a961e97f0e669f",
+"2026-12-25"
 ],
 "sitemaps/ja.xml": [
 "84e969afe847419a52ab",
@@ -7944,8 +7944,8 @@
 "2026-12-10"
 ],
 "sitemaps/pt-br.xml": [
-"255fd558d1c0496ef6b4",
-"2026-12-09"
+"c4b21136bbe0df04770a",
+"2026-12-25"
 ],
 "sitemaps/pt-pt.xml": [
 "bdfa4748632be46c3778",
@@ -7984,8 +7984,8 @@
 "2026-12-10"
 ],
 "sitemaps/tr.xml": [
-"84e89023c01a9f7e60d1",
-"2026-12-09"
+"74be0c826953ae6d723f",
+"2026-12-25"
 ],
 "sitemaps/uk.xml": [
 "27660b114df67744d1a6",
@@ -9324,8 +9324,8 @@
 "2026-12-09"
 ],
 "tr/banka-ekstresi-aktarma/index.html": [
-"043db6c703a0188319a0",
-"2026-12-09"
+"ddd03b86843d4bfaea24",
+"2026-12-25"
 ],
 "tr/banka-sifresi-istemeyen-butce-uygulamasi/index.html": [
 "ed32c38ed978045e52cf",
@@ -9364,8 +9364,8 @@
 "2026-12-09"
 ],
 "tr/excel-hesap-hareketleri-aktarma/index.html": [
-"27c5e908c316af27d859",
-"2026-12-09"
+"52144d2b2e4b5bf3bc91",
+"2026-12-25"
 ],
 "tr/fatura-hatirlatma-uygulamasi/index.html": [
 "cedfae1617d533117ff4",
@@ -9648,8 +9648,8 @@
 "2026-12-09"
 ],
 "tr/kredi-karti-ekstresi-okuma/index.html": [
-"d52c9e410f6975965854",
-"2026-12-09"
+"43f7ed41bbe7d13732d7",
+"2026-12-25"
 ],
 "tr/kredi-karti-takip-uygulamasi/index.html": [
 "520a213c15ce87d65a1e",
@@ -9680,8 +9680,8 @@
 "2026-12-09"
 ],
 "tr/pdf-ekstre-harcama-dokumu/index.html": [
-"fca00526ba6b37dab30e",
-"2026-12-09"
+"f28376f0b9919942748d",
+"2026-12-25"
 ],
 "tr/rehberler/52-haftalik-birikim/index.html": [
 "a1ac84760bb81992bbe5",
@@ -9824,8 +9824,8 @@
 "2026-12-09"
 ],
 "tr/yillik-harcama-ozeti-uygulamasi/index.html": [
-"4784f410dba26e3ec233",
-"2026-12-09"
+"4e985ea0304e35795913",
+"2026-12-25"
 ],
 "trip-budget-planner/index.html": [
 "8b58717a143a415c0d93",
@@ -10476,8 +10476,8 @@
 "2026-12-09"
 ],
 "yearly-spending-summary-app/index.html": [
-"23e7081fca9272df3d02",
-"2026-12-09"
+"cbe0466ae16315a74955",
+"2026-12-25"
 ],
 "zh-hans/bill-reminder-app/index.html": [
 "1c1d97140e25b8f0b98e",
